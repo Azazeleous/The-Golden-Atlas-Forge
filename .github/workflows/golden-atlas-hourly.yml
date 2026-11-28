@@ -1,4 +1,4 @@
-name: Golden Atlas hourly discovery
+name: Golden Atlas discovery and validation
 
 on:
   schedule:
@@ -10,16 +10,18 @@ on:
       - ".github/workflows/golden-atlas-hourly.yml"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: golden-atlas-hourly
+  group: golden-atlas-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
-  discover:
+  validate:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    permissions:
+      contents: read
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -27,17 +29,30 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Compile and test first
+      - name: Compile and test
         run: |
           python -m compileall -q GOLDEN_ATLAS_FORGE
           python -m unittest discover -s GOLDEN_ATLAS_FORGE/tests -v
+
+  discover:
+    if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - name: Discover candidate metadata
-        if: github.event_name != 'pull_request'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python GOLDEN_ATLAS_FORGE/tools/scout.py --output GOLDEN_ATLAS_FORGE/reports --categories 2
       - name: Commit report if changed
-        if: github.event_name != 'pull_request'
         run: |
           git config user.name "golden-atlas-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
