@@ -1,3 +1,4 @@
+from dataclasses import replace
 import sys
 from pathlib import Path
 import unittest
@@ -91,17 +92,31 @@ class OracleTests(unittest.TestCase):
             branch="master",
             commit_sha="6b2178659900dc1cc9ad3368ad199c0f6653413c",
             path="lib/src/parser.c",
-            blob_sha="971b81f9a86c0c91827e225aeac9159a13bfd3c1",
+            blob_sha="4e9a587db4f8265997ead561108dd9c294823595",
             retrieved_at="2026-11-28T14:00:00Z",
             license_spdx="MIT",
             license_evidence_url="https://github.com/tree-sitter/tree-sitter/blob/6b2178659900dc1cc9ad3368ad199c0f6653413c/LICENSE",
             license_text_verified=True,
             license_compatible=True,
+            dependencies=("Rust 1.92 workspace dependencies",),
+            dependency_evidence=("Cargo.toml@88739c69c56473950e03a3e0a5941e343b58d104",),
+            security_evidence=(
+                "https://github.com/tree-sitter/tree-sitter/security",
+                "https://github.com/tree-sitter/tree-sitter/issues/5888",
+            ),
+            compatibility_evidence=("Rust 1.92 toolchain; cross-platform target review",),
+            test_evidence=("crates/cli/src/tests/parser_test.rs@b30f15e56a500fc2501e7ea5fc133c2aa33f0ffb",),
+            dependencies_reviewed=True,
+            security_reviewed=True,
+            compatibility_reviewed=True,
+            tests_reviewed=True,
             provenance_state=EvidenceState.VERIFIED,
         )
         self.assertFalse(source.can_adopt_source())
         approval = HumanApproval("reviewer", "human-review-record-003", "2026-11-28T14:00:00Z")
         self.assertTrue(source.can_adopt_source(approval))
+        self.assertFalse(replace(source, security_reviewed=False).can_adopt_source(approval))
+        self.assertFalse(replace(source, test_evidence=()).can_adopt_source(approval))
 
         unknown = SourceProvenance(
             repository="example/unknown",
