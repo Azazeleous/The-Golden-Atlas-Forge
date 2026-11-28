@@ -1,0 +1,2177 @@
+{
+  "schema": "golden-atlas-uploaded-project-file-manifest/v1",
+  "retrieved_at": "2026-11-28T14:53:31.631Z",
+  "user_referenced_corpus_count": 89,
+  "scope": {
+    "surfaces": [
+      "library"
+    ],
+    "queries": [
+      "GAIA NEXUS Golden Atlas Forge Oracle parser agent architecture uploaded project source files",
+      "Polyglot Quine Shell Living Artifact Template Webpack chunks reactive HTML size monitor listener token parser",
+      "Hamiltonian finite field lattice cryptographic cube Sephiroth MMR algorithm code source",
+      "Termux NEXUS GAIA bootstrap shell installer Gemini CLI ADB WebSocket telemetry"
+    ],
+    "search_pagination_complete": true,
+    "search_next_cursor": null
+  },
+  "inventory_context": {
+    "full_library_pagination_pages": 14,
+    "full_library_items": 1362,
+    "full_library_file_items": 1312,
+    "broad_keyword_matches": 410,
+    "current_conversation_uploads": 0
+  },
+  "count_reconciliation": {
+    "targeted_search_records": 86,
+    "claimed_records": 89,
+    "confirmed_complete_89_file_corpus": false,
+    "unresolved_count": 3,
+    "note": "Targeted search returned the records listed here; the broader Library inventory contains many more project-related candidates. The exact 89-file subset has not been identified as a closed folder or complete manifest."
+  },
+  "deduplication": {
+    "primary_identity": "file_id",
+    "content_hashes_computed": false,
+    "policy": "Retain separate upload records unless identical content hashes are available. Same filename and size only creates a low-confidence possible-duplicate group; it does not collapse records."
+  },
+  "counts": {
+    "search_hits": 86,
+    "unique_file_records": 86,
+    "full_content_opened": 6,
+    "partial_content_opened": 4,
+    "read_attempt_failed": 3,
+    "metadata_only": 73,
+    "possible_duplicate_records": 4
+  },
+  "read_assessments": [
+    {
+      "filename": "GAIA_NEXUS_IP_PROVENANCE_REGISTRY_v1.md",
+      "status": "FULL_CONTENT_OPENED_AND_ASSESSED"
+    },
+    {
+      "filename": "TDOC-v5-SOURCE-REGISTER.md",
+      "status": "FULL_CONTENT_OPENED_AND_ASSESSED"
+    },
+    {
+      "filename": "COPYRIGHT_AND_PROVENANCE.md",
+      "status": "FULL_CONTENT_OPENED_AND_ASSESSED"
+    },
+    {
+      "filename": "GAIA_NEXUS_IP_PROVENANCE_REGISTRY_v1.json",
+      "status": "FULL_CONTENT_OPENED_AND_ASSESSED"
+    },
+    {
+      "filename": "Update GitHub repositories.txt",
+      "status": "FULL_CONTENT_OPENED_AND_ASSESSED"
+    },
+    {
+      "filename": "Mnemonic Engine Upgrade.txt",
+      "status": "FULL_CONTENT_OPENED_AND_ASSESSED"
+    },
+    {
+      "filename": "Golden_Army_Forge_HOP_252_Sanitized.docx",
+      "status": "PARTIAL_CONTENT_OPENED"
+    },
+    {
+      "filename": "AXS Hyperterminal Polyglot Quine Architecture.html",
+      "status": "PARTIAL_CONTENT_OPENED"
+    },
+    {
+      "filename": "GoldenArmy_Eternal_Runtime_v2_Immersive.py",
+      "status": "PARTIAL_CONTENT_OPENED"
+    },
+    {
+      "filename": "GAIA_GEOCORE_TDOC_v5.1.0.py",
+      "status": "PARTIAL_CONTENT_OPENED"
+    },
+    {
+      "filename": "OmniKernel Memory Consolidation(1).txt",
+      "status": "PARTIAL_CONTENT_OPENED"
+    },
+    {
+      "filename": "GAIA_GEOCORE_TDOC_v5.1.0_QA_Receipt.json",
+      "status": "READ_ATTEMPT_FAILED"
+    },
+    {
+      "filename": "Pasted text(9).txt",
+      "status": "READ_ATTEMPT_FAILED"
+    },
+    {
+      "filename": "External network security(3).txt",
+      "status": "READ_ATTEMPT_FAILED"
+    }
+  ],
+  "files": [
+    {
+      "file_id": "file_00000000523081f9a1dd202c88a82e60",
+      "file_refs": [
+        "turn271file0"
+      ],
+      "filename": "GAIA_NEXUS_SOVEREIGN_MOBILE_AI_FACTORY_MASTER_v1(3).docx",
+      "surface": "library",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 49175,
+      "created_at": "2026-10-29T09:02:21.638388+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.022857889237199582,
+      "source_type": "code_or_config",
+      "format": "docx",
+      "relevance_tags": [
+        "polyglot_parsing"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000009ac881f99df3f55d5a7d793b",
+      "file_refs": [
+        "turn271file1"
+      ],
+      "filename": "GAIA_NEXUS_SOVEREIGN_MOBILE_AI_FACTORY_MASTER_v1.docx",
+      "surface": "library",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 49175,
+      "created_at": "2026-10-29T09:01:51+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.021164021164021163,
+      "source_type": "code_or_config",
+      "format": "docx",
+      "relevance_tags": [
+        "polyglot_parsing"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_0000000043cc81f9bd9c0df27ecb3c33",
+      "file_refs": [
+        "turn271file2"
+      ],
+      "filename": "GAIA_AUTONOMOUS_ORGANISM_AIPDF_TDOC-11005.pdf",
+      "surface": "library",
+      "mime_type": "application/pdf",
+      "size_bytes": 361001,
+      "created_at": "2026-10-17T01:36:37+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.02058174944870314,
+      "source_type": "document",
+      "format": "pdf",
+      "relevance_tags": [
+        "provenance_crypto"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000e21881f9a76eed45f7b8e0b3",
+      "file_refs": [
+        "turn271file3"
+      ],
+      "filename": "GAIA_NEXUS_SOVEREIGN_MOBILE_AI_FACTORY_MASTER_v1(1).docx",
+      "surface": "library",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 45476,
+      "created_at": "2026-10-29T08:54:13.016391+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.020230744231394215,
+      "source_type": "code_or_config",
+      "format": "docx",
+      "relevance_tags": [
+        "polyglot_parsing"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000482c81f9b0fef587c446c627",
+      "file_refs": [
+        "turn271file4"
+      ],
+      "filename": "GAIA_NEXUS_SOVEREIGN_MOBILE_AI_FACTORY_MASTER_v1(2).docx",
+      "surface": "library",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 45476,
+      "created_at": "2026-10-29T08:54:13.776374+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.019187675070028012,
+      "source_type": "code_or_config",
+      "format": "docx",
+      "relevance_tags": [
+        "polyglot_parsing"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000ab9481f98261acd235bb27ca",
+      "file_refs": [
+        "turn271file5"
+      ],
+      "filename": "Golden_Army_Forge_HOP_252_Sanitized.docx",
+      "surface": "library",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 47959,
+      "created_at": "2026-09-26T21:09:01+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.01887483220111459,
+      "source_type": "code_or_config",
+      "format": "docx",
+      "relevance_tags": [
+        "agent_orchestration"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "PARTIAL_CONTENT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000f84c81f9882d232ef57fabe4",
+      "file_refs": [
+        "turn271file6"
+      ],
+      "filename": "gemini002enhancedbed python3.txt",
+      "surface": "library",
+      "mime_type": "text/plain",
+      "size_bytes": 135676,
+      "created_at": "2026-09-29T22:39:20+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.017994668246445498,
+      "source_type": "text_or_source",
+      "format": "txt",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000008c1c81f9953530e82e7e149b",
+      "file_refs": [
+        "turn271file7"
+      ],
+      "filename": "AXS Hyperterminal Polyglot Quine Architecture.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 38073,
+      "created_at": "2026-10-27T05:16:22+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.01726078799249531,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "polyglot_parsing"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "PARTIAL_CONTENT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000610881f9be6467f745adbadf",
+      "file_refs": [
+        "turn271file8"
+      ],
+      "filename": "Complete_Holographic_White_Paper_The_Str.pdf",
+      "surface": "library",
+      "mime_type": "application/pdf",
+      "size_bytes": 3946200,
+      "created_at": "2026-10-27T05:16:23+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.016876750700280115,
+      "source_type": "document",
+      "format": "pdf",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000001ce881f98e8c715b4d7b47b9",
+      "file_refs": [
+        "turn271file9"
+      ],
+      "filename": "GAIA_NEXUS_IP_PROVENANCE_REGISTRY_v1.md",
+      "surface": "library",
+      "mime_type": "text/markdown",
+      "size_bytes": 3047,
+      "created_at": "2026-09-25T08:50:15.259763+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.01647961980323348,
+      "source_type": "text_or_source",
+      "format": "md",
+      "relevance_tags": [
+        "provenance_crypto"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "FULL_CONTENT_OPENED_AND_ASSESSED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000f03081f9ad860c1d9d7aa156",
+      "file_refs": [
+        "turn271file10"
+      ],
+      "filename": "Tdoc-termux-gemini-genesis-0000§.pdf",
+      "surface": "library",
+      "mime_type": "application/pdf",
+      "size_bytes": 32126,
+      "created_at": "2026-10-23T06:40:38+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.01647961980323348,
+      "source_type": "document",
+      "format": "pdf",
+      "relevance_tags": [
+        "provenance_crypto",
+        "cross_platform"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000616481f99a20455bca898c58",
+      "file_refs": [
+        "turn271file11"
+      ],
+      "filename": "project_chimera_gaia_nexus_sovereign_singularity.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 91010,
+      "created_at": "2026-10-16T06:10:17+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.01647934589586552,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000000b1081f9b0a0b07df4000362",
+      "file_refs": [
+        "turn271file12"
+      ],
+      "filename": "GoldenArmy_Eternal_Runtime_v2_Immersive.py",
+      "surface": "library",
+      "mime_type": "text/x-python",
+      "size_bytes": 38185,
+      "created_at": "2026-09-25T08:47:26.502991+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.016215209438347176,
+      "source_type": "code_or_config",
+      "format": "py",
+      "relevance_tags": [
+        "agent_orchestration"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "PARTIAL_CONTENT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000006e10820ca3f98c9dd0946d8f",
+      "file_refs": [
+        "turn271file13"
+      ],
+      "filename": "eternal_history(1).log",
+      "surface": "library",
+      "mime_type": "text/plain",
+      "size_bytes": 98220,
+      "created_at": "2026-10-14T17:39:55+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.016215209438347176,
+      "source_type": "text_or_source",
+      "format": "log",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_0000000008a881f99a555e4c17e5494f",
+      "file_refs": [
+        "turn271file14"
+      ],
+      "filename": "GAIA_CONDUCTOR_v36.sh",
+      "surface": "library",
+      "mime_type": "text/x-shellscript",
+      "size_bytes": 17906667,
+      "created_at": "2026-10-01T08:04:36+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.016214935530979215,
+      "source_type": "code_or_config",
+      "format": "sh",
+      "relevance_tags": [
+        "agent_orchestration"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000006dd881f99b7755bfbfe9aa40",
+      "file_refs": [
+        "turn271file15"
+      ],
+      "filename": "GoldenArmy_Eternal_Runtime_v1.py",
+      "surface": "library",
+      "mime_type": "text/x-python",
+      "size_bytes": 23839,
+      "created_at": "2026-09-25T08:41:07.633173+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.015959193053298532,
+      "source_type": "code_or_config",
+      "format": "py",
+      "relevance_tags": [
+        "agent_orchestration"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000007ac081f8904f3d683eeef7e2",
+      "file_refs": [
+        "turn271file16"
+      ],
+      "filename": "eternal_history.log",
+      "surface": "library",
+      "mime_type": "text/plain",
+      "size_bytes": 98220,
+      "created_at": "2026-10-13T17:13:27+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.015959193053298532,
+      "source_type": "text_or_source",
+      "format": "log",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000003b70822f817d225d684e59e9",
+      "file_refs": [
+        "turn271file17"
+      ],
+      "filename": "GAIA_SPATIAL_MESH_v6.0.0_MONOLITH.py",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 32211,
+      "created_at": "2026-10-13T02:27:27+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.01595891914593057,
+      "source_type": "text_or_source",
+      "format": "py",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000007f0881fd932bbef19ca17484",
+      "file_refs": [
+        "turn271file18"
+      ],
+      "filename": "unified_exponential_logarithmic_neural_sdf_engine.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 61903,
+      "created_at": "2026-08-16T07:04:38+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.01595891914593057,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "agent_orchestration"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_0000000081c081f9bc81db3067180c84",
+      "file_refs": [
+        "turn271file19"
+      ],
+      "filename": "Copy of Gaia Nexus LLM Guidance",
+      "surface": "library",
+      "mime_type": "application/pdf",
+      "size_bytes": null,
+      "created_at": "2026-09-27T12:40:24.491197+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.01571117718028266,
+      "source_type": "document",
+      "format": "extensionless",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000db0881f99103431af5c39bd4",
+      "file_refs": [
+        "turn271file20"
+      ],
+      "filename": "canvas_studio_live.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 41914,
+      "created_at": "2026-10-14T00:05:31.063085+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.01571117718028266,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000003cd881f9829b957a6d17a82c",
+      "file_refs": [
+        "turn271file21"
+      ],
+      "filename": "GAIA_NEXUS_MERGER_v35.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 1013535,
+      "created_at": "2026-10-01T05:45:47+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.0157109032729147,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000e37c71f8bd6c2576046981e5",
+      "file_refs": [
+        "turn271file22"
+      ],
+      "filename": "PowerDebug    Received po.txt",
+      "surface": "library",
+      "mime_type": "text/plain",
+      "size_bytes": 398984,
+      "created_at": "2026-06-21T03:41:43+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.0157109032729147,
+      "source_type": "text_or_source",
+      "format": "txt",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000d77881fd990d8f05842efa53",
+      "file_refs": [
+        "turn271file23"
+      ],
+      "filename": "OmniKernel Memory Consolidation(1).txt",
+      "surface": "library",
+      "mime_type": "text/plain",
+      "size_bytes": 7511,
+      "created_at": "2026-09-02T14:16:13.909258+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.015470792564898047,
+      "source_type": "text_or_source",
+      "format": "txt",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000bdf081f992fc8a703e1b1961",
+      "file_refs": [
+        "turn271file24"
+      ],
+      "filename": "GAIA_NEXUS_MERGER_v35.sh",
+      "surface": "library",
+      "mime_type": "text/x-shellscript",
+      "size_bytes": 7142761,
+      "created_at": "2026-10-01T05:45:45+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.015470518657530083,
+      "source_type": "code_or_config",
+      "format": "sh",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000093481f9af2b5b3c3ecb8514",
+      "file_refs": [
+        "turn271file25"
+      ],
+      "filename": "blckeyehole.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 48730,
+      "created_at": "2026-10-03T04:01:15+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.015470518657530083,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": "possible-duplicate-blckeyehole-html-48730",
+      "duplicate_confidence": "LOW_METADATA_ONLY_SAME_NAME_AND_SIZE"
+    },
+    {
+      "file_id": "file_00000000bf1c81f996c89c55427040dd",
+      "file_refs": [
+        "turn271file26"
+      ],
+      "filename": "blckeyehole.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 48730,
+      "created_at": "2026-10-07T08:36:51+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.015470518657530083,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": "possible-duplicate-blckeyehole-html-48730",
+      "duplicate_confidence": "LOW_METADATA_ONLY_SAME_NAME_AND_SIZE"
+    },
+    {
+      "file_id": "file_00000000e57481f9ac34f62f4ac89b41",
+      "file_refs": [
+        "turn271file27"
+      ],
+      "filename": "YAHWEHALLAH_ALLAHYAHWEH_TDOC_v5.3.0.manifest.json",
+      "surface": "library",
+      "mime_type": "application/json",
+      "size_bytes": 1261,
+      "created_at": "2026-10-12T19:18:19+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.015237692331797814,
+      "source_type": "structured_data",
+      "format": "json",
+      "relevance_tags": [
+        "provenance_crypto"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000a2c481f9bae1e4979700c6b8",
+      "file_refs": [
+        "turn271file28"
+      ],
+      "filename": "index.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 19402,
+      "created_at": "2026-10-10T22:33:33.529907+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.015237692331797814,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000167081f5b6c1c49da9d7b140",
+      "file_refs": [
+        "turn271file29"
+      ],
+      "filename": "README_CRYPTIC_v5.0.0.md",
+      "surface": "library",
+      "mime_type": "text/markdown",
+      "size_bytes": 9734,
+      "created_at": "2026-10-09T20:05:18+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.015237692331797814,
+      "source_type": "text_or_source",
+      "format": "md",
+      "relevance_tags": [
+        "provenance_crypto"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000174081f9a27d205e249813c8",
+      "file_refs": [
+        "turn271file30"
+      ],
+      "filename": "nexus_prime_v2_monolith.sh",
+      "surface": "library",
+      "mime_type": "text/x-shellscript",
+      "size_bytes": 16046,
+      "created_at": "2026-10-19T01:12:29+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.01523741842442985,
+      "source_type": "code_or_config",
+      "format": "sh",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_0000000070b082309cc89dfb06b2b005",
+      "file_refs": [
+        "turn271file31"
+      ],
+      "filename": "ZENITH_LEDGER_REPAIR_V3.sh",
+      "surface": "library",
+      "mime_type": "text/x-shellscript",
+      "size_bytes": 10767175,
+      "created_at": "2026-10-29T00:48:17+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.01523741842442985,
+      "source_type": "code_or_config",
+      "format": "sh",
+      "relevance_tags": [
+        "provenance_crypto"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000548471fdb2f841c563bfcb90",
+      "file_refs": [
+        "turn271file32"
+      ],
+      "filename": "project_chimera_the_nexus_chronicles_llm_integrated.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 27654,
+      "created_at": "2026-06-07T17:15:36+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.015011276407243056,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_0000000051d881fd91ce9c62beac595a",
+      "file_refs": [
+        "turn271file33"
+      ],
+      "filename": "unified_space_time_mathematical_engine.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 68686,
+      "created_at": "2026-08-16T07:04:38+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.014792059533223838,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "agent_orchestration",
+        "math_finite_field"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_0000000003e081f998eaa041d5421702",
+      "file_refs": [
+        "turn271file34"
+      ],
+      "filename": "Enhanced Web Worker Pool   Fault-Tolerant Trace(1).html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 40200,
+      "created_at": "2026-10-12T05:16:26+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.014791785625855874,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000d8ac81f991051bd140f072f2",
+      "file_refs": [
+        "turn271file35"
+      ],
+      "filename": "Enhanced Web Worker Pool   Fault-Tolerant Trace.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 40200,
+      "created_at": "2026-10-01T09:56:01+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.014791785625855874,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000144871fbb3dcd0b01e66dc6e",
+      "file_refs": [
+        "turn271file36"
+      ],
+      "filename": "External network security(3).txt",
+      "surface": "library",
+      "mime_type": "text/plain",
+      "size_bytes": 6066,
+      "created_at": "2026-09-02T14:16:11.344758+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.014578930803471068,
+      "source_type": "text_or_source",
+      "format": "txt",
+      "relevance_tags": [
+        "policy_security"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "READ_ATTEMPT_FAILED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_0000000030e081f9a2678611ccbadb79",
+      "file_refs": [
+        "turn271file37"
+      ],
+      "filename": "index(1).html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 19601,
+      "created_at": "2026-10-10T22:33:36.913243+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.014578930803471068,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_0000000081cc81f5a3366fc785f77231",
+      "file_refs": [
+        "turn271file38"
+      ],
+      "filename": "GEMINI.md",
+      "surface": "library",
+      "mime_type": "text/markdown",
+      "size_bytes": 3964,
+      "created_at": "2026-09-23T16:42:50+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.014578930803471068,
+      "source_type": "text_or_source",
+      "format": "md",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_0000000014bc81f9929c523145b63c7f",
+      "file_refs": [
+        "turn271file39"
+      ],
+      "filename": "GAIA_NEXUS_HYPERTERMINAL_v5.2_BETA.sh",
+      "surface": "library",
+      "mime_type": "text/x-shellscript",
+      "size_bytes": 57826,
+      "created_at": "2026-10-10T04:13:10+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.014578656896103104,
+      "source_type": "code_or_config",
+      "format": "sh",
+      "relevance_tags": [
+        "polyglot_parsing"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000000a6881f985240f878581690d",
+      "file_refs": [
+        "turn271file40"
+      ],
+      "filename": "thearmyswarm.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 64389,
+      "created_at": "2026-10-26T01:40:02+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.014578656896103104,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "agent_orchestration"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000274081f9b8b65ca8c363f59f",
+      "file_refs": [
+        "turn271file41"
+      ],
+      "filename": "GAIA-Assimilation-407-Offline-Explorer.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 226558,
+      "created_at": "2026-10-28T04:59:29+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.014578656896103104,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000db9881f9b6a455e05171a35f",
+      "file_refs": [
+        "turn271file42"
+      ],
+      "filename": "YAHWEHALLAH_ALLAHYAHWEH_TDOC_v5.3.0.docx",
+      "surface": "library",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 44348,
+      "created_at": "2026-10-12T19:18:11+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.014371891465996947,
+      "source_type": "code_or_config",
+      "format": "docx",
+      "relevance_tags": [
+        "provenance_crypto"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000b76481f9981db49aa5d9dbc2",
+      "file_refs": [
+        "turn271file43"
+      ],
+      "filename": "conductor_x5f_11_x5f_12_x5f_volumes (1).html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 11668095,
+      "created_at": "2026-09-29T22:50:42+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.014371617558628983,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "agent_orchestration"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000ce4c81f9a2b8f7c48e4577b6",
+      "file_refs": [
+        "turn271file44"
+      ],
+      "filename": "conductor_x5f_11_x5f_12_x5f_volumes (1)(1).html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 11668095,
+      "created_at": "2026-10-16T12:50:45+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.014371617558628983,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "agent_orchestration"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000bb1081f98b968455e1c5b8ce",
+      "file_refs": [
+        "turn271file45"
+      ],
+      "filename": "nexus_x5f_gaia_x5f_existential_x5f_core (1).html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 903031,
+      "created_at": "2026-10-25T03:29:44+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.014371617558628983,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000053481f98a0636f20c321441",
+      "file_refs": [
+        "turn271file46"
+      ],
+      "filename": "TDOC_SENTINEL_GENESIS_§v15.0.sh",
+      "surface": "library",
+      "mime_type": "text/x-shellscript",
+      "size_bytes": 28436,
+      "created_at": "2026-10-11T11:04:05+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.014184944907836474,
+      "source_type": "code_or_config",
+      "format": "sh",
+      "relevance_tags": [
+        "policy_security",
+        "provenance_crypto"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000ef3481f99902998bf7745a6b",
+      "file_refs": [
+        "turn271file47"
+      ],
+      "filename": "Living_Ledger_v5.0.0.pdf",
+      "surface": "library",
+      "mime_type": "application/pdf",
+      "size_bytes": 7081532,
+      "created_at": "2026-10-09T12:18:05+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.014170684222536183,
+      "source_type": "document",
+      "format": "pdf",
+      "relevance_tags": [
+        "provenance_crypto"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000cad881f99f1f7df8ff7628e3",
+      "file_refs": [
+        "turn271file48"
+      ],
+      "filename": "crystal_eye_ledgertrove_nas (1).html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 187056,
+      "created_at": "2026-10-16T12:50:44+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.01417041031516822,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "provenance_crypto"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_0000000013d081fd854217a83021f517",
+      "file_refs": [
+        "turn271file49"
+      ],
+      "filename": "Create Integration Roadmap.txt",
+      "surface": "library",
+      "mime_type": "text/plain",
+      "size_bytes": 2091,
+      "created_at": "2026-09-27T12:40:18.804075+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.01397506606917155,
+      "source_type": "text_or_source",
+      "format": "txt",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_0000000085f081f9a7d1e6957f2fabd4",
+      "file_refs": [
+        "turn271file50"
+      ],
+      "filename": "project_chimera_gaia_nexus_sovereign_singularity.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 92151,
+      "created_at": "2026-10-11T05:13:15+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.013974792161803586,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000a308720ea0a0482e51689e94",
+      "file_refs": [
+        "turn271file51"
+      ],
+      "filename": "NEXUS_LOCK_GUARDIAN_HUEDRIFT (1).html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 3531747,
+      "created_at": "2026-06-20T04:06:26+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.013974792161803586,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000ed3081f98a4db78af6ad9176",
+      "file_refs": [
+        "turn271file52"
+      ],
+      "filename": "ADAM_PENDING_VERIFICATION_2026-10-24.md",
+      "surface": "library",
+      "mime_type": "text/markdown",
+      "size_bytes": 9182,
+      "created_at": "2026-10-24T15:22:14.975281+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.013784807317268962,
+      "source_type": "text_or_source",
+      "format": "md",
+      "relevance_tags": [
+        "provenance_crypto"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000002bb071fd94f50c5c0e4a804e",
+      "file_refs": [
+        "turn271file53"
+      ],
+      "filename": "sarafin_nexus_v11_omnikernel.bash",
+      "surface": "library",
+      "mime_type": "text/x-shellscript",
+      "size_bytes": 23776,
+      "created_at": "2026-06-21T11:23:38+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.013784533409900998,
+      "source_type": "code_or_config",
+      "format": "bash",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000f90c8230aef8f130ee105b0b",
+      "file_refs": [
+        "turn271file54"
+      ],
+      "filename": "NEXUS_SCRIBE_v4.0.0.sh",
+      "surface": "library",
+      "mime_type": "text/x-shellscript",
+      "size_bytes": 39358873,
+      "created_at": "2026-10-14T19:14:29+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.013784533409900998,
+      "source_type": "code_or_config",
+      "format": "sh",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000636881f9a0637438877758e6",
+      "file_refs": [
+        "turn271file55"
+      ],
+      "filename": "TDOC-v5-SOURCE-REGISTER.md",
+      "surface": "library",
+      "mime_type": "text/markdown",
+      "size_bytes": 5383,
+      "created_at": "2026-10-23T14:52:40+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.013599690693796176,
+      "source_type": "text_or_source",
+      "format": "md",
+      "relevance_tags": [
+        "provenance_crypto"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "FULL_CONTENT_OPENED_AND_ASSESSED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_0000000011dc81f9a76de981ef185a9d",
+      "file_refs": [
+        "turn271file56"
+      ],
+      "filename": "project_chimera_the_nexus_chronicles_llm_integrated(1).html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 27654,
+      "created_at": "2026-09-29T17:25:02+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.013599416786428212,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000937881f9a16697cf77f7dad6",
+      "file_refs": [
+        "turn271file57"
+      ],
+      "filename": "GAIA_NEXUS_IP_PROVENANCE_REGISTRY_v1.json",
+      "surface": "library",
+      "mime_type": "application/json",
+      "size_bytes": 5994,
+      "created_at": "2026-09-25T08:50:15.637009+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.013419510513615996,
+      "source_type": "structured_data",
+      "format": "json",
+      "relevance_tags": [
+        "provenance_crypto"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "FULL_CONTENT_OPENED_AND_ASSESSED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000522481f996a6aa4babf37f6a",
+      "file_refs": [
+        "turn271file58"
+      ],
+      "filename": "YAHWEHALLAH_ALLAHYAHWEH_TDOC_v5.3.0.md",
+      "surface": "library",
+      "mime_type": "text/markdown",
+      "size_bytes": 13681,
+      "created_at": "2026-10-12T19:18:17+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.013419510513615996,
+      "source_type": "text_or_source",
+      "format": "md",
+      "relevance_tags": [
+        "provenance_crypto"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_0000000091b881f9a7da537beb19f0c4",
+      "file_refs": [
+        "turn271file59"
+      ],
+      "filename": "GAIA_GEOCORE_TDOC_v5.1.0.py",
+      "surface": "library",
+      "mime_type": "text/x-python",
+      "size_bytes": 38742,
+      "created_at": "2026-10-12T17:57:09+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.013419236606248032,
+      "source_type": "code_or_config",
+      "format": "py",
+      "relevance_tags": [
+        "provenance_crypto",
+        "math_finite_field"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "PARTIAL_CONTENT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000739c81f989e87eb97c50464b",
+      "file_refs": [
+        "turn271file60"
+      ],
+      "filename": "combined repair hologram runtime py.txt",
+      "surface": "library",
+      "mime_type": "text/plain",
+      "size_bytes": 12845,
+      "created_at": "2026-10-30T06:58:57+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.013419236606248032,
+      "source_type": "text_or_source",
+      "format": "txt",
+      "relevance_tags": [
+        "agent_orchestration"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": "possible-duplicate-combined-repair-hologram-run-12845",
+      "duplicate_confidence": "LOW_METADATA_ONLY_SAME_NAME_AND_SIZE"
+    },
+    {
+      "file_id": "file_00000000cdac81f98663f03e5e8feaed",
+      "file_refs": [
+        "turn271file61"
+      ],
+      "filename": "combined repair hologram runtime py.txt",
+      "surface": "library",
+      "mime_type": "text/plain",
+      "size_bytes": 12845,
+      "created_at": "2026-10-29T08:33:15+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.013419236606248032,
+      "source_type": "text_or_source",
+      "format": "txt",
+      "relevance_tags": [
+        "agent_orchestration"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": "possible-duplicate-combined-repair-hologram-run-12845",
+      "duplicate_confidence": "LOW_METADATA_ONLY_SAME_NAME_AND_SIZE"
+    },
+    {
+      "file_id": "file_00000000e21881f9b7f9dfcbe8975538",
+      "file_refs": [
+        "turn271file62"
+      ],
+      "filename": "unified-operator-hub-mgmt-vlan (1).html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 197244,
+      "created_at": "2026-10-25T03:29:44+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.013419236606248032,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000bd6881f9a54bdb821997ad7b",
+      "file_refs": [
+        "turn271file63"
+      ],
+      "filename": "hamiltonian_x5f_quine_x5f_self_x5f_etching.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 177735,
+      "created_at": "2026-10-24T17:08:08+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.013244071917124766,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "polyglot_parsing",
+        "math_finite_field"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000e15481f9bff45d20fc163990",
+      "file_refs": [
+        "turn271file64"
+      ],
+      "filename": "crystal_eye_ledgertrove_nas.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 187056,
+      "created_at": "2026-09-29T22:50:41+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.013243798009756802,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "provenance_crypto"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000e51c81f99d56f43a820a5b93",
+      "file_refs": [
+        "turn271file65"
+      ],
+      "filename": "Unified Systems Alignment and Decentralized Ledger Architecture.pdf",
+      "surface": "library",
+      "mime_type": "application/pdf",
+      "size_bytes": 233888,
+      "created_at": "2026-10-14T17:39:55+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.013072916259927686,
+      "source_type": "document",
+      "format": "pdf",
+      "relevance_tags": [
+        "provenance_crypto"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_0000000005a881f9ac74ff5831c42fe3",
+      "file_refs": [
+        "turn271file66"
+      ],
+      "filename": "humandroid_v6_FULL_UNMODIFIED.py",
+      "surface": "library",
+      "mime_type": "text/x-python",
+      "size_bytes": 23003,
+      "created_at": "2026-10-14T23:52:50+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.012906690000795482,
+      "source_type": "code_or_config",
+      "format": "py",
+      "relevance_tags": [
+        "cross_platform"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000007f3481f9b630730af920fe74",
+      "file_refs": [
+        "turn271file67"
+      ],
+      "filename": "Gaia-Accordion-Wallpaper.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": null,
+      "created_at": "2026-09-27T12:40:22.326049+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.012906416093427518,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000005de081f98a9915462855eeff",
+      "file_refs": [
+        "turn271file68"
+      ],
+      "filename": "SAU_Void_Playground_v5.0_NEW_COPY.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 642209,
+      "created_at": "2026-10-07T08:44:08+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.012906416093427518,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000191881f9a1871cbe920e1bf0",
+      "file_refs": [
+        "turn271file69"
+      ],
+      "filename": "Pasted text(9).txt",
+      "surface": "library",
+      "mime_type": "text/plain",
+      "size_bytes": 12416,
+      "created_at": "2026-10-30T13:11:41+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.012906416093427518,
+      "source_type": "text_or_source",
+      "format": "txt",
+      "relevance_tags": [
+        "polyglot_parsing"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "READ_ATTEMPT_FAILED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000088081fd8d22d4143d7bc52a",
+      "file_refs": [
+        "turn271file70"
+      ],
+      "filename": "Polymorphic OS Analysis(20261028-133417).txt",
+      "surface": "library",
+      "mime_type": "text/plain",
+      "size_bytes": 45214,
+      "created_at": "2026-10-28T13:34:15.383743+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.012744405028383927,
+      "source_type": "text_or_source",
+      "format": "txt",
+      "relevance_tags": [
+        "cross_platform"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_0000000049a481f9bb8ff176aef41b40",
+      "file_refs": [
+        "turn271file71"
+      ],
+      "filename": "SINGULARITY_x5f_IRC_x5f_MESH_x5f_V12_x5f_MICROTRACK_x5f_CLOCK(1).html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 1770839,
+      "created_at": "2026-10-29T08:45:22+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.012744131121015963,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_0000000040e481fd8d90cbe24ecc4bfd",
+      "file_refs": [
+        "turn271file72"
+      ],
+      "filename": "Update GitHub repositories.txt",
+      "surface": "library",
+      "mime_type": "text/plain",
+      "size_bytes": 2059,
+      "created_at": "2026-09-02T14:16:16.366770+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.012586177180282663,
+      "source_type": "text_or_source",
+      "format": "txt",
+      "relevance_tags": [
+        "cross_platform"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "FULL_CONTENT_OPENED_AND_ASSESSED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000b36c820e83805c0a45b3ef47",
+      "file_refs": [
+        "turn271file73"
+      ],
+      "filename": "TDOC-GAIA-Evolving-Void-v5.0.0.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 14978,
+      "created_at": "2026-10-23T14:52:39+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.012586177180282663,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "provenance_crypto"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000009e1881f9a759606a07bcd9f5",
+      "file_refs": [
+        "turn271file74"
+      ],
+      "filename": "GAIA_GEOCORE_TDOC_v5.1.0_QA_Receipt.json",
+      "surface": "library",
+      "mime_type": "application/json",
+      "size_bytes": 1428,
+      "created_at": "2026-10-12T17:57:14+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.012585903272914699,
+      "source_type": "structured_data",
+      "format": "json",
+      "relevance_tags": [
+        "provenance_crypto",
+        "math_finite_field"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "READ_ATTEMPT_FAILED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000004acc81f9aaf970bec2bdacce",
+      "file_refs": [
+        "turn271file75"
+      ],
+      "filename": "SINGULARITY_x5f_IRC_x5f_MESH_x5f_V12_x5f_MICROTRACK_x5f_CLOCK.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 1770839,
+      "created_at": "2026-10-06T07:39:13+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.012585903272914699,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000007c8881f9a948538a5c6d6f5a",
+      "file_refs": [
+        "turn271file76"
+      ],
+      "filename": "Pasted text(2).txt",
+      "surface": "library",
+      "mime_type": "text/plain",
+      "size_bytes": 14971,
+      "created_at": "2026-10-12T17:25:08+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.012585903272914699,
+      "source_type": "text_or_source",
+      "format": "txt",
+      "relevance_tags": [
+        "polyglot_parsing"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000265081f9a0ecd2772812930b",
+      "file_refs": [
+        "turn271file77"
+      ],
+      "filename": "Oracle Environmental Workspace Matrix v4 6 0.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 69433,
+      "created_at": "2026-10-11T05:13:14+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.01243185619262834,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "agent_orchestration"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000dcf0822f851bb7f104f498d6",
+      "file_refs": [
+        "turn271file78"
+      ],
+      "filename": "NEXUS_SCRIBE_v3.0.0.sh",
+      "surface": "library",
+      "mime_type": "text/x-shellscript",
+      "size_bytes": 810235,
+      "created_at": "2026-10-14T18:10:48+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.012431582285260376,
+      "source_type": "code_or_config",
+      "format": "sh",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000acb481f9bdec6d87afc19d96",
+      "file_refs": [
+        "turn271file79"
+      ],
+      "filename": "COPYRIGHT_AND_PROVENANCE.md",
+      "surface": "library",
+      "mime_type": "text/markdown",
+      "size_bytes": 1146,
+      "created_at": "2026-09-25T08:58:05.838057+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.012281299131502174,
+      "source_type": "text_or_source",
+      "format": "md",
+      "relevance_tags": [
+        "provenance_crypto"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "FULL_CONTENT_OPENED_AND_ASSESSED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000a23881f99d4394ddf62c5858",
+      "file_refs": [
+        "turn271file80"
+      ],
+      "filename": "living_system_preprint.tex",
+      "surface": "library",
+      "mime_type": "text/x-tex",
+      "size_bytes": 22156,
+      "created_at": "2026-10-06T11:14:20.864349+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.012281299131502174,
+      "source_type": "text_or_source",
+      "format": "tex",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_0000000095bc81f989578df904cd5197",
+      "file_refs": [
+        "turn271file81"
+      ],
+      "filename": "GAIA_SOURCE_RECOVER_v5.py",
+      "surface": "library",
+      "mime_type": "text/x-python",
+      "size_bytes": 28247,
+      "created_at": "2026-10-28T00:19:19+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.01228102522413421,
+      "source_type": "code_or_config",
+      "format": "py",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000000b1c71fba8d32f72f936e134",
+      "file_refs": [
+        "turn271file82"
+      ],
+      "filename": "Mnemonic Engine Upgrade.txt",
+      "surface": "library",
+      "mime_type": "text/plain",
+      "size_bytes": 3590,
+      "created_at": "2026-10-28T13:34:12.175447+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.012134369951367,
+      "source_type": "text_or_source",
+      "format": "txt",
+      "relevance_tags": [
+        "agent_orchestration"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "FULL_CONTENT_OPENED_AND_ASSESSED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000514c820dbf6ae3627fc87aac",
+      "file_refs": [
+        "turn271file83"
+      ],
+      "filename": "merge_studio_app_builder.html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 55843,
+      "created_at": "2026-10-14T00:33:39+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.012134369951367,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_00000000719881f990e169efc21ab0cb",
+      "file_refs": [
+        "turn271file84"
+      ],
+      "filename": "nexus_x5f_spine_x5f_no_x5f_mock_x5f_remote_x5f_only (1).html",
+      "surface": "library",
+      "mime_type": "text/html",
+      "size_bytes": 156288,
+      "created_at": "2026-09-29T23:11:18+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.012134096043999036,
+      "source_type": "text_or_source",
+      "format": "html",
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    },
+    {
+      "file_id": "file_000000008b8881f78bfa313a4c5bf7c1",
+      "file_refs": [
+        "turn271file85"
+      ],
+      "filename": "GAIA_GEOCORE_TDOC_v5.0.0.py",
+      "surface": "library",
+      "mime_type": "text/x-python",
+      "size_bytes": 17895,
+      "created_at": "2026-10-12T17:36:49+00:00",
+      "library_path": null,
+      "search_relevance_score": 0.011990665177676602,
+      "source_type": "code_or_config",
+      "format": "py",
+      "relevance_tags": [
+        "provenance_crypto",
+        "math_finite_field"
+      ],
+      "relevance_basis": "INFERRED from filename and targeted search retrieval; not a full semantic assessment",
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED"
+    }
+  ]
+}
