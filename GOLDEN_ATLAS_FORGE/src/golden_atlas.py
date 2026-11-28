@@ -1,13 +1,16 @@
-"""Deterministic Oracle and bounded strange-loop controller.
+"""Deterministic Oracle, evidence gates and bounded strange-loop controller.
 
 [SS][TDOC-META-WRAPPER-V8-§-GOLDEN-ATLAS-CORE]
 No candidate source code is executed by this module.
 """
+
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import asdict, dataclass, field
 from enum import Enum
 from hashlib import sha256
+import json
+import re
 from typing import Iterable
 
 
@@ -16,6 +19,69 @@ class Route(str, Enum):
     WATCH = "WATCH"
     SANDBOX = "SANDBOX"
     HUMAN_REVIEW = "HUMAN_REVIEW"
+
+
+class EvidenceState(str, Enum):
+    VERIFIED = "VERIFIED"
+    INFERRED = "INFERRED"
+    PROPOSED = "PROPOSED"
+    BLOCKED = "BLOCKED"
+    UNKNOWN = "UNKNOWN"
+
+
+class ApprovalState(str, Enum):
+    PENDING = "PENDING"
+    APPROVED = "APPROVED"
+    REJECTED = "REJECTED"
+
+
+@dataclass(frozen=True)
+class HumanApproval:
+    approver: str
+    evidence_ref: str
+    approved_at: str
+
+    def is_complete(self) -> bool:
+        return all(value.strip() for value in (
+            self.approver, self.evidence_ref, self.approved_at
+        ))
+
+
+@dataclass(frozen=True)
+class SourceProvenance:
+    repository: str
+    branch: str
+    commit_sha: str
+    path: str
+    blob_sha: str
+    retrieved_at: str
+    license_spdx: str | None = None
+    license_evidence_url: str | None = None
+    license_text_verified: bool = False
+    license_compatible: bool = False
+    dependencies: tuple[str, ...] = ()
+    test_evidence: tuple[str, ...] = ()
+    provenance_state: EvidenceState = EvidenceState.UNKNOWN
+
+    def can_adopt_source(self, approval: HumanApproval | None = None) -> bool:
+        identity_complete = all((
+            self.repository.strip(),
+            self.branch.strip(),
+            self.path.strip(),
+            bool(re.fullmatch(r"[0-9a-f]{40}", self.commit_sha)),
+            bool(re.fullmatch(r"[0-9a-f]{40}", self.blob_sha)),
+            self.retrieved_at.strip(),
+        ))
+        license_complete = bool(self.license_spdx and self.license_evidence_url)
+        license_reviewed = self.license_text_verified and self.license_compatible
+        human_gate = approval is not None and approval.is_complete()
+        return (
+            identity_complete
+            and license_complete
+            and license_reviewed
+            and self.provenance_state is EvidenceState.VERIFIED
+            and human_gate
+        )
 
 
 @dataclass(frozen=True)
@@ -52,9 +118,14 @@ class Decision:
     route: Route
     score: int
     reasons: tuple[str, ...]
+    fingerprint: str
 
 
 class OracleDecisionEngine:
+    """Deterministic heuristic; a score prioritizes review, never grants permission."""
+
+    POLICY_VERSION = "golden-atlas-v1.1"
+
     def decide(self, candidate: Candidate) -> Decision:
         candidate.validate()
         score = sum((
@@ -65,29 +136,97 @@ class OracleDecisionEngine:
         ))
         reasons: list[str] = []
         if candidate.archived:
-            return Decision(Route.REJECT, score, ("repository is archived",))
-        if not candidate.license_known or not candidate.provenance_known:
-            return Decision(Route.HUMAN_REVIEW, score, ("license or provenance is unverified",))
-        if candidate.security_provenance < 8:
-            return Decision(Route.HUMAN_REVIEW, score, ("security/provenance evidence is weak",))
-        if score >= 75 and candidate.tests_ci >= 9:
+            route = Route.REJECT
+            reasons.append("repository is archived")
+        elif not candidate.license_known or not candidate.provenance_known:
+            route = Route.HUMAN_REVIEW
+            reasons.append("license or provenance is unverified; source adoption blocked")
+        elif candidate.security_provenance < 8:
+            route = Route.HUMAN_REVIEW
+            reasons.append("security/provenance evidence is weak")
+        elif score >= 75 and candidate.tests_ci >= 9:
+            route = Route.SANDBOX
             reasons.append("strong candidate; isolated evaluation only")
-            return Decision(Route.SANDBOX, score, tuple(reasons))
-        if score >= 45:
-            return Decision(Route.WATCH, score, ("promising but evidence or fit is incomplete",))
-        return Decision(Route.REJECT, score, ("below minimum research threshold",))
+        elif score >= 45:
+            route = Route.WATCH
+            reasons.append("promising but evidence or fit is incomplete")
+        else:
+            route = Route.REJECT
+            reasons.append("below minimum research threshold")
+
+        fingerprint_input = {
+            "candidate": asdict(candidate),
+            "policy_version": self.POLICY_VERSION,
+            "route": route.value,
+            "score": score,
+        }
+        fingerprint = sha256(json.dumps(
+            fingerprint_input, sort_keys=True, separators=(",", ":")
+        ).encode("utf-8")).hexdigest()
+        return Decision(route, score, tuple(reasons), fingerprint)
+
+
+@dataclass
+class PatchProposal:
+    proposal_id: str
+    decision_fingerprint: str
+    summary: str
+    route: Route
+    state: ApprovalState = ApprovalState.PENDING
+    approval: HumanApproval | None = None
+
+    def approve(self, approval: HumanApproval) -> None:
+        if self.state is not ApprovalState.PENDING:
+            raise ValueError("proposal is no longer pending")
+        if self.route is Route.REJECT:
+            raise ValueError("a rejected candidate cannot be approved")
+        if not approval.is_complete():
+            raise ValueError("human approval requires approver, evidence reference and timestamp")
+        self.approval = approval
+        self.state = ApprovalState.APPROVED
+
+    def reject(self, approval: HumanApproval) -> None:
+        if self.state is not ApprovalState.PENDING:
+            raise ValueError("proposal is no longer pending")
+        if not approval.is_complete():
+            raise ValueError("human rejection requires approver, evidence reference and timestamp")
+        self.approval = approval
+        self.state = ApprovalState.REJECTED
+
+
+def create_proposal(decision: Decision, summary: str) -> PatchProposal:
+    """Create a review record. It is always PENDING; no route auto-approves it."""
+    normalized = summary.strip()
+    if not normalized:
+        raise ValueError("proposal summary is required")
+    proposal_id = sha256(
+        (decision.fingerprint + "\0" + normalized).encode("utf-8")
+    ).hexdigest()[:24]
+    return PatchProposal(
+        proposal_id=proposal_id,
+        decision_fingerprint=decision.fingerprint,
+        summary=normalized,
+        route=decision.route,
+    )
 
 
 @dataclass
 class BoundedState:
     max_cycles: int = 8
     max_queue: int = 20
+    max_depth: int = 8
     cycles: int = 0
     queue: list[str] = field(default_factory=list)
     seen: set[str] = field(default_factory=set)
     stop_reason: str | None = None
 
-    def enqueue(self, payload: str) -> bool:
+    def __post_init__(self) -> None:
+        if self.max_cycles < 1 or self.max_queue < 1 or self.max_depth < 1:
+            raise ValueError("cycle, queue and depth limits must be positive")
+
+    def enqueue(self, payload: str, depth: int = 0) -> bool:
+        if depth < 0 or depth >= self.max_depth:
+            return False
         fingerprint = sha256(payload.encode("utf-8")).hexdigest()
         if fingerprint in self.seen or len(self.queue) >= self.max_queue:
             return False
@@ -116,7 +255,7 @@ class StrangeLoop:
 
     def run(self, observations: Iterable[str]) -> list[str]:
         for item in observations:
-            self.state.enqueue(item)
+            self.state.enqueue(item, depth=0)
         processed: list[str] = []
         while self.state.queue and self.state.next_cycle():
             processed.append(self.state.queue.pop(0))
