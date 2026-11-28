@@ -1,6 +1,6 @@
 {
   "schema": "golden-atlas-connected-github-accounts/v1",
-  "retrieved_at": "2026-11-28T13:56:24.065Z",
+  "retrieved_at": "2026-11-28T15:13:35.212Z",
   "write_target": "Azazeleous/The-Golden-Atlas-Forge",
   "note": "Connector-visible repository inventory only. Zero returned repositories does not prove that an account owns no repositories; it records what this connection exposed at retrieval time.",
   "accounts": [
@@ -17,7 +17,29 @@
         "workspace_picture": null
       },
       "repository_count_returned": 0,
-      "repositories": []
+      "repositories": [],
+      "affiliation_scoped_listing": {
+        "owner_count": 1,
+        "collaborator_count": 0,
+        "organization_member_count": 0,
+        "repositories": [
+          {
+            "full_name": "crypticmetaverse/curriculum",
+            "default_branch": "master",
+            "visibility": "public",
+            "permissions": {
+              "admin": true,
+              "maintain": true,
+              "pull": true,
+              "push": true,
+              "triage": true
+            },
+            "oracle_use": "READ_ONLY"
+          }
+        ],
+        "note": "Generic list returned 0; affiliation-scoped listing and get_repo confirmed one owned repository. This identity was used read-only."
+      },
+      "connected_installations_observed": []
     },
     {
       "connected_identity": "Machackabook",
@@ -1333,7 +1355,18 @@
             "triage": true
           }
         }
-      ]
+      ],
+      "affiliation_scoped_listing": {
+        "owner_count": 100,
+        "collaborator_count": 1,
+        "organization_member_count": 11,
+        "owner_page_offsets_checked": [
+          0,
+          100
+        ],
+        "note": "Owner page at offset 100 returned 0; collaborator and organization-member lists were each paginated. Used read-only for discovery."
+      },
+      "oracle_use": "READ_ONLY"
     },
     {
       "connected_identity": "Azazeleous",
@@ -1596,7 +1629,30 @@
             "triage": true
           }
         }
-      ]
+      ],
+      "affiliation_scoped_listing": {
+        "owner_count": 8,
+        "collaborator_count": 1,
+        "organization_member_count": 11,
+        "unique_repository_count": 19,
+        "note": "One repository appears in more than one affiliation/organization view; unique count is not the sum of role counts."
+      },
+      "oracle_use": "CANONICAL_WRITE_TARGET"
     }
-  ]
+  ],
+  "write_target_details": {
+    "connected_identity": "Azazeleous",
+    "repository": "Azazeleous/The-Golden-Atlas-Forge",
+    "default_branch": "main",
+    "visibility": "public",
+    "permissions": {
+      "admin": true,
+      "maintain": true,
+      "pull": true,
+      "push": true,
+      "triage": true
+    },
+    "policy": "Only this identity is used for writes in this cycle."
+  },
+  "policy_note": "Account ownership and API permissions are provenance metadata only; they do not establish source license, correctness or approval. Machackabook and Crypticmetaverse were used read-only."
 }
