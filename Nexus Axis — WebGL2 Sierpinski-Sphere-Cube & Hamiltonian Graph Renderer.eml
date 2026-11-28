@@ -1,0 +1,2428 @@
+MIME-Version: 1.0
+Date: Wed, 25 Nov 2026 11:01:36 -0600
+Message-ID: <CALWm0gjgGSNnZo-jXpNxyrVxLT-29AgiUc9H+3847=VKrdD8RQ@mail.gmail.com>
+Subject: =?UTF-8?Q?Nexus_Axis_=E2=80=94_WebGL2_Sierpinski=2DSphere=2DCube_=26_Hamil?=
+	=?UTF-8?Q?tonian_Graph_Renderer?=
+From: Brandon Hamilton <isjohndoeyourname@gmail.com>
+To: "A. B. M. Hamilton" <machackabook@gmail.com>
+Content-Type: multipart/alternative; boundary="000000000000b83dc806611cc7d4"
+
+--000000000000b83dc806611cc7d4
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Nexus Axis =E2=80=94 WebGL2 Sierpinski-Sphere-Cube & Hamiltonian Graph Rend=
+erer
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+  <meta charset=3D"UTF-8" />
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0" />
+  <title>Nexus Axis =E2=80=94 Fragment-Shader GPU Graph &
+Sierpinski-Sphere-Cube Renderer</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body, html {
+      width: 100%; height: 100%; overflow: hidden;
+      background: #04070f; color: #e2e8f0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco,
+Consolas, monospace;
+    }
+    #gpu-viewport {
+      position: fixed; inset: 0; width: 100%; height: 100%; display:
+block; z-index: 0;
+    }
+    .hud-panel {
+      position: fixed; z-index: 10;
+      background: rgba(6, 12, 24, 0.84);
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      backdrop-filter: blur(8px);
+      border-radius: 6px; padding: 12px 14px;
+      font-size: 11px; line-height: 1.5;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.65);
+    }
+    #telemetry-panel { top: 14px; left: 14px; width: 320px; max-width:
+calc(100vw - 28px); }
+    #log-panel { bottom: 14px; left: 14px; width: 420px; max-width:
+calc(100vw - 28px); max-height: 190px; display: flex; flex-direction:
+column; }
+    #controls-panel { top: 14px; right: 14px; width: 270px; max-width:
+calc(100vw - 28px); }
+    @media (max-width: 680px) {
+      #controls-panel { top: auto; bottom: 214px; right: 14px; left:
+14px; width: auto; }
+    }
+    .panel-title {
+      color: #22d3ee; font-weight: 700; letter-spacing: 0.08em;
+      border-bottom: 1px solid rgba(34, 211, 238, 0.25);
+      padding-bottom: 5px; margin-bottom: 8px; text-transform: uppercase;
+    }
+    .row { display: flex; justify-content: space-between;
+margin-bottom: 3px; gap: 8px; }
+    .lbl { color: #94a3b8; }
+    .val { color: #f8fafc; font-weight: 600; text-align: right; }
+    #sys-log {
+      overflow-y: auto; max-height: 110px; font-size: 10px;
+      border-top: 1px solid rgba(148, 163, 184, 0.15); padding-top:
+6px; margin-top: 6px;
+    }
+    #ledger-preview { font-size: 10px; color: #a5f3fc; margin-top:
+4px; word-break: break-all; }
+    input, button, select {
+      width: 100%; margin-top: 6px; padding: 6px 8px;
+      background: #0b1528; border: 1px solid #1e3a5f;
+      color: #f8fafc; border-radius: 4px; font-family: inherit; font-size: =
+11px;
+    }
+    button {
+      background: rgba(34, 211, 238, 0.16); border-color: #22d3ee;
+      color: #22d3ee; font-weight: 700; cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    button:hover { background: #22d3ee; color: #04070f; }
+  </style>
+</head>
+<body>
+  <canvas id=3D"gpu-viewport"></canvas>
+
+  <div id=3D"telemetry-panel" class=3D"hud-panel">
+    <div class=3D"panel-title">Nexus Axis // Pixel-Grouped Router</div>
+    <div class=3D"row"><span class=3D"lbl">INV_HASH[0]:</span><span
+class=3D"val" id=3D"val-inv-hash">--</span></div>
+    <div class=3D"row"><span class=3D"lbl">EPHEMERAL_PORT:</span><span
+class=3D"val" id=3D"val-port" style=3D"color:#facc15">--</span></div>
+    <div class=3D"row"><span class=3D"lbl">TARGET_PIXEL:</span><span
+class=3D"val" id=3D"val-pixel">--</span></div>
+    <div class=3D"row"><span class=3D"lbl">MORTON_Z_IDX:</span><span
+class=3D"val" id=3D"val-morton">--</span></div>
+    <div class=3D"row"><span class=3D"lbl">SPHERICAL_COORD:</span><span
+class=3D"val" id=3D"val-sphere">--</span></div>
+    <div class=3D"row"><span class=3D"lbl">RAM_MEMBLOCK:</span><span
+class=3D"val" id=3D"val-memblock">--</span></div>
+    <div class=3D"row"><span class=3D"lbl">ACTIVE_SECTOR:</span><span
+class=3D"val" id=3D"hud-sector">--</span></div>
+    <div class=3D"row"><span class=3D"lbl">PORT_BINDING:</span><span
+class=3D"val" id=3D"hud-port">--</span></div>
+  </div>
+
+  <div id=3D"controls-panel" class=3D"hud-panel">
+    <div class=3D"panel-title">Hamiltonian & Gate Controls</div>
+    <input id=3D"seed-input" type=3D"text"
+value=3D"HAMILTONIAN-137451921129154222|040592" />
+    <select id=3D"mode-select">
+      <option value=3D"0">Mode 0: Sierpinski + Sphere + Contours</option>
+      <option value=3D"1">Mode 1: Hamiltonian Phase Field Only</option>
+      <option value=3D"2">Mode 2: Spherical Manifold Shell</option>
+    </select>
+    <button id=3D"btn-derive">Re-Derive & Run Gate Loop</button>
+  </div>
+
+  <div id=3D"log-panel" class=3D"hud-panel">
+    <div class=3D"panel-title">Ledger & Permission Gate Orchestrator</div>
+    <div id=3D"ledger-preview"></div>
+    <div id=3D"sys-log"></div>
+  </div>
+
+  <script>
+    /* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D
+     * Fragment-Shader GPU Graph & Sierpinski-Sphere-Cube Renderer
+     * =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D
+*/
+    const MASK32 =3D 0xFFFFFFFF;
+    const GRID_COLS =3D 32;
+    const GRID_ROWS =3D 18;
+    const TOTAL_CELLS =3D GRID_COLS * GRID_ROWS; // 576 Pixel-Grouped
+Engram Nuclei
+
+    // Direct RAM TypedArray backing store (Zero-copy upload to GPU texture=
+)
+    // Layout per cell (4 bytes =3D RGBA8): [energy, portNorm,
+mutationPhase, gateState]
+    const ramMemblockBuffer =3D new Uint8Array(TOTAL_CELLS * 4);
+    const ledgerChain =3D [];
+
+    const state =3D {
+      seed: 'HAMILTONIAN-137451921129154222|040592',
+      forwardDigest: new Uint32Array(8),
+      inverseDigest: new Uint32Array(8),
+      dynamicPort: 49152,
+      targetPixel: { x: 0, y: 0 },
+      targetCell: { col: 0, row: 0, idx: 0 },
+      mortonCode: 0,
+      spherical: { r: 1.0, theta: 0, phi: 0 },
+      kappa: 1.18,
+      latticeMode: 0,
+      hamiltonianEnergy: 1.0,
+      gateStage: 'PROMOTED',
+      pointer: { x: 0, y: 0, normX: 0.5, normY: 0.5 },
+      hoverCell: { col: 16, row: 9, idx: 9 * GRID_COLS + 16 },
+      permissions: {
+        RAM_DIRECT_BUFFER: true,
+        GPU_PIXEL_DISPATCH: true,
+        EPHEMERAL_PORT_BIND: true,
+        LEDGER_APPEND_ONLY: true,
+        EXTERNAL_SHELL_EXEC: false // Enforced sandbox invariant
+      }
+    };
+
+    const sysLogEl =3D document.getElementById('sys-log');
+    function logEvent(tag, msg, color =3D '#34d399') {
+      const ts =3D new Date().toISOString().split('T')[1].slice(0, 11);
+      const line =3D document.createElement('div');
+      line.innerHTML =3D `<span style=3D"color:#64748b">[${ts}]</span>
+<strong style=3D"color:${color}">[${tag}]</strong> ${msg}`;
+      sysLogEl.appendChild(line);
+      sysLogEl.scrollTop =3D sysLogEl.scrollHeight;
+      while (sysLogEl.children.length > 60) {
+        sysLogEl.removeChild(sysLogEl.firstChild);
+      }
+    }
+
+    // --------------------------------------------------------------------=
+-----
+    // 1. Cryptographic ARX-256 & Inverse Hash Bit-Reversal Engine
+    // --------------------------------------------------------------------=
+-----
+    function rotl32(v, r) {
+      return ((v << r) | (v >>> (32 - r))) >>> 0;
+    }
+
+    function reverseBits32(n) {
+      n =3D ((n >>> 1) & 0x55555555) | ((n & 0x55555555) << 1);
+      n =3D ((n >>> 2) & 0x33333333) | ((n & 0x33333333) << 2);
+      n =3D ((n >>> 4) & 0x0F0F0F0F) | ((n & 0x0F0F0F0F) << 4);
+      n =3D ((n >>> 8) & 0x00FF00FF) | ((n & 0x00FF00FF) << 8);
+      return ((n >>> 16) | (n << 16)) >>> 0;
+    }
+
+    function encodeMorton2D(x, y) {
+      let xx =3D x & 0xFFFF;
+      let yy =3D y & 0xFFFF;
+      xx =3D (xx | (xx << 8)) & 0x00FF00FF;
+      xx =3D (xx | (xx << 4)) & 0x0F0F0F0F;
+      xx =3D (xx | (xx << 2)) & 0x33333333;
+      xx =3D (xx | (xx << 1)) & 0x55555555;
+      yy =3D (yy | (yy << 8)) & 0x00FF00FF;
+      yy =3D (yy | (yy << 4)) & 0x0F0F0F0F;
+      yy =3D (yy | (yy << 2)) & 0x33333333;
+      yy =3D (yy | (yy << 1)) & 0x55555555;
+      return (xx | (yy << 1)) >>> 0;
+    }
+
+    async function computeSovereignHashAndInverse(seedStr) {
+      const encoder =3D new TextEncoder();
+      const data =3D encoder.encode(seedStr);
+      let hashWords =3D new Uint32Array(8);
+
+      if (window.crypto && window.crypto.subtle) {
+        const digestBuf =3D await window.crypto.subtle.digest('SHA-256', da=
+ta);
+        const view =3D new DataView(digestBuf);
+        for (let i =3D 0; i < 8; i++) {
+          hashWords[i] =3D view.getUint32(i * 4, false);
+        }
+      } else {
+        const iv =3D [0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a,
+0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19];
+        hashWords.set(iv);
+        for (let i =3D 0; i < data.length; i++) {
+          const idx =3D i & 7;
+          hashWords[idx] =3D (rotl32(hashWords[idx] ^ data[i], 7) +
+0x9e3779b9) >>> 0;
+        }
+      }
+
+      // Apply ARX mixing rounds for sovereign entropy diffusion
+      for (let round =3D 0; round < 4; round++) {
+        for (let i =3D 0; i < 8; i++) {
+          const next =3D hashWords[(i + 1) & 7];
+          const prev =3D hashWords[(i + 7) & 7];
+          hashWords[i] =3D (rotl32((hashWords[i] + next) >>> 0, 11) ^ prev)=
+ >>> 0;
+        }
+      }
+
+      state.forwardDigest.set(hashWords);
+
+      // Inverse digest via word-order inversion + 32-bit bit-reversal
++ Weyl twist
+      for (let i =3D 0; i < 8; i++) {
+        const rev =3D reverseBits32(hashWords[7 - i]);
+        state.inverseDigest[i] =3D (rev ^ ((0x9e3779b9 * (i + 1)) >>> 0)) >=
+>> 0;
+      }
+
+      // Derive Ephemeral Port in [49152..65535]
+      state.dynamicPort =3D 49152 + (state.inverseDigest[0] % 16384);
+
+      // Map inverse digest to target grid cell & viewport pixel
+      const col =3D state.inverseDigest[1] % GRID_COLS;
+      const row =3D state.inverseDigest[2] % GRID_ROWS;
+      const idx =3D row * GRID_COLS + col;
+      state.targetCell =3D { col, row, idx };
+
+      const vw =3D Math.max(1, window.innerWidth);
+      const vh =3D Math.max(1, window.innerHeight);
+      state.targetPixel =3D {
+        x: Math.floor(((col + 0.5) / GRID_COLS) * vw),
+        y: Math.floor(((row + 0.5) / GRID_ROWS) * vh)
+      };
+
+      // Compute Morton Z-Order Curve Index
+      state.mortonCode =3D encodeMorton2D(col, row);
+
+      // Spherical Manifold Projection (r, theta, phi)
+      const u =3D (state.inverseDigest[3] >>> 0) / MASK32;
+      const v =3D (state.inverseDigest[4] >>> 0) / MASK32;
+      const theta =3D u * Math.PI * 2.0;
+      const phi =3D Math.acos(2.0 * v - 1.0);
+      state.spherical =3D { r: 1.0, theta, phi };
+
+      // Symplectic Hamiltonian Energy & Kappa Coupling
+      const hRaw =3D ((state.inverseDigest[5] >>> 0) / MASK32);
+      state.hamiltonianEnergy =3D +(0.65 + hRaw * 0.70).toFixed(4);
+      state.kappa =3D +(0.95 + ((state.inverseDigest[6] >>> 0) / MASK32)
+* 0.55).toFixed(4);
+
+      return state.inverseDigest;
+    }
+
+    // --------------------------------------------------------------------=
+-----
+    // 2. Direct RAM Memblock Populate & Permission Gate Ledger Orchestrato=
+r
+    // --------------------------------------------------------------------=
+-----
+    function populateRamMemblock(timeSec =3D 0) {
+      const targetIdx =3D state.targetCell.idx;
+      const portNorm =3D Math.floor(((state.dynamicPort - 49152) /
+16383) * 255) & 0xFF;
+
+      for (let r =3D 0; r < GRID_ROWS; r++) {
+        for (let c =3D 0; c < GRID_COLS; c++) {
+          const i =3D r * GRID_COLS + c;
+          const base =3D i * 4;
+
+          // Deterministic cell hash wave mixed with target resonance
+          const wave =3D Math.sin(c * 0.35 + r * 0.45 +
+state.hamiltonianEnergy * 4.0 + timeSec * 1.4);
+          const dist =3D Math.hypot(c - state.targetCell.col, r -
+state.targetCell.row);
+          const resonance =3D Math.exp(-dist * 0.28);
+
+          const energyByte =3D Math.min(255, Math.max(0,
+Math.floor((0.45 + 0.35 * wave + 0.45 * resonance) * 255)));
+          const phaseByte =3D ((state.inverseDigest[i & 7] >>> ((i % 4)
+* 8)) + Math.floor(timeSec * 24)) & 0xFF;
+          const gateByte =3D (i =3D=3D=3D targetIdx) ? 255 : (i =3D=3D=3D
+state.hoverCell.idx ? 192 : 96);
+
+          ramMemblockBuffer[base + 0] =3D energyByte; // R: Hamiltonian
+energy density
+          ramMemblockBuffer[base + 1] =3D portNorm;   // G: Normalized
+ephemeral port binding
+          ramMemblockBuffer[base + 2] =3D phaseByte;  // B: Symplectic
+mutation phase
+          ramMemblockBuffer[base + 3] =3D gateByte;   // A: Permission gate=
+ state
+        }
+      }
+    }
+
+    function runPermissionGateLoop() {
+      // Enforce sandbox invariant: EXTERNAL_SHELL_EXEC must remain false
+      if (state.permissions.EXTERNAL_SHELL_EXEC !=3D=3D false) {
+        state.permissions.EXTERNAL_SHELL_EXEC =3D false;
+        state.gateStage =3D 'QUARANTINED';
+        logEvent('GATE_ALERT', 'Sandbox invariant violation blocked:
+EXTERNAL_SHELL_EXEC forced FALSE', '#f87171');
+        return false;
+      }
+
+      const requiredCaps =3D [
+        'RAM_DIRECT_BUFFER',
+        'GPU_PIXEL_DISPATCH',
+        'EPHEMERAL_PORT_BIND',
+        'LEDGER_APPEND_ONLY'
+      ];
+
+      for (const cap of requiredCaps) {
+        if (!state.permissions[cap]) {
+          state.gateStage =3D 'DENIED';
+          logEvent('GATE_DENY', `Missing required capability: ${cap}`,
+'#f87171');
+          return false;
+        }
+      }
+
+      state.gateStage =3D 'PROMOTED';
+      const prevHash =3D ledgerChain.length > 0
+        ? ledgerChain[ledgerChain.length - 1].blockHash
+        : '00000000';
+
+      const invHex =3D state.inverseDigest[0].toString(16).padStart(8,
+'0').toUpperCase();
+      const rawSig =3D
+`${prevHash}:${invHex}:${state.dynamicPort}:${state.mortonCode}`;
+      let sigAcc =3D 0x811c9dc5;
+      for (let i =3D 0; i < rawSig.length; i++) {
+        sigAcc ^=3D rawSig.charCodeAt(i);
+        sigAcc =3D Math.imul(sigAcc, 0x01000193) >>> 0;
+      }
+      const blockHash =3D sigAcc.toString(16).padStart(8, '0').toUpperCase(=
+);
+
+      const entry =3D {
+        seq: ledgerChain.length + 1,
+        port: state.dynamicPort,
+        morton: state.mortonCode,
+        stage: state.gateStage,
+        blockHash
+      };
+      ledgerChain.push(entry);
+      if (ledgerChain.length > 32) ledgerChain.shift();
+
+      document.getElementById('ledger-preview').textContent =3D
+        `CHAIN[#${entry.seq}] PREV:${prevHash} -> CUR:${blockHash} |
+GATE:${entry.stage}`;
+
+      logEvent(
+        'GATE_PASS',
+        `Port :${state.dynamicPort} bound to
+Cell(${state.targetCell.col},${state.targetCell.row})
+Z=3D${state.mortonCode} [H=3D${state.hamiltonianEnergy}]`,
+        '#22d3ee'
+      );
+      return true;
+    }
+
+    function updateTelemetryHUD() {
+      const inv0 =3D '0x' +
+state.inverseDigest[0].toString(16).padStart(8, '0').toUpperCase();
+      document.getElementById('val-inv-hash').textContent =3D inv0;
+      document.getElementById('val-port').textContent =3D
+`127.0.0.1:${state.dynamicPort}`;
+      document.getElementById('val-pixel').textContent =3D
+`(${state.targetPixel.x}, ${state.targetPixel.y})
+[${state.targetCell.col},${state.targetCell.row}]`;
+      document.getElementById('val-morton').textContent =3D
+`0x${state.mortonCode.toString(16).toUpperCase()}
+(${state.mortonCode})`;
+      document.getElementById('val-sphere').textContent =3D
+`=CE=B8=3D${state.spherical.theta.toFixed(2)}
+=CF=86=3D${state.spherical.phi.toFixed(2)}`;
+      document.getElementById('val-memblock').textContent =3D
+`${ramMemblockBuffer.byteLength}B (576=C3=97RGBA8)`;
+      document.getElementById('hud-sector').textContent =3D
+`SECTOR_${state.hoverCell.col}_${state.hoverCell.row}
+(H=3D${state.hamiltonianEnergy})`;
+      document.getElementById('hud-port').textContent =3D
+`UDP/TCP:${state.dynamicPort} [${state.gateStage}]`;
+    }
+
+    // --------------------------------------------------------------------=
+-----
+    // 3. WebGL2 Fragment-Shader Pipeline (Sierpinski + Sphere +
+Symplectic Contours)
+    // --------------------------------------------------------------------=
+-----
+    const canvas =3D document.getElementById('gpu-viewport');
+    const gl =3D canvas.getContext('webgl2', { antialias: true,
+powerPreference: 'high-performance' });
+
+    const VERTEX_SHADER_SRC =3D `#version 300 es
+      precision highp float;
+      const vec2 POS[3] =3D vec2[3](
+        vec2(-1.0, -1.0),
+        vec2( 3.0, -1.0),
+        vec2(-1.0,  3.0)
+      );
+      out vec2 vUv;
+      void main() {
+        vec2 p =3D POS[gl_VertexID];
+        vUv =3D p * 0.5 + 0.5;
+        gl_Position =3D vec4(p, 0.0, 1.0);
+      }
+    `;
+
+    const FRAGMENT_SHADER_SRC =3D `#version 300 es
+      precision highp float;
+
+      in vec2 vUv;
+      out vec4 fragColor;
+
+      uniform vec2 uResolution;
+      uniform float uTime;
+      uniform vec2 uPointer;
+      uniform vec2 uTargetCell;
+      uniform vec2 uHoverCell;
+      uniform vec2 uGridDim;
+      uniform float uKappa;
+      uniform float uEnergy;
+      uniform int uMode;
+      uniform vec3 uSphereAngles; // (r, theta, phi)
+      uniform sampler2D uMemblockTex;
+
+      const float PI =3D 3.14159265359 <(415)%20926-5359>;
+
+      mat2 rot2(float a) {
+        float c =3D cos(a), s =3D sin(a);
+        return mat2(c, -s, s, c);
+      }
+
+      // Symplectic Hamiltonian H(q, p) =3D 0.5 * p^2 - kappa * cos(q) + co=
+upling
+      float hamiltonianField(vec2 qp, float t) {
+        float q =3D qp.x * PI * 2.2 + uSphereAngles.y;
+        float p =3D qp.y * 2.4 + sin(t * 0.4 + uSphereAngles.z) * 0.35;
+        float h =3D 0.5 * p * p - uKappa * cos(q) + 0.25 * sin(q - p + t * =
+0.5);
+        return h;
+      }
+
+      // 3D Sierpinski Tetrahedron / Octahedral Kaleidoscopic Fold SDF
+      float sdSierpinski(vec3 z, float scale) {
+        vec3 a1 =3D vec3( 1.0,  1.0,  1.0);
+        vec3 a2 =3D vec3(-1.0, -1.0,  1.0);
+        vec3 a3 =3D vec3( 1.0, -1.0, -1.0);
+        vec3 a4 =3D vec3(-1.0,  1.0, -1.0);
+        float d;
+        for (int n =3D 0; n < 7; n++) {
+          vec3 c =3D a1;
+          float dist =3D length(z - a1);
+          d =3D length(z - a2); if (d < dist) { dist =3D d; c =3D a2; }
+          d =3D length(z - a3); if (d < dist) { dist =3D d; c =3D a3; }
+          d =3D length(z - a4); if (d < dist) { dist =3D d; c =3D a4; }
+          z =3D scale * z - c * (scale - 1.0);
+        }
+        return length(z) * pow(scale, -7.0);
+      }
+
+      // Bounding Cube SDF
+      float sdBox(vec3 p, vec3 b) {
+        vec3 q =3D abs(p) - b;
+        return length(max(q, 0.0)) + min(max(q.x, max(q.y, q.z)), 0.0);
+      }
+
+      // Scene SDF combining Sierpinski Lattice, Spherical Shell &
+Bounding Cube Frame
+      vec2 mapScene(vec3 p) {
+        p.xz *=3D rot2(uTime * 0.24 + (uPointer.x - 0.5) * 2.2);
+        p.yz *=3D rot2(uTime * 0.16 + (uPointer.y - 0.5) * 1.6);
+
+        float dSierp =3D sdSierpinski(p * 1.15, 2.0) / 1.15;
+        float dSphere =3D abs(length(p) - (0.86 + 0.04 * sin(uTime * 1.8
++ uEnergy * 3.0))) - 0.012;
+
+        // Wireframe bounding cube edges
+        float cubeOuter =3D sdBox(p, vec3(0.95));
+        float cubeInnerX =3D sdBox(p, vec3(1.10, 0.89, 0.89));
+        float cubeInnerY =3D sdBox(p, vec3(0.89, 1.10, 0.89));
+        float cubeInnerZ =3D sdBox(p, vec3(0.89, 0.89, 1.10));
+        float dCubeFrame =3D max(cubeOuter, -min(cubeInnerX,
+min(cubeInnerY, cubeInnerZ)));
+
+        float matId =3D 0.0;
+        float d =3D dSierp;
+        if (uMode =3D=3D 2) {
+          d =3D min(dSphere, dCubeFrame);
+          matId =3D (dSphere < dCubeFrame) ? 1.0 : 2.0;
+        } else {
+          if (dSphere < d) { d =3D dSphere; matId =3D 1.0; }
+          if (dCubeFrame < d) { d =3D dCubeFrame; matId =3D 2.0; }
+        }
+        return vec2(d, matId);
+      }
+
+      vec3 calcNormal(vec3 p) {
+        vec2 e =3D vec2(0.0015, -0.0015);
+        return normalize(
+          e.xyy * mapScene(p + e.xyy).x +
+          e.yyx * mapScene(p + e.yyx).x +
+          e.yxy * mapScene(p + e.yxy).x +
+          e.xxx * mapScene(p + e.xxx).x
+        );
+      }
+
+      void main() {
+        vec2 uv =3D vUv;
+        vec2 aspectUv =3D (gl_FragCoord.xy - 0.5 * uResolution.xy) /
+uResolution.y;
+
+        // Sample 32x18 RAM Memblock Texture for current pixel-grouped cell
+        vec2 cellCoord =3D floor(uv * uGridDim);
+        vec2 cellLocal =3D fract(uv * uGridDim);
+        vec4 memData =3D texture(uMemblockTex, (cellCoord + 0.5) / uGridDim=
+);
+
+        // 1. Background Symplectic Hamiltonian Phase-Space Contours
+        float hVal =3D hamiltonianField(aspectUv * 1.65, uTime);
+        float contourWave =3D abs(fract(hVal * 3.2) - 0.5);
+        float contourLine =3D smoothstep(0.045, 0.008, contourWave);
+
+        vec3 baseBg =3D mix(
+          vec3(0.015, 0.028, 0.062),
+          vec3(0.035, 0.110, 0.185),
+          clamp(0.5 + 0.35 * sin(hVal * 2.5 + memData.b * PI), 0.0, 1.0)
+        );
+        vec3 col =3D baseBg + vec3(0.06, 0.48, 0.62) * contourLine * 0.42;
+
+        // Subtle 32x18 Pixel-Grouped Lattice Grid & Memblock Energy Glow
+        float gridBorder =3D smoothstep(0.035, 0.0, min(cellLocal.x,
+cellLocal.y)) +
+                           smoothstep(0.965, 1.0, max(cellLocal.x,
+cellLocal.y));
+        col +=3D vec3(0.05, 0.22, 0.32) * gridBorder * 0.28;
+        col +=3D vec3(0.02, 0.16, 0.24) * memData.r * 0.22;
+
+        // 2. Raymarching 3D Sierpinski-Sphere-Cube Manifold (Modes 0 & 2)
+        if (uMode !=3D 1) {
+          vec3 ro =3D vec3(0.0, 0.0, 2.65);
+          vec3 rd =3D normalize(vec3(aspectUv, -1.45));
+
+          float t =3D 0.0;
+          float hitMat =3D -1.0;
+          float minDist =3D 100.0;
+
+          for (int i =3D 0; i < 64; i++) {
+            vec3 pos =3D ro + rd * t;
+            vec2 res =3D mapScene(pos);
+            minDist =3D min(minDist, res.x);
+            if (res.x < 0.0018) {
+              hitMat =3D res.y;
+              break;
+            }
+            t +=3D res.x * 0.85;
+            if (t > 5.5) break;
+          }
+
+          if (hitMat >=3D 0.0) {
+            vec3 hitPos =3D ro + rd * t;
+            vec3 n =3D calcNormal(hitPos);
+            vec3 lightDir =3D normalize(vec3(0.65, 0.85, 0.75));
+            float diff =3D max(dot(n, lightDir), 0.0);
+            float fresnel =3D pow(1.0 - max(dot(n, -rd), 0.0), 3.0);
+
+            vec3 matCol =3D vec3(0.13, 0.82, 0.93); // Cyan Sierpinski latt=
+ice
+            if (hitMat > 0.5 && hitMat < 1.5) {
+              matCol =3D vec3(0.98, 0.78, 0.18); // Gold spherical manifold=
+ shell
+            } else if (hitMat >=3D 1.5) {
+              matCol =3D vec3(0.38, 0.95, 0.68); // Emerald cube boundary f=
+rame
+            }
+
+            vec3 shaded =3D matCol * (0.22 + 0.78 * diff) + vec3(0.45,
+0.92, 1.0) * fresnel * 0.65;
+            col =3D mix(col, shaded, 0.92);
+          } else {
+            // Volumetric atmospheric halo around fractal manifold
+            float glow =3D exp(-minDist * 14.0);
+            col +=3D vec3(0.08, 0.55, 0.72) * glow * 0.45;
+          }
+        }
+
+        // 3. Target Cell Highlight (Cryptographic Ephemeral Port Anchor)
+        // Flip Y for grid row alignment with top-left HUD coordinates
+        vec2 topDownCell =3D vec2(cellCoord.x, (uGridDim.y - 1.0) - cellCoo=
+rd.y);
+        float isTarget =3D step(length(topDownCell - uTargetCell), 0.1);
+        if (isTarget > 0.5) {
+          float pulse =3D 0.65 + 0.35 * sin(uTime * 6.0);
+          float boxEdge =3D smoothstep(0.08, 0.0, min(cellLocal.x, cellLoca=
+l.y)) +
+                          smoothstep(0.92, 1.0, max(cellLocal.x, cellLocal.=
+y));
+          col =3D mix(col, vec3(0.98, 0.80, 0.15), 0.25 * pulse);
+          col +=3D vec3(1.0, 0.85, 0.20) * clamp(boxEdge, 0.0, 1.0) * pulse=
+;
+        }
+
+        // 4. Interactive Hover Cell Highlight
+        float isHover =3D step(length(topDownCell - uHoverCell), 0.1);
+        if (isHover > 0.5) {
+          float hoverEdge =3D smoothstep(0.06, 0.0, min(cellLocal.x,
+cellLocal.y)) +
+                            smoothstep(0.94, 1.0, max(cellLocal.x,
+cellLocal.y));
+          col +=3D vec3(0.15, 0.92, 0.98) * clamp(hoverEdge, 0.0, 1.0) * 0.=
+85;
+        }
+
+        // Subtle CRT/Telemetry vignette
+        float vig =3D 1.0 - 0.28 * dot(aspectUv, aspectUv);
+        col *=3D clamp(vig, 0.35, 1.0);
+
+        fragColor =3D vec4(col, 1.0);
+      }
+    `;
+
+    function compileShader(type, src) {
+      const shader =3D gl.createShader(type);
+      gl.shaderSource(shader, src);
+      gl.compileShader(shader);
+      if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) {
+        const err =3D gl.getShaderInfoLog(shader);
+        logEvent('SHADER_ERR', err, '#f87171');
+        gl.deleteShader(shader);
+        return null;
+      }
+      return shader;
+    }
+
+    let program =3D null;
+    let memblockTexture =3D null;
+    let uniforms =3D {};
+
+    function initWebGL2Pipeline() {
+      if (!gl) {
+        logEvent('WEBGL_ERR', 'WebGL2 context unavailable in this
+browser.', '#f87171');
+        return false;
+      }
+
+      const vs =3D compileShader(gl.VERTEX_SHADER, VERTEX_SHADER_SRC);
+      const fs =3D compileShader(gl.FRAGMENT_SHADER, FRAGMENT_SHADER_SRC);
+      if (!vs || !fs) return false;
+
+      program =3D gl.createProgram();
+      gl.attachShader(program, vs);
+      gl.attachShader(program, fs);
+      gl.linkProgram(program);
+
+      if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
+        logEvent('LINK_ERR', gl.getProgramInfoLog(program), '#f87171');
+        return false;
+      }
+
+      gl.useProgram(program);
+
+      uniforms =3D {
+        uResolution: gl.getUniformLocation(program, 'uResolution'),
+        uTime: gl.getUniformLocation(program, 'uTime'),
+        uPointer: gl.getUniformLocation(program, 'uPointer'),
+        uTargetCell: gl.getUniformLocation(program, 'uTargetCell'),
+        uHoverCell: gl.getUniformLocation(program, 'uHoverCell'),
+        uGridDim: gl.getUniformLocation(program, 'uGridDim'),
+        uKappa: gl.getUniformLocation(program, 'uKappa'),
+        uEnergy: gl.getUniformLocation(program, 'uEnergy'),
+        uMode: gl.getUniformLocation(program, 'uMode'),
+        uSphereAngles: gl.getUniformLocation(program, 'uSphereAngles'),
+        uMemblockTex: gl.getUniformLocation(program, 'uMemblockTex')
+      };
+
+      // Create 32x18 RGBA8 Texture Bridge for Direct RAM Memblock Upload
+      memblockTexture =3D gl.createTexture();
+      gl.activeTexture(gl.TEXTURE0);
+      gl.bindTexture(gl.TEXTURE_2D, memblockTexture);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      gl.texImage2D(
+        gl.TEXTURE_2D, 0, gl.RGBA,
+        GRID_COLS, GRID_ROWS, 0,
+        gl.RGBA, gl.UNSIGNED_BYTE, ramMemblockBuffer
+      );
+
+      gl.uniform1i(uniforms.uMemblockTex, 0);
+      gl.uniform2f(uniforms.uGridDim, GRID_COLS, GRID_ROWS);
+
+      const emptyVao =3D gl.createVertexArray();
+      gl.bindVertexArray(emptyVao);
+
+      logEvent('GPU_READY', 'WebGL2 Fragment Graph & 32x18 RGBA8
+Texture Bridge online.', '#34d399');
+      return true;
+    }
+
+    function uploadRamMemblockToGPU() {
+      if (!gl || !memblockTexture) return;
+      gl.activeTexture(gl.TEXTURE0);
+      gl.bindTexture(gl.TEXTURE_2D, memblockTexture);
+      gl.texSubImage2D(
+        gl.TEXTURE_2D, 0,
+        0, 0, GRID_COLS, GRID_ROWS,
+        gl.RGBA, gl.UNSIGNED_BYTE, ramMemblockBuffer
+      );
+    }
+
+    function resizeViewport() {
+      const dpr =3D Math.min(window.devicePixelRatio || 1, 2);
+      const w =3D Math.floor(window.innerWidth * dpr);
+      const h =3D Math.floor(window.innerHeight * dpr);
+      if (canvas.width !=3D=3D w || canvas.height !=3D=3D h) {
+        canvas.width =3D w;
+        canvas.height =3D h;
+      }
+      if (gl) {
+        gl.viewport(0, 0, canvas.width, canvas.height);
+      }
+      state.targetPixel =3D {
+        x: Math.floor(((state.targetCell.col + 0.5) / GRID_COLS) *
+window.innerWidth),
+        y: Math.floor(((state.targetCell.row + 0.5) / GRID_ROWS) *
+window.innerHeight)
+      };
+    }
+
+    // --------------------------------------------------------------------=
+-----
+    // 4. Interactive Event Listeners & Main Render Loop
+    // --------------------------------------------------------------------=
+-----
+    function updatePointerPosition(clientX, clientY) {
+      const vw =3D Math.max(1, window.innerWidth);
+      const vh =3D Math.max(1, window.innerHeight);
+      state.pointer.x =3D clientX;
+      state.pointer.y =3D clientY;
+      state.pointer.normX =3D Math.min(1, Math.max(0, clientX / vw));
+      state.pointer.normY =3D Math.min(1, Math.max(0, clientY / vh));
+
+      const col =3D Math.min(GRID_COLS - 1, Math.max(0,
+Math.floor(state.pointer.normX * GRID_COLS)));
+      const row =3D Math.min(GRID_ROWS - 1, Math.max(0,
+Math.floor(state.pointer.normY * GRID_ROWS)));
+      state.hoverCell =3D { col, row, idx: row * GRID_COLS + col };
+      document.getElementById('hud-sector').textContent =3D
+        `SECTOR_${col}_${row} (H=3D${state.hamiltonianEnergy})`;
+    }
+
+    window.addEventListener('pointermove', (e) =3D> {
+      updatePointerPosition(e.clientX, e.clientY);
+    });
+
+    window.addEventListener('pointerdown', (e) =3D> {
+      if (e.target.closest('.hud-panel')) return;
+      updatePointerPosition(e.clientX, e.clientY);
+      // Clicking a cell locks it as the active target sector &
+appends to ledger
+      state.targetCell =3D { ...state.hoverCell };
+      state.mortonCode =3D encodeMorton2D(state.targetCell.col,
+state.targetCell.row);
+      state.targetPixel =3D {
+        x: Math.floor(((state.targetCell.col + 0.5) / GRID_COLS) *
+window.innerWidth),
+        y: Math.floor(((state.targetCell.row + 0.5) / GRID_ROWS) *
+window.innerHeight)
+      };
+      runPermissionGateLoop();
+      updateTelemetryHUD();
+    });
+
+    window.addEventListener('resize', () =3D> {
+      resizeViewport();
+      updateTelemetryHUD();
+    });
+
+    document.getElementById('mode-select').addEventListener('change', (e) =
+=3D> {
+      state.latticeMode =3D parseInt(e.target.value, 10) || 0;
+      logEvent('MODE_SET', `Switched renderer pipeline to Mode
+${state.latticeMode}`, '#a5f3fc');
+    });
+
+    async function executeDerivationCycle() {
+      const inputVal =3D document.getElementById('seed-input').value.trim()=
+;
+      state.seed =3D inputVal || 'HAMILTONIAN-DEFAULT-SEED';
+      await computeSovereignHashAndInverse(state.seed);
+      populateRamMemblock(performance.now() * 0.001);
+      uploadRamMemblockToGPU();
+      runPermissionGateLoop();
+      updateTelemetryHUD();
+    }
+
+    document.getElementById('btn-derive').addEventListener('click', () =3D>=
+ {
+      executeDerivationCycle();
+    });
+
+    function renderLoop(nowMs) {
+      const timeSec =3D nowMs * 0.001;
+
+      if (gl && program) {
+        populateRamMemblock(timeSec);
+        uploadRamMemblockToGPU();
+
+        gl.uniform2f(uniforms.uResolution, canvas.width, canvas.height);
+        gl.uniform1f(uniforms.uTime, timeSec);
+        gl.uniform2f(uniforms.uPointer, state.pointer.normX,
+state.pointer.normY);
+        gl.uniform2f(uniforms.uTargetCell, state.targetCell.col,
+state.targetCell.row);
+        gl.uniform2f(uniforms.uHoverCell, state.hoverCell.col,
+state.hoverCell.row);
+        gl.uniform1f(uniforms.uKappa, state.kappa);
+        gl.uniform1f(uniforms.uEnergy, state.hamiltonianEnergy);
+        gl.uniform1i(uniforms.uMode, state.latticeMode);
+        gl.uniform3f(uniforms.uSphereAngles, state.spherical.r,
+state.spherical.theta, state.spherical.phi);
+
+        gl.drawArrays(gl.TRIANGLES, 0, 3);
+      }
+
+      requestAnimationFrame(renderLoop);
+    }
+
+    // Bootstrap Pipeline
+    (async function boot() {
+      resizeViewport();
+      initWebGL2Pipeline();
+      await executeDerivationCycle();
+      requestAnimationFrame(renderLoop);
+    })();
+  </script>
+</body>
+</html>
+
+--000000000000b83dc806611cc7d4
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><div><h1 style=3D"font-size:24px;font-weight:700">Nexus Ax=
+is =E2=80=94 WebGL2 Sierpinski-Sphere-Cube &amp; Hamiltonian Graph Renderer=
+</h1><div style=3D"font-size:16px;font-weight:500"></div></div><div style=
+=3D"background-color:#f4f6f7;padding:16px;display:flex;overflow-x:auto" dir=
+=3D"ltr"><pre style=3D"margin:0;overflow:auto hidden"><code><span>&lt;!DOCT=
+YPE html&gt;
+&lt;</span><span style=3D"color:#9334e6">html</span><span> lang=3D</span><s=
+pan style=3D"color:#188038">&quot;en&quot;</span><span>&gt;
+&lt;</span><span style=3D"color:#9334e6">head</span><span>&gt;
+  &lt;</span><span style=3D"color:#9334e6">meta</span><span> charset=3D</sp=
+an><span style=3D"color:#188038">&quot;UTF-8&quot;</span><span> /&gt;
+  &lt;</span><span style=3D"color:#9334e6">meta</span><span> name=3D</span>=
+<span style=3D"color:#188038">&quot;viewport&quot;</span><span> content=3D<=
+/span><span style=3D"color:#188038">&quot;width=3Ddevice-width, initial-sca=
+le=3D1.0&quot;</span><span> /&gt;
+  &lt;</span><span style=3D"color:#9334e6">title</span><span>&gt;Nexus Axis=
+ =E2=80=94 Fragment-Shader GPU Graph &amp; Sierpinski-Sphere-Cube Renderer&=
+lt;/</span><span style=3D"color:#9334e6">title</span><span>&gt;
+  &lt;</span><span style=3D"color:#9334e6">style</span><span>&gt;
+    * { box-sizing: border-box; margin: </span><span style=3D"color:#b45908=
+">0</span><span>; padding: </span><span style=3D"color:#b45908">0</span><sp=
+an>; }
+    body, html {
+      width: </span><span style=3D"color:#b45908">100</span><span>%; height=
+: </span><span style=3D"color:#b45908">100</span><span>%; overflow: hidden;
+      background: #</span><span style=3D"color:#b45908">04070f</span><span>=
+; color: #e</span><span style=3D"color:#b45908">2e8f</span><span style=3D"c=
+olor:#b45908">0</span><span>;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, m=
+onospace;
+    }
+    #gpu-viewport {
+      position: fixed; inset: </span><span style=3D"color:#b45908">0</span>=
+<span>; width: </span><span style=3D"color:#b45908">100</span><span>%; heig=
+ht: </span><span style=3D"color:#b45908">100</span><span>%; display: block;=
+ z-index: </span><span style=3D"color:#b45908">0</span><span>;
+    }
+    .hud-panel {
+      position: fixed; z-index: </span><span style=3D"color:#b45908">10</sp=
+an><span>;
+      background: rgba(</span><span style=3D"color:#b45908">6</span><span>,=
+ </span><span style=3D"color:#b45908">12</span><span>, </span><span style=
+=3D"color:#b45908">24</span><span>, </span><span style=3D"color:#b45908">0.=
+84</span><span>);
+      border: </span><span style=3D"color:#b45908">1</span><span>px solid r=
+gba(</span><span style=3D"color:#b45908">34</span><span>, </span><span styl=
+e=3D"color:#b45908">211</span><span>, </span><span style=3D"color:#b45908">=
+238</span><span>, </span><span style=3D"color:#b45908">0.35</span><span>);
+      backdrop-filter: blur(</span><span style=3D"color:#b45908">8</span><s=
+pan>px);
+      border-radius: </span><span style=3D"color:#b45908">6</span><span>px;=
+ padding: </span><span style=3D"color:#b45908">12</span><span>px </span><sp=
+an style=3D"color:#b45908">14</span><span>px;
+      font-size: </span><span style=3D"color:#b45908">11</span><span>px; li=
+ne-height: </span><span style=3D"color:#b45908">1.5</span><span>;
+      box-shadow: </span><span style=3D"color:#b45908">0</span><span> </spa=
+n><span style=3D"color:#b45908">8</span><span>px </span><span style=3D"colo=
+r:#b45908">30</span><span>px rgba(</span><span style=3D"color:#b45908">0</s=
+pan><span>, </span><span style=3D"color:#b45908">0</span><span>, </span><sp=
+an style=3D"color:#b45908">0</span><span>, </span><span style=3D"color:#b45=
+908">0.65</span><span>);
+    }
+    #telemetry-panel { top: </span><span style=3D"color:#b45908">14</span><=
+span>px; left: </span><span style=3D"color:#b45908">14</span><span>px; widt=
+h: </span><span style=3D"color:#b45908">320</span><span>px; max-width: calc=
+(</span><span style=3D"color:#b45908">100</span><span>vw - </span><span sty=
+le=3D"color:#b45908">28</span><span>px); }
+    #log-panel { bottom: </span><span style=3D"color:#b45908">14</span><spa=
+n>px; left: </span><span style=3D"color:#b45908">14</span><span>px; width: =
+</span><span style=3D"color:#b45908">420</span><span>px; max-width: calc(</=
+span><span style=3D"color:#b45908">100</span><span>vw - </span><span style=
+=3D"color:#b45908">28</span><span>px); max-height: </span><span style=3D"co=
+lor:#b45908">190</span><span>px; display: flex; flex-direction: column; }
+    #controls-panel { top: </span><span style=3D"color:#b45908">14</span><s=
+pan>px; right: </span><span style=3D"color:#b45908">14</span><span>px; widt=
+h: </span><span style=3D"color:#b45908">270</span><span>px; max-width: calc=
+(</span><span style=3D"color:#b45908">100</span><span>vw - </span><span sty=
+le=3D"color:#b45908">28</span><span>px); }
+    @media (max-width: </span><span style=3D"color:#b45908">680</span><span=
+>px) {
+      #controls-panel { top: auto; bottom: </span><span style=3D"color:#b45=
+908">214</span><span>px; right: </span><span style=3D"color:#b45908">14</sp=
+an><span>px; left: </span><span style=3D"color:#b45908">14</span><span>px; =
+width: auto; }
+    }
+    .panel-title {
+      color: #</span><span style=3D"color:#b45908">22</span><span>d</span><=
+span style=3D"color:#b45908">3</span><span>ee; font-weight: </span><span st=
+yle=3D"color:#b45908">700</span><span>; letter-spacing: </span><span style=
+=3D"color:#b45908">0.08</span><span>em;
+      border-bottom: </span><span style=3D"color:#b45908">1</span><span>px =
+solid rgba(</span><span style=3D"color:#b45908">34</span><span>, </span><sp=
+an style=3D"color:#b45908">211</span><span>, </span><span style=3D"color:#b=
+45908">238</span><span>, </span><span style=3D"color:#b45908">0.25</span><s=
+pan>);
+      padding-bottom: </span><span style=3D"color:#b45908">5</span><span>px=
+; margin-bottom: </span><span style=3D"color:#b45908">8</span><span>px; tex=
+t-transform: uppercase;
+    }
+    .row { display: flex; justify-content: space-between; margin-bottom: </=
+span><span style=3D"color:#b45908">3</span><span>px; gap: </span><span styl=
+e=3D"color:#b45908">8</span><span>px; }
+    .lbl { color: #</span><span style=3D"color:#b45908">94</span><span>a</s=
+pan><span style=3D"color:#b45908">3</span><span>b</span><span style=3D"colo=
+r:#b45908">8</span><span>; }
+    .val { color: #f</span><span style=3D"color:#b45908">8f</span><span>afc=
+; font-weight: </span><span style=3D"color:#b45908">600</span><span>; text-=
+align: right; }
+    #sys-log {
+      overflow-y: auto; max-height: </span><span style=3D"color:#b45908">11=
+0</span><span>px; font-size: </span><span style=3D"color:#b45908">10</span>=
+<span>px;
+      border-top: </span><span style=3D"color:#b45908">1</span><span>px sol=
+id rgba(</span><span style=3D"color:#b45908">148</span><span>, </span><span=
+ style=3D"color:#b45908">163</span><span>, </span><span style=3D"color:#b45=
+908">184</span><span>, </span><span style=3D"color:#b45908">0.15</span><spa=
+n>); padding-top: </span><span style=3D"color:#b45908">6</span><span>px; ma=
+rgin-top: </span><span style=3D"color:#b45908">6</span><span>px;
+    }
+    #ledger-preview { font-size: </span><span style=3D"color:#b45908">10</s=
+pan><span>px; color: #a</span><span style=3D"color:#b45908">5f</span><span =
+style=3D"color:#b45908">3f</span><span>c; margin-top: </span><span style=3D=
+"color:#b45908">4</span><span>px; word-break: break-all; }
+    input, button, select {
+      width: </span><span style=3D"color:#b45908">100</span><span>%; margin=
+-top: </span><span style=3D"color:#b45908">6</span><span>px; padding: </spa=
+n><span style=3D"color:#b45908">6</span><span>px </span><span style=3D"colo=
+r:#b45908">8</span><span>px;
+      background: #</span><span style=3D"color:#b45908">0</span><span>b</sp=
+an><span style=3D"color:#b45908">1528</span><span>; border: </span><span st=
+yle=3D"color:#b45908">1</span><span>px solid #</span><span style=3D"color:#=
+b45908">1e3</span><span>a</span><span style=3D"color:#b45908">5f</span><spa=
+n>;
+      color: #f</span><span style=3D"color:#b45908">8f</span><span>afc; bor=
+der-radius: </span><span style=3D"color:#b45908">4</span><span>px; font-fam=
+ily: inherit; font-size: </span><span style=3D"color:#b45908">11</span><spa=
+n>px;
+    }
+    button {
+      background: rgba(</span><span style=3D"color:#b45908">34</span><span>=
+, </span><span style=3D"color:#b45908">211</span><span>, </span><span style=
+=3D"color:#b45908">238</span><span>, </span><span style=3D"color:#b45908">0=
+.16</span><span>); border-color: #</span><span style=3D"color:#b45908">22</=
+span><span>d</span><span style=3D"color:#b45908">3</span><span>ee;
+      color: #</span><span style=3D"color:#b45908">22</span><span>d</span><=
+span style=3D"color:#b45908">3</span><span>ee; font-weight: </span><span st=
+yle=3D"color:#b45908">700</span><span>; cursor: pointer;
+      transition: background </span><span style=3D"color:#b45908">0.15</spa=
+n><span>s ease, color </span><span style=3D"color:#b45908">0.15</span><span=
+>s ease;
+    }
+    button:hover { background: #</span><span style=3D"color:#b45908">22</sp=
+an><span>d</span><span style=3D"color:#b45908">3</span><span>ee; color: #</=
+span><span style=3D"color:#b45908">04070f</span><span>; }
+  &lt;/</span><span style=3D"color:#9334e6">style</span><span>&gt;
+&lt;/</span><span style=3D"color:#9334e6">head</span><span>&gt;
+&lt;</span><span style=3D"color:#9334e6">body</span><span>&gt;
+  &lt;</span><span style=3D"color:#9334e6">canvas</span><span> id=3D</span>=
+<span style=3D"color:#188038">&quot;gpu-viewport&quot;</span><span>&gt;&lt;=
+/</span><span style=3D"color:#9334e6">canvas</span><span>&gt;
+
+  &lt;</span><span style=3D"color:#9334e6">div</span><span> id=3D</span><sp=
+an style=3D"color:#188038">&quot;telemetry-panel&quot;</span><span> class=
+=3D</span><span style=3D"color:#188038">&quot;hud-panel&quot;</span><span>&=
+gt;
+    &lt;</span><span style=3D"color:#9334e6">div</span><span> class=3D</spa=
+n><span style=3D"color:#188038">&quot;panel-title&quot;</span><span>&gt;Nex=
+us Axis // Pixel-Grouped Router&lt;/</span><span style=3D"color:#9334e6">di=
+v</span><span>&gt;
+    &lt;</span><span style=3D"color:#9334e6">div</span><span> class=3D</spa=
+n><span style=3D"color:#188038">&quot;row&quot;</span><span>&gt;&lt;</span>=
+<span style=3D"color:#9334e6">span</span><span> class=3D</span><span style=
+=3D"color:#188038">&quot;lbl&quot;</span><span>&gt;INV_HASH[</span><span st=
+yle=3D"color:#b45908">0</span><span>]:&lt;/</span><span style=3D"color:#933=
+4e6">span</span><span>&gt;&lt;</span><span style=3D"color:#9334e6">span</sp=
+an><span> class=3D</span><span style=3D"color:#188038">&quot;val&quot;</spa=
+n><span> id=3D</span><span style=3D"color:#188038">&quot;val-inv-hash&quot;=
+</span><span>&gt;--&lt;/</span><span style=3D"color:#9334e6">span</span><sp=
+an>&gt;&lt;/</span><span style=3D"color:#9334e6">div</span><span>&gt;
+    &lt;</span><span style=3D"color:#9334e6">div</span><span> class=3D</spa=
+n><span style=3D"color:#188038">&quot;row&quot;</span><span>&gt;&lt;</span>=
+<span style=3D"color:#9334e6">span</span><span> class=3D</span><span style=
+=3D"color:#188038">&quot;lbl&quot;</span><span>&gt;EPHEMERAL_PORT:&lt;/</sp=
+an><span style=3D"color:#9334e6">span</span><span>&gt;&lt;</span><span styl=
+e=3D"color:#9334e6">span</span><span> class=3D</span><span style=3D"color:#=
+188038">&quot;val&quot;</span><span> id=3D</span><span style=3D"color:#1880=
+38">&quot;val-port&quot;</span><span> style=3D</span><span style=3D"color:#=
+188038">&quot;color:#facc15&quot;</span><span>&gt;--&lt;/</span><span style=
+=3D"color:#9334e6">span</span><span>&gt;&lt;/</span><span style=3D"color:#9=
+334e6">div</span><span>&gt;
+    &lt;</span><span style=3D"color:#9334e6">div</span><span> class=3D</spa=
+n><span style=3D"color:#188038">&quot;row&quot;</span><span>&gt;&lt;</span>=
+<span style=3D"color:#9334e6">span</span><span> class=3D</span><span style=
+=3D"color:#188038">&quot;lbl&quot;</span><span>&gt;TARGET_PIXEL:&lt;/</span=
+><span style=3D"color:#9334e6">span</span><span>&gt;&lt;</span><span style=
+=3D"color:#9334e6">span</span><span> class=3D</span><span style=3D"color:#1=
+88038">&quot;val&quot;</span><span> id=3D</span><span style=3D"color:#18803=
+8">&quot;val-pixel&quot;</span><span>&gt;--&lt;/</span><span style=3D"color=
+:#9334e6">span</span><span>&gt;&lt;/</span><span style=3D"color:#9334e6">di=
+v</span><span>&gt;
+    &lt;</span><span style=3D"color:#9334e6">div</span><span> class=3D</spa=
+n><span style=3D"color:#188038">&quot;row&quot;</span><span>&gt;&lt;</span>=
+<span style=3D"color:#9334e6">span</span><span> class=3D</span><span style=
+=3D"color:#188038">&quot;lbl&quot;</span><span>&gt;MORTON_Z_IDX:&lt;/</span=
+><span style=3D"color:#9334e6">span</span><span>&gt;&lt;</span><span style=
+=3D"color:#9334e6">span</span><span> class=3D</span><span style=3D"color:#1=
+88038">&quot;val&quot;</span><span> id=3D</span><span style=3D"color:#18803=
+8">&quot;val-morton&quot;</span><span>&gt;--&lt;/</span><span style=3D"colo=
+r:#9334e6">span</span><span>&gt;&lt;/</span><span style=3D"color:#9334e6">d=
+iv</span><span>&gt;
+    &lt;</span><span style=3D"color:#9334e6">div</span><span> class=3D</spa=
+n><span style=3D"color:#188038">&quot;row&quot;</span><span>&gt;&lt;</span>=
+<span style=3D"color:#9334e6">span</span><span> class=3D</span><span style=
+=3D"color:#188038">&quot;lbl&quot;</span><span>&gt;SPHERICAL_COORD:&lt;/</s=
+pan><span style=3D"color:#9334e6">span</span><span>&gt;&lt;</span><span sty=
+le=3D"color:#9334e6">span</span><span> class=3D</span><span style=3D"color:=
+#188038">&quot;val&quot;</span><span> id=3D</span><span style=3D"color:#188=
+038">&quot;val-sphere&quot;</span><span>&gt;--&lt;/</span><span style=3D"co=
+lor:#9334e6">span</span><span>&gt;&lt;/</span><span style=3D"color:#9334e6"=
+>div</span><span>&gt;
+    &lt;</span><span style=3D"color:#9334e6">div</span><span> class=3D</spa=
+n><span style=3D"color:#188038">&quot;row&quot;</span><span>&gt;&lt;</span>=
+<span style=3D"color:#9334e6">span</span><span> class=3D</span><span style=
+=3D"color:#188038">&quot;lbl&quot;</span><span>&gt;RAM_MEMBLOCK:&lt;/</span=
+><span style=3D"color:#9334e6">span</span><span>&gt;&lt;</span><span style=
+=3D"color:#9334e6">span</span><span> class=3D</span><span style=3D"color:#1=
+88038">&quot;val&quot;</span><span> id=3D</span><span style=3D"color:#18803=
+8">&quot;val-memblock&quot;</span><span>&gt;--&lt;/</span><span style=3D"co=
+lor:#9334e6">span</span><span>&gt;&lt;/</span><span style=3D"color:#9334e6"=
+>div</span><span>&gt;
+    &lt;</span><span style=3D"color:#9334e6">div</span><span> class=3D</spa=
+n><span style=3D"color:#188038">&quot;row&quot;</span><span>&gt;&lt;</span>=
+<span style=3D"color:#9334e6">span</span><span> class=3D</span><span style=
+=3D"color:#188038">&quot;lbl&quot;</span><span>&gt;ACTIVE_SECTOR:&lt;/</spa=
+n><span style=3D"color:#9334e6">span</span><span>&gt;&lt;</span><span style=
+=3D"color:#9334e6">span</span><span> class=3D</span><span style=3D"color:#1=
+88038">&quot;val&quot;</span><span> id=3D</span><span style=3D"color:#18803=
+8">&quot;hud-sector&quot;</span><span>&gt;--&lt;/</span><span style=3D"colo=
+r:#9334e6">span</span><span>&gt;&lt;/</span><span style=3D"color:#9334e6">d=
+iv</span><span>&gt;
+    &lt;</span><span style=3D"color:#9334e6">div</span><span> class=3D</spa=
+n><span style=3D"color:#188038">&quot;row&quot;</span><span>&gt;&lt;</span>=
+<span style=3D"color:#9334e6">span</span><span> class=3D</span><span style=
+=3D"color:#188038">&quot;lbl&quot;</span><span>&gt;PORT_BINDING:&lt;/</span=
+><span style=3D"color:#9334e6">span</span><span>&gt;&lt;</span><span style=
+=3D"color:#9334e6">span</span><span> class=3D</span><span style=3D"color:#1=
+88038">&quot;val&quot;</span><span> id=3D</span><span style=3D"color:#18803=
+8">&quot;hud-port&quot;</span><span>&gt;--&lt;/</span><span style=3D"color:=
+#9334e6">span</span><span>&gt;&lt;/</span><span style=3D"color:#9334e6">div=
+</span><span>&gt;
+  &lt;/</span><span style=3D"color:#9334e6">div</span><span>&gt;
+
+  &lt;</span><span style=3D"color:#9334e6">div</span><span> id=3D</span><sp=
+an style=3D"color:#188038">&quot;controls-panel&quot;</span><span> class=3D=
+</span><span style=3D"color:#188038">&quot;hud-panel&quot;</span><span>&gt;
+    &lt;</span><span style=3D"color:#9334e6">div</span><span> class=3D</spa=
+n><span style=3D"color:#188038">&quot;panel-title&quot;</span><span>&gt;Ham=
+iltonian &amp; Gate Controls&lt;/</span><span style=3D"color:#9334e6">div</=
+span><span>&gt;
+    &lt;</span><span style=3D"color:#9334e6">input</span><span> id=3D</span=
+><span style=3D"color:#188038">&quot;seed-input&quot;</span><span> type=3D<=
+/span><span style=3D"color:#188038">&quot;text&quot;</span><span> value=3D<=
+/span><span style=3D"color:#188038">&quot;HAMILTONIAN-137451921129154222|04=
+0592&quot;</span><span> /&gt;
+    &lt;</span><span style=3D"color:#9334e6">select</span><span> id=3D</spa=
+n><span style=3D"color:#188038">&quot;mode-select&quot;</span><span>&gt;
+      &lt;</span><span style=3D"color:#9334e6">option</span><span> value=3D=
+</span><span style=3D"color:#188038">&quot;0&quot;</span><span>&gt;Mode </s=
+pan><span style=3D"color:#b45908">0</span><span>: Sierpinski + Sphere + Con=
+tours&lt;/</span><span style=3D"color:#9334e6">option</span><span>&gt;
+      &lt;</span><span style=3D"color:#9334e6">option</span><span> value=3D=
+</span><span style=3D"color:#188038">&quot;1&quot;</span><span>&gt;Mode </s=
+pan><span style=3D"color:#b45908">1</span><span>: Hamiltonian Phase Field O=
+nly&lt;/</span><span style=3D"color:#9334e6">option</span><span>&gt;
+      &lt;</span><span style=3D"color:#9334e6">option</span><span> value=3D=
+</span><span style=3D"color:#188038">&quot;2&quot;</span><span>&gt;Mode </s=
+pan><span style=3D"color:#b45908">2</span><span>: Spherical Manifold Shell&=
+lt;/</span><span style=3D"color:#9334e6">option</span><span>&gt;
+    &lt;/</span><span style=3D"color:#9334e6">select</span><span>&gt;
+    &lt;</span><span style=3D"color:#9334e6">button</span><span> id=3D</spa=
+n><span style=3D"color:#188038">&quot;btn-derive&quot;</span><span>&gt;Re-D=
+erive &amp; Run Gate Loop&lt;/</span><span style=3D"color:#9334e6">button</=
+span><span>&gt;
+  &lt;/</span><span style=3D"color:#9334e6">div</span><span>&gt;
+
+  &lt;</span><span style=3D"color:#9334e6">div</span><span> id=3D</span><sp=
+an style=3D"color:#188038">&quot;log-panel&quot;</span><span> class=3D</spa=
+n><span style=3D"color:#188038">&quot;hud-panel&quot;</span><span>&gt;
+    &lt;</span><span style=3D"color:#9334e6">div</span><span> class=3D</spa=
+n><span style=3D"color:#188038">&quot;panel-title&quot;</span><span>&gt;Led=
+ger &amp; Permission Gate Orchestrator&lt;/</span><span style=3D"color:#933=
+4e6">div</span><span>&gt;
+    &lt;</span><span style=3D"color:#9334e6">div</span><span> id=3D</span><=
+span style=3D"color:#188038">&quot;ledger-preview&quot;</span><span>&gt;&lt=
+;/</span><span style=3D"color:#9334e6">div</span><span>&gt;
+    &lt;</span><span style=3D"color:#9334e6">div</span><span> id=3D</span><=
+span style=3D"color:#188038">&quot;sys-log&quot;</span><span>&gt;&lt;/</spa=
+n><span style=3D"color:#9334e6">div</span><span>&gt;
+  &lt;/</span><span style=3D"color:#9334e6">div</span><span>&gt;
+
+  &lt;</span><span style=3D"color:#9334e6">script</span><span>&gt;
+    /* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D
+     * Fragment-Shader GPU Graph &amp; Sierpinski-Sphere-Cube Renderer
+     * =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D */
+    const MASK</span><span style=3D"color:#b45908">32</span><span> =3D </sp=
+an><span style=3D"color:#b45908">0xFFFFFFFF</span><span>;
+    const GRID_COLS =3D </span><span style=3D"color:#b45908">32</span><span=
+>;
+    const GRID_ROWS =3D </span><span style=3D"color:#b45908">18</span><span=
+>;
+    const TOTAL_CELLS =3D GRID_COLS * GRID_ROWS; // </span><span style=3D"c=
+olor:#b45908">576</span><span> Pixel-Grouped Engram Nuclei
+
+    // Direct RAM TypedArray backing store (Zero-copy upload to GPU texture=
+)
+    // Layout per cell (</span><span style=3D"color:#b45908">4</span><span>=
+ bytes =3D RGBA</span><span style=3D"color:#b45908">8</span><span>): [energ=
+y, portNorm, mutationPhase, gateState]
+    const ramMemblockBuffer =3D new Uint</span><span style=3D"color:#b45908=
+">8</span><span>Array(TOTAL_CELLS * </span><span style=3D"color:#b45908">4<=
+/span><span>);
+    const ledgerChain =3D [];
+
+    const state =3D {
+      seed: </span><span style=3D"color:#188038">&#39;HAMILTONIAN-137451921=
+129154222|040592&#39;</span><span>,
+      forwardDigest: new Uint</span><span style=3D"color:#b45908">32</span>=
+<span>Array(</span><span style=3D"color:#b45908">8</span><span>),
+      inverseDigest: new Uint</span><span style=3D"color:#b45908">32</span>=
+<span>Array(</span><span style=3D"color:#b45908">8</span><span>),
+      dynamicPort: </span><span style=3D"color:#b45908">49152</span><span>,
+      targetPixel: { x: </span><span style=3D"color:#b45908">0</span><span>=
+, y: </span><span style=3D"color:#b45908">0</span><span> },
+      targetCell: { col: </span><span style=3D"color:#b45908">0</span><span=
+>, row: </span><span style=3D"color:#b45908">0</span><span>, idx: </span><s=
+pan style=3D"color:#b45908">0</span><span> },
+      mortonCode: </span><span style=3D"color:#b45908">0</span><span>,
+      spherical: { r: </span><span style=3D"color:#b45908">1.0</span><span>=
+, theta: </span><span style=3D"color:#b45908">0</span><span>, phi: </span><=
+span style=3D"color:#b45908">0</span><span> },
+      kappa: </span><span style=3D"color:#b45908">1.18</span><span>,
+      latticeMode: </span><span style=3D"color:#b45908">0</span><span>,
+      hamiltonianEnergy: </span><span style=3D"color:#b45908">1.0</span><sp=
+an>,
+      gateStage: </span><span style=3D"color:#188038">&#39;PROMOTED&#39;</s=
+pan><span>,
+      pointer: { x: </span><span style=3D"color:#b45908">0</span><span>, y:=
+ </span><span style=3D"color:#b45908">0</span><span>, normX: </span><span s=
+tyle=3D"color:#b45908">0.5</span><span>, normY: </span><span style=3D"color=
+:#b45908">0.5</span><span> },
+      hoverCell: { col: </span><span style=3D"color:#b45908">16</span><span=
+>, row: </span><span style=3D"color:#b45908">9</span><span>, idx: </span><s=
+pan style=3D"color:#b45908">9</span><span> * GRID_COLS + </span><span style=
+=3D"color:#b45908">16</span><span> },
+      permissions: {
+        RAM_DIRECT_BUFFER: true,
+        GPU_PIXEL_DISPATCH: true,
+        EPHEMERAL_PORT_BIND: true,
+        LEDGER_APPEND_ONLY: true,
+        EXTERNAL_SHELL_EXEC: false // Enforced sandbox invariant
+      }
+    };
+
+    const sysLogEl =3D document.getElementById(</span><span style=3D"color:=
+#188038">&#39;sys-log&#39;</span><span>);
+    function logEvent(tag, msg, color =3D </span><span style=3D"color:#1880=
+38">&#39;#34d399&#39;</span><span>) {
+      const ts =3D new Date().toISOString().split(</span><span style=3D"col=
+or:#188038">&#39;T&#39;</span><span>)[</span><span style=3D"color:#b45908">=
+1</span><span>].slice(</span><span style=3D"color:#b45908">0</span><span>, =
+</span><span style=3D"color:#b45908">11</span><span>);
+      const line =3D document.createElement(</span><span style=3D"color:#18=
+8038">&#39;div&#39;</span><span>);
+      line.innerHTML =3D `&lt;</span><span style=3D"color:#9334e6">span</sp=
+an><span> style=3D</span><span style=3D"color:#188038">&quot;color:#64748b&=
+quot;</span><span>&gt;[${ts}]&lt;/</span><span style=3D"color:#9334e6">span=
+</span><span>&gt; &lt;</span><span style=3D"color:#9334e6">strong</span><sp=
+an> style=3D</span><span style=3D"color:#188038">&quot;color:${color}&quot;=
+</span><span>&gt;[${tag}]&lt;/</span><span style=3D"color:#9334e6">strong</=
+span><span>&gt; ${msg}`;
+      sysLogEl.appendChild(line);
+      sysLogEl.scrollTop =3D sysLogEl.scrollHeight;
+      while (sysLogEl.children.length &gt; </span><span style=3D"color:#b45=
+908">60</span><span>) {
+        sysLogEl.removeChild(sysLogEl.firstChild);
+      }
+    }
+
+    // --------------------------------------------------------------------=
+-----
+    // </span><span style=3D"color:#b45908">1</span><span>. Cryptographic A=
+RX-</span><span style=3D"color:#b45908">256</span><span> &amp; Inverse Hash=
+ Bit-Reversal Engine
+    // --------------------------------------------------------------------=
+-----
+    function rotl</span><span style=3D"color:#b45908">32</span><span>(v, r)=
+ {
+      return ((v &lt;&lt; r) | (v &gt;&gt;&gt; (</span><span style=3D"color=
+:#b45908">32</span><span> - r))) &gt;&gt;&gt; </span><span style=3D"color:#=
+b45908">0</span><span>;
+    }
+
+    function reverseBits</span><span style=3D"color:#b45908">32</span><span=
+>(n) {
+      n =3D ((n &gt;&gt;&gt; </span><span style=3D"color:#b45908">1</span><=
+span>) &amp; </span><span style=3D"color:#b45908">0x55555555</span><span>) =
+| ((n &amp; </span><span style=3D"color:#b45908">0x55555555</span><span>) &=
+lt;&lt; </span><span style=3D"color:#b45908">1</span><span>);
+      n =3D ((n &gt;&gt;&gt; </span><span style=3D"color:#b45908">2</span><=
+span>) &amp; </span><span style=3D"color:#b45908">0x33333333</span><span>) =
+| ((n &amp; </span><span style=3D"color:#b45908">0x33333333</span><span>) &=
+lt;&lt; </span><span style=3D"color:#b45908">2</span><span>);
+      n =3D ((n &gt;&gt;&gt; </span><span style=3D"color:#b45908">4</span><=
+span>) &amp; </span><span style=3D"color:#b45908">0x0F0F0F0F</span><span>) =
+| ((n &amp; </span><span style=3D"color:#b45908">0x0F0F0F0F</span><span>) &=
+lt;&lt; </span><span style=3D"color:#b45908">4</span><span>);
+      n =3D ((n &gt;&gt;&gt; </span><span style=3D"color:#b45908">8</span><=
+span>) &amp; </span><span style=3D"color:#b45908">0x00FF00FF</span><span>) =
+| ((n &amp; </span><span style=3D"color:#b45908">0x00FF00FF</span><span>) &=
+lt;&lt; </span><span style=3D"color:#b45908">8</span><span>);
+      return ((n &gt;&gt;&gt; </span><span style=3D"color:#b45908">16</span=
+><span>) | (n &lt;&lt; </span><span style=3D"color:#b45908">16</span><span>=
+)) &gt;&gt;&gt; </span><span style=3D"color:#b45908">0</span><span>;
+    }
+
+    function encodeMorton</span><span style=3D"color:#b45908">2</span><span=
+>D(x, y) {
+      let xx =3D x &amp; </span><span style=3D"color:#b45908">0xFFFF</span>=
+<span>;
+      let yy =3D y &amp; </span><span style=3D"color:#b45908">0xFFFF</span>=
+<span>;
+      xx =3D (xx | (xx &lt;&lt; </span><span style=3D"color:#b45908">8</spa=
+n><span>)) &amp; </span><span style=3D"color:#b45908">0x00FF00FF</span><spa=
+n>;
+      xx =3D (xx | (xx &lt;&lt; </span><span style=3D"color:#b45908">4</spa=
+n><span>)) &amp; </span><span style=3D"color:#b45908">0x0F0F0F0F</span><spa=
+n>;
+      xx =3D (xx | (xx &lt;&lt; </span><span style=3D"color:#b45908">2</spa=
+n><span>)) &amp; </span><span style=3D"color:#b45908">0x33333333</span><spa=
+n>;
+      xx =3D (xx | (xx &lt;&lt; </span><span style=3D"color:#b45908">1</spa=
+n><span>)) &amp; </span><span style=3D"color:#b45908">0x55555555</span><spa=
+n>;
+      yy =3D (yy | (yy &lt;&lt; </span><span style=3D"color:#b45908">8</spa=
+n><span>)) &amp; </span><span style=3D"color:#b45908">0x00FF00FF</span><spa=
+n>;
+      yy =3D (yy | (yy &lt;&lt; </span><span style=3D"color:#b45908">4</spa=
+n><span>)) &amp; </span><span style=3D"color:#b45908">0x0F0F0F0F</span><spa=
+n>;
+      yy =3D (yy | (yy &lt;&lt; </span><span style=3D"color:#b45908">2</spa=
+n><span>)) &amp; </span><span style=3D"color:#b45908">0x33333333</span><spa=
+n>;
+      yy =3D (yy | (yy &lt;&lt; </span><span style=3D"color:#b45908">1</spa=
+n><span>)) &amp; </span><span style=3D"color:#b45908">0x55555555</span><spa=
+n>;
+      return (xx | (yy &lt;&lt; </span><span style=3D"color:#b45908">1</spa=
+n><span>)) &gt;&gt;&gt; </span><span style=3D"color:#b45908">0</span><span>=
+;
+    }
+
+    async function computeSovereignHashAndInverse(seedStr) {
+      const encoder =3D new TextEncoder();
+      const data =3D encoder.encode(seedStr);
+      let hashWords =3D new Uint</span><span style=3D"color:#b45908">32</sp=
+an><span>Array(</span><span style=3D"color:#b45908">8</span><span>);
+
+      if (window.crypto &amp;&amp; window.crypto.subtle) {
+        const digestBuf =3D await window.crypto.subtle.digest(</span><span =
+style=3D"color:#188038">&#39;SHA-256&#39;</span><span>, data);
+        const view =3D new DataView(digestBuf);
+        for (let i =3D </span><span style=3D"color:#b45908">0</span><span>;=
+ i &lt; </span><span style=3D"color:#b45908">8</span><span>; i++) {
+          hashWords[i] =3D view.getUint</span><span style=3D"color:#b45908"=
+>32</span><span>(i * </span><span style=3D"color:#b45908">4</span><span>, f=
+alse);
+        }
+      } else {
+        const iv =3D [</span><span style=3D"color:#b45908">0x6a09e667</span=
+><span>, </span><span style=3D"color:#b45908">0xbb67ae85</span><span>, </sp=
+an><span style=3D"color:#b45908">0x3c6ef372</span><span>, </span><span styl=
+e=3D"color:#b45908">0xa54ff53a</span><span>, </span><span style=3D"color:#b=
+45908">0x510e527f</span><span>, </span><span style=3D"color:#b45908">0x9b05=
+688c</span><span>, </span><span style=3D"color:#b45908">0x1f83d9ab</span><s=
+pan>, </span><span style=3D"color:#b45908">0x5be0cd19</span><span>];
+        hashWords.set(iv);
+        for (let i =3D </span><span style=3D"color:#b45908">0</span><span>;=
+ i &lt; data.length; i++) {
+          const idx =3D i &amp; </span><span style=3D"color:#b45908">7</spa=
+n><span>;
+          hashWords[idx] =3D (rotl</span><span style=3D"color:#b45908">32</=
+span><span>(hashWords[idx] ^ data[i], </span><span style=3D"color:#b45908">=
+7</span><span>) + </span><span style=3D"color:#b45908">0x9e3779b9</span><sp=
+an>) &gt;&gt;&gt; </span><span style=3D"color:#b45908">0</span><span>;
+        }
+      }
+
+      // Apply ARX mixing rounds for sovereign entropy diffusion
+      for (let round =3D </span><span style=3D"color:#b45908">0</span><span=
+>; round &lt; </span><span style=3D"color:#b45908">4</span><span>; round++)=
+ {
+        for (let i =3D </span><span style=3D"color:#b45908">0</span><span>;=
+ i &lt; </span><span style=3D"color:#b45908">8</span><span>; i++) {
+          const next =3D hashWords[(i + </span><span style=3D"color:#b45908=
+">1</span><span>) &amp; </span><span style=3D"color:#b45908">7</span><span>=
+];
+          const prev =3D hashWords[(i + </span><span style=3D"color:#b45908=
+">7</span><span>) &amp; </span><span style=3D"color:#b45908">7</span><span>=
+];
+          hashWords[i] =3D (rotl</span><span style=3D"color:#b45908">32</sp=
+an><span>((hashWords[i] + next) &gt;&gt;&gt; </span><span style=3D"color:#b=
+45908">0</span><span>, </span><span style=3D"color:#b45908">11</span><span>=
+) ^ prev) &gt;&gt;&gt; </span><span style=3D"color:#b45908">0</span><span>;
+        }
+      }
+
+      state.forwardDigest.set(hashWords);
+
+      // Inverse digest via word-order inversion + </span><span style=3D"co=
+lor:#b45908">32</span><span>-bit bit-reversal + Weyl twist
+      for (let i =3D </span><span style=3D"color:#b45908">0</span><span>; i=
+ &lt; </span><span style=3D"color:#b45908">8</span><span>; i++) {
+        const rev =3D reverseBits</span><span style=3D"color:#b45908">32</s=
+pan><span>(hashWords[</span><span style=3D"color:#b45908">7</span><span> - =
+i]);
+        state.inverseDigest[i] =3D (rev ^ ((</span><span style=3D"color:#b4=
+5908">0x9e3779b9</span><span> * (i + </span><span style=3D"color:#b45908">1=
+</span><span>)) &gt;&gt;&gt; </span><span style=3D"color:#b45908">0</span><=
+span>)) &gt;&gt;&gt; </span><span style=3D"color:#b45908">0</span><span>;
+      }
+
+      // Derive Ephemeral Port in [</span><span style=3D"color:#b45908">491=
+52</span><span>..</span><span style=3D"color:#b45908">65535</span><span>]
+      state.dynamicPort =3D </span><span style=3D"color:#b45908">49152</spa=
+n><span> + (state.inverseDigest[</span><span style=3D"color:#b45908">0</spa=
+n><span>] % </span><span style=3D"color:#b45908">16384</span><span>);
+
+      // Map inverse digest to target grid cell &amp; viewport pixel
+      const col =3D state.inverseDigest[</span><span style=3D"color:#b45908=
+">1</span><span>] % GRID_COLS;
+      const row =3D state.inverseDigest[</span><span style=3D"color:#b45908=
+">2</span><span>] % GRID_ROWS;
+      const idx =3D row * GRID_COLS + col;
+      state.targetCell =3D { col, row, idx };
+
+      const vw =3D Math.max(</span><span style=3D"color:#b45908">1</span><s=
+pan>, window.innerWidth);
+      const vh =3D Math.max(</span><span style=3D"color:#b45908">1</span><s=
+pan>, window.innerHeight);
+      state.targetPixel =3D {
+        x: Math.floor(((col + </span><span style=3D"color:#b45908">0.5</spa=
+n><span>) / GRID_COLS) * vw),
+        y: Math.floor(((row + </span><span style=3D"color:#b45908">0.5</spa=
+n><span>) / GRID_ROWS) * vh)
+      };
+
+      // Compute Morton Z-Order Curve Index
+      state.mortonCode =3D encodeMorton</span><span style=3D"color:#b45908"=
+>2</span><span>D(col, row);
+
+      // Spherical Manifold Projection (r, theta, phi)
+      const u =3D (state.inverseDigest[</span><span style=3D"color:#b45908"=
+>3</span><span>] &gt;&gt;&gt; </span><span style=3D"color:#b45908">0</span>=
+<span>) / MASK</span><span style=3D"color:#b45908">32</span><span>;
+      const v =3D (state.inverseDigest[</span><span style=3D"color:#b45908"=
+>4</span><span>] &gt;&gt;&gt; </span><span style=3D"color:#b45908">0</span>=
+<span>) / MASK</span><span style=3D"color:#b45908">32</span><span>;
+      const theta =3D u * Math.PI * </span><span style=3D"color:#b45908">2.=
+0</span><span>;
+      const phi =3D Math.acos(</span><span style=3D"color:#b45908">2.0</spa=
+n><span> * v - </span><span style=3D"color:#b45908">1.0</span><span>);
+      state.spherical =3D { r: </span><span style=3D"color:#b45908">1.0</sp=
+an><span>, theta, phi };
+
+      // Symplectic Hamiltonian Energy &amp; Kappa Coupling
+      const hRaw =3D ((state.inverseDigest[</span><span style=3D"color:#b45=
+908">5</span><span>] &gt;&gt;&gt; </span><span style=3D"color:#b45908">0</s=
+pan><span>) / MASK</span><span style=3D"color:#b45908">32</span><span>);
+      state.hamiltonianEnergy =3D +(</span><span style=3D"color:#b45908">0.=
+65</span><span> + hRaw * </span><span style=3D"color:#b45908">0.70</span><s=
+pan>).toFixed(</span><span style=3D"color:#b45908">4</span><span>);
+      state.kappa =3D +(</span><span style=3D"color:#b45908">0.95</span><sp=
+an> + ((state.inverseDigest[</span><span style=3D"color:#b45908">6</span><s=
+pan>] &gt;&gt;&gt; </span><span style=3D"color:#b45908">0</span><span>) / M=
+ASK</span><span style=3D"color:#b45908">32</span><span>) * </span><span sty=
+le=3D"color:#b45908">0.55</span><span>).toFixed(</span><span style=3D"color=
+:#b45908">4</span><span>);
+
+      return state.inverseDigest;
+    }
+
+    // --------------------------------------------------------------------=
+-----
+    // </span><span style=3D"color:#b45908">2</span><span>. Direct RAM Memb=
+lock Populate &amp; Permission Gate Ledger Orchestrator
+    // --------------------------------------------------------------------=
+-----
+    function populateRamMemblock(timeSec =3D </span><span style=3D"color:#b=
+45908">0</span><span>) {
+      const targetIdx =3D state.targetCell.idx;
+      const portNorm =3D Math.floor(((state.dynamicPort - </span><span styl=
+e=3D"color:#b45908">49152</span><span>) / </span><span style=3D"color:#b459=
+08">16383</span><span>) * </span><span style=3D"color:#b45908">255</span><s=
+pan>) &amp; </span><span style=3D"color:#b45908">0xFF</span><span>;
+
+      for (let r =3D </span><span style=3D"color:#b45908">0</span><span>; r=
+ &lt; GRID_ROWS; r++) {
+        for (let c =3D </span><span style=3D"color:#b45908">0</span><span>;=
+ c &lt; GRID_COLS; c++) {
+          const i =3D r * GRID_COLS + c;
+          const base =3D i * </span><span style=3D"color:#b45908">4</span><=
+span>;
+
+          // Deterministic cell hash wave mixed with target resonance
+          const wave =3D Math.sin(c * </span><span style=3D"color:#b45908">=
+0.35</span><span> + r * </span><span style=3D"color:#b45908">0.45</span><sp=
+an> + state.hamiltonianEnergy * </span><span style=3D"color:#b45908">4.0</s=
+pan><span> + timeSec * </span><span style=3D"color:#b45908">1.4</span><span=
+>);
+          const dist =3D Math.hypot(c - state.targetCell.col, r - state.tar=
+getCell.row);
+          const resonance =3D Math.exp(-dist * </span><span style=3D"color:=
+#b45908">0.28</span><span>);
+
+          const energyByte =3D Math.min(</span><span style=3D"color:#b45908=
+">255</span><span>, Math.max(</span><span style=3D"color:#b45908">0</span><=
+span>, Math.floor((</span><span style=3D"color:#b45908">0.45</span><span> +=
+ </span><span style=3D"color:#b45908">0.35</span><span> * wave + </span><sp=
+an style=3D"color:#b45908">0.45</span><span> * resonance) * </span><span st=
+yle=3D"color:#b45908">255</span><span>)));
+          const phaseByte =3D ((state.inverseDigest[i &amp; </span><span st=
+yle=3D"color:#b45908">7</span><span>] &gt;&gt;&gt; ((i % </span><span style=
+=3D"color:#b45908">4</span><span>) * </span><span style=3D"color:#b45908">8=
+</span><span>)) + Math.floor(timeSec * </span><span style=3D"color:#b45908"=
+>24</span><span>)) &amp; </span><span style=3D"color:#b45908">0xFF</span><s=
+pan>;
+          const gateByte =3D (i =3D=3D=3D targetIdx) ? </span><span style=
+=3D"color:#b45908">255</span><span> : (i =3D=3D=3D state.hoverCell.idx ? </=
+span><span style=3D"color:#b45908">192</span><span> : </span><span style=3D=
+"color:#b45908">96</span><span>);
+
+          ramMemblockBuffer[base + </span><span style=3D"color:#b45908">0</=
+span><span>] =3D energyByte; // R: Hamiltonian energy density
+          ramMemblockBuffer[base + </span><span style=3D"color:#b45908">1</=
+span><span>] =3D portNorm;   // G: Normalized ephemeral port binding
+          ramMemblockBuffer[base + </span><span style=3D"color:#b45908">2</=
+span><span>] =3D phaseByte;  // B: Symplectic mutation phase
+          ramMemblockBuffer[base + </span><span style=3D"color:#b45908">3</=
+span><span>] =3D gateByte;   // A: Permission gate state
+        }
+      }
+    }
+
+    function runPermissionGateLoop() {
+      // Enforce sandbox invariant: EXTERNAL_SHELL_EXEC must remain false
+      if (state.permissions.EXTERNAL_SHELL_EXEC !=3D=3D false) {
+        state.permissions.EXTERNAL_SHELL_EXEC =3D false;
+        state.gateStage =3D </span><span style=3D"color:#188038">&#39;QUARA=
+NTINED&#39;</span><span>;
+        logEvent(</span><span style=3D"color:#188038">&#39;GATE_ALERT&#39;<=
+/span><span>, </span><span style=3D"color:#188038">&#39;Sandbox invariant v=
+iolation blocked: EXTERNAL_SHELL_EXEC forced FALSE&#39;</span><span>, </spa=
+n><span style=3D"color:#188038">&#39;#f87171&#39;</span><span>);
+        return false;
+      }
+
+      const requiredCaps =3D [
+        </span><span style=3D"color:#188038">&#39;RAM_DIRECT_BUFFER&#39;</s=
+pan><span>,
+        </span><span style=3D"color:#188038">&#39;GPU_PIXEL_DISPATCH&#39;</=
+span><span>,
+        </span><span style=3D"color:#188038">&#39;EPHEMERAL_PORT_BIND&#39;<=
+/span><span>,
+        </span><span style=3D"color:#188038">&#39;LEDGER_APPEND_ONLY&#39;</=
+span><span>
+      ];
+
+      for (const cap of requiredCaps) {
+        if (!state.permissions[cap]) {
+          state.gateStage =3D </span><span style=3D"color:#188038">&#39;DEN=
+IED&#39;</span><span>;
+          logEvent(</span><span style=3D"color:#188038">&#39;GATE_DENY&#39;=
+</span><span>, `Missing required capability: ${cap}`, </span><span style=3D=
+"color:#188038">&#39;#f87171&#39;</span><span>);
+          return false;
+        }
+      }
+
+      state.gateStage =3D </span><span style=3D"color:#188038">&#39;PROMOTE=
+D&#39;</span><span>;
+      const prevHash =3D ledgerChain.length &gt; </span><span style=3D"colo=
+r:#b45908">0</span><span>
+        ? ledgerChain[ledgerChain.length - </span><span style=3D"color:#b45=
+908">1</span><span>].blockHash
+        : </span><span style=3D"color:#188038">&#39;00000000&#39;</span><sp=
+an>;
+
+      const invHex =3D state.inverseDigest[</span><span style=3D"color:#b45=
+908">0</span><span>].toString(</span><span style=3D"color:#b45908">16</span=
+><span>).padStart(</span><span style=3D"color:#b45908">8</span><span>, </sp=
+an><span style=3D"color:#188038">&#39;0&#39;</span><span>).toUpperCase();
+      const rawSig =3D `${prevHash}:${invHex}:${state.dynamicPort}:${state.=
+mortonCode}`;
+      let sigAcc =3D </span><span style=3D"color:#b45908">0x811c9dc5</span>=
+<span>;
+      for (let i =3D </span><span style=3D"color:#b45908">0</span><span>; i=
+ &lt; rawSig.length; i++) {
+        sigAcc ^=3D rawSig.charCodeAt(i);
+        sigAcc =3D Math.imul(sigAcc, </span><span style=3D"color:#b45908">0=
+x01000193</span><span>) &gt;&gt;&gt; </span><span style=3D"color:#b45908">0=
+</span><span>;
+      }
+      const blockHash =3D sigAcc.toString(</span><span style=3D"color:#b459=
+08">16</span><span>).padStart(</span><span style=3D"color:#b45908">8</span>=
+<span>, </span><span style=3D"color:#188038">&#39;0&#39;</span><span>).toUp=
+perCase();
+
+      const entry =3D {
+        seq: ledgerChain.length + </span><span style=3D"color:#b45908">1</s=
+pan><span>,
+        port: state.dynamicPort,
+        morton: state.mortonCode,
+        stage: state.gateStage,
+        blockHash
+      };
+      ledgerChain.push(entry);
+      if (ledgerChain.length &gt; </span><span style=3D"color:#b45908">32</=
+span><span>) ledgerChain.shift();
+
+      document.getElementById(</span><span style=3D"color:#188038">&#39;led=
+ger-preview&#39;</span><span>).textContent =3D
+        `CHAIN[#${entry.seq}] PREV:${prevHash} -&gt; CUR:${blockHash} | GAT=
+E:${entry.stage}`;
+
+      logEvent(
+        </span><span style=3D"color:#188038">&#39;GATE_PASS&#39;</span><spa=
+n>,
+        `Port :${state.dynamicPort} bound to Cell(${state.targetCell.col},$=
+{state.targetCell.row}) Z=3D${state.mortonCode} [H=3D${state.hamiltonianEne=
+rgy}]`,
+        </span><span style=3D"color:#188038">&#39;#22d3ee&#39;</span><span>
+      );
+      return true;
+    }
+
+    function updateTelemetryHUD() {
+      const inv</span><span style=3D"color:#b45908">0</span><span> =3D </sp=
+an><span style=3D"color:#188038">&#39;0x&#39;</span><span> + state.inverseD=
+igest[</span><span style=3D"color:#b45908">0</span><span>].toString(</span>=
+<span style=3D"color:#b45908">16</span><span>).padStart(</span><span style=
+=3D"color:#b45908">8</span><span>, </span><span style=3D"color:#188038">&#3=
+9;0&#39;</span><span>).toUpperCase();
+      document.getElementById(</span><span style=3D"color:#188038">&#39;val=
+-inv-hash&#39;</span><span>).textContent =3D inv</span><span style=3D"color=
+:#b45908">0</span><span>;
+      document.getElementById(</span><span style=3D"color:#188038">&#39;val=
+-port&#39;</span><span>).textContent =3D `</span><span style=3D"color:#b459=
+08">127.0</span><span>.</span><span style=3D"color:#b45908">0.1</span><span=
+>:${state.dynamicPort}`;
+      document.getElementById(</span><span style=3D"color:#188038">&#39;val=
+-pixel&#39;</span><span>).textContent =3D `(${state.targetPixel.x}, ${state=
+.targetPixel.y}) [${state.targetCell.col},${state.targetCell.row}]`;
+      document.getElementById(</span><span style=3D"color:#188038">&#39;val=
+-morton&#39;</span><span>).textContent =3D `</span><span style=3D"color:#b4=
+5908">0</span><span>x${state.mortonCode.toString(</span><span style=3D"colo=
+r:#b45908">16</span><span>).toUpperCase()} (${state.mortonCode})`;
+      document.getElementById(</span><span style=3D"color:#188038">&#39;val=
+-sphere&#39;</span><span>).textContent =3D `=CE=B8=3D${state.spherical.thet=
+a.toFixed(</span><span style=3D"color:#b45908">2</span><span>)} =CF=86=3D${=
+state.spherical.phi.toFixed(</span><span style=3D"color:#b45908">2</span><s=
+pan>)}`;
+      document.getElementById(</span><span style=3D"color:#188038">&#39;val=
+-memblock&#39;</span><span>).textContent =3D `${ramMemblockBuffer.byteLengt=
+h}B (</span><span style=3D"color:#b45908">576</span><span>=C3=97RGBA</span>=
+<span style=3D"color:#b45908">8</span><span>)`;
+      document.getElementById(</span><span style=3D"color:#188038">&#39;hud=
+-sector&#39;</span><span>).textContent =3D `SECTOR_${state.hoverCell.col}_$=
+{state.hoverCell.row} (H=3D${state.hamiltonianEnergy})`;
+      document.getElementById(</span><span style=3D"color:#188038">&#39;hud=
+-port&#39;</span><span>).textContent =3D `UDP/TCP:${state.dynamicPort} [${s=
+tate.gateStage}]`;
+    }
+
+    // --------------------------------------------------------------------=
+-----
+    // </span><span style=3D"color:#b45908">3</span><span>. WebGL</span><sp=
+an style=3D"color:#b45908">2</span><span> Fragment-Shader Pipeline (Sierpin=
+ski + Sphere + Symplectic Contours)
+    // --------------------------------------------------------------------=
+-----
+    const canvas =3D document.getElementById(</span><span style=3D"color:#1=
+88038">&#39;gpu-viewport&#39;</span><span>);
+    const gl =3D canvas.getContext(</span><span style=3D"color:#188038">&#3=
+9;webgl2&#39;</span><span>, { antialias: true, powerPreference: </span><spa=
+n style=3D"color:#188038">&#39;high-performance&#39;</span><span> });
+
+    const VERTEX_SHADER_SRC =3D `#version </span><span style=3D"color:#b459=
+08">300</span><span> es
+      precision highp float;
+      const vec</span><span style=3D"color:#b45908">2</span><span> POS[</sp=
+an><span style=3D"color:#b45908">3</span><span>] =3D vec</span><span style=
+=3D"color:#b45908">2</span><span>[</span><span style=3D"color:#b45908">3</s=
+pan><span>](
+        vec</span><span style=3D"color:#b45908">2</span><span>(-</span><spa=
+n style=3D"color:#b45908">1.0</span><span>, -</span><span style=3D"color:#b=
+45908">1.0</span><span>),
+        vec</span><span style=3D"color:#b45908">2</span><span>( </span><spa=
+n style=3D"color:#b45908">3.0</span><span>, -</span><span style=3D"color:#b=
+45908">1.0</span><span>),
+        vec</span><span style=3D"color:#b45908">2</span><span>(-</span><spa=
+n style=3D"color:#b45908">1.0</span><span>,  </span><span style=3D"color:#b=
+45908">3.0</span><span>)
+      );
+      out vec</span><span style=3D"color:#b45908">2</span><span> vUv;
+      void main() {
+        vec</span><span style=3D"color:#b45908">2</span><span> p =3D POS[gl=
+_VertexID];
+        vUv =3D p * </span><span style=3D"color:#b45908">0.5</span><span> +=
+ </span><span style=3D"color:#b45908">0.5</span><span>;
+        gl_Position =3D vec</span><span style=3D"color:#b45908">4</span><sp=
+an>(p, </span><span style=3D"color:#b45908">0.0</span><span>, </span><span =
+style=3D"color:#b45908">1.0</span><span>);
+      }
+    `;
+
+    const FRAGMENT_SHADER_SRC =3D `#version </span><span style=3D"color:#b4=
+5908">300</span><span> es
+      precision highp float;
+
+      in vec</span><span style=3D"color:#b45908">2</span><span> vUv;
+      out vec</span><span style=3D"color:#b45908">4</span><span> fragColor;
+
+      uniform vec</span><span style=3D"color:#b45908">2</span><span> uResol=
+ution;
+      uniform float uTime;
+      uniform vec</span><span style=3D"color:#b45908">2</span><span> uPoint=
+er;
+      uniform vec</span><span style=3D"color:#b45908">2</span><span> uTarge=
+tCell;
+      uniform vec</span><span style=3D"color:#b45908">2</span><span> uHover=
+Cell;
+      uniform vec</span><span style=3D"color:#b45908">2</span><span> uGridD=
+im;
+      uniform float uKappa;
+      uniform float uEnergy;
+      uniform int uMode;
+      uniform vec</span><span style=3D"color:#b45908">3</span><span> uSpher=
+eAngles; // (r, theta, phi)
+      uniform sampler</span><span style=3D"color:#b45908">2</span><span>D u=
+MemblockTex;
+
+      const float PI =3D </span><span style=3D"color:#b45908">3.<a href=3D"=
+tel:(415)%20926-5359" value=3D"+14159265359" target=3D"_blank">14159265359<=
+/a></span><span>;
+
+      mat</span><span style=3D"color:#b45908">2</span><span> rot</span><spa=
+n style=3D"color:#b45908">2</span><span>(float a) {
+        float c =3D cos(a), s =3D sin(a);
+        return mat</span><span style=3D"color:#b45908">2</span><span>(c, -s=
+, s, c);
+      }
+
+      // Symplectic Hamiltonian H(q, p) =3D </span><span style=3D"color:#b4=
+5908">0.5</span><span> * p^</span><span style=3D"color:#b45908">2</span><sp=
+an> - kappa * cos(q) + coupling
+      float hamiltonianField(vec</span><span style=3D"color:#b45908">2</spa=
+n><span> qp, float t) {
+        float q =3D qp.x * PI * </span><span style=3D"color:#b45908">2.2</s=
+pan><span> + uSphereAngles.y;
+        float p =3D qp.y * </span><span style=3D"color:#b45908">2.4</span><=
+span> + sin(t * </span><span style=3D"color:#b45908">0.4</span><span> + uSp=
+hereAngles.z) * </span><span style=3D"color:#b45908">0.35</span><span>;
+        float h =3D </span><span style=3D"color:#b45908">0.5</span><span> *=
+ p * p - uKappa * cos(q) + </span><span style=3D"color:#b45908">0.25</span>=
+<span> * sin(q - p + t * </span><span style=3D"color:#b45908">0.5</span><sp=
+an>);
+        return h;
+      }
+
+      // </span><span style=3D"color:#b45908">3</span><span>D Sierpinski Te=
+trahedron / Octahedral Kaleidoscopic Fold SDF
+      float sdSierpinski(vec</span><span style=3D"color:#b45908">3</span><s=
+pan> z, float scale) {
+        vec</span><span style=3D"color:#b45908">3</span><span> a</span><spa=
+n style=3D"color:#b45908">1</span><span> =3D vec</span><span style=3D"color=
+:#b45908">3</span><span>( </span><span style=3D"color:#b45908">1.0</span><s=
+pan>,  </span><span style=3D"color:#b45908">1.0</span><span>,  </span><span=
+ style=3D"color:#b45908">1.0</span><span>);
+        vec</span><span style=3D"color:#b45908">3</span><span> a</span><spa=
+n style=3D"color:#b45908">2</span><span> =3D vec</span><span style=3D"color=
+:#b45908">3</span><span>(-</span><span style=3D"color:#b45908">1.0</span><s=
+pan>, -</span><span style=3D"color:#b45908">1.0</span><span>,  </span><span=
+ style=3D"color:#b45908">1.0</span><span>);
+        vec</span><span style=3D"color:#b45908">3</span><span> a</span><spa=
+n style=3D"color:#b45908">3</span><span> =3D vec</span><span style=3D"color=
+:#b45908">3</span><span>( </span><span style=3D"color:#b45908">1.0</span><s=
+pan>, -</span><span style=3D"color:#b45908">1.0</span><span>, -</span><span=
+ style=3D"color:#b45908">1.0</span><span>);
+        vec</span><span style=3D"color:#b45908">3</span><span> a</span><spa=
+n style=3D"color:#b45908">4</span><span> =3D vec</span><span style=3D"color=
+:#b45908">3</span><span>(-</span><span style=3D"color:#b45908">1.0</span><s=
+pan>,  </span><span style=3D"color:#b45908">1.0</span><span>, -</span><span=
+ style=3D"color:#b45908">1.0</span><span>);
+        float d;
+        for (int n =3D </span><span style=3D"color:#b45908">0</span><span>;=
+ n &lt; </span><span style=3D"color:#b45908">7</span><span>; n++) {
+          vec</span><span style=3D"color:#b45908">3</span><span> c =3D a</s=
+pan><span style=3D"color:#b45908">1</span><span>;
+          float dist =3D length(z - a</span><span style=3D"color:#b45908">1=
+</span><span>);
+          d =3D length(z - a</span><span style=3D"color:#b45908">2</span><s=
+pan>); if (d &lt; dist) { dist =3D d; c =3D a</span><span style=3D"color:#b=
+45908">2</span><span>; }
+          d =3D length(z - a</span><span style=3D"color:#b45908">3</span><s=
+pan>); if (d &lt; dist) { dist =3D d; c =3D a</span><span style=3D"color:#b=
+45908">3</span><span>; }
+          d =3D length(z - a</span><span style=3D"color:#b45908">4</span><s=
+pan>); if (d &lt; dist) { dist =3D d; c =3D a</span><span style=3D"color:#b=
+45908">4</span><span>; }
+          z =3D scale * z - c * (scale - </span><span style=3D"color:#b4590=
+8">1.0</span><span>);
+        }
+        return length(z) * pow(scale, -</span><span style=3D"color:#b45908"=
+>7.0</span><span>);
+      }
+
+      // Bounding Cube SDF
+      float sdBox(vec</span><span style=3D"color:#b45908">3</span><span> p,=
+ vec</span><span style=3D"color:#b45908">3</span><span> b) {
+        vec</span><span style=3D"color:#b45908">3</span><span> q =3D abs(p)=
+ - b;
+        return length(max(q, </span><span style=3D"color:#b45908">0.0</span=
+><span>)) + min(max(q.x, max(q.y, q.z)), </span><span style=3D"color:#b4590=
+8">0.0</span><span>);
+      }
+
+      // Scene SDF combining Sierpinski Lattice, Spherical Shell &amp; Boun=
+ding Cube Frame
+      vec</span><span style=3D"color:#b45908">2</span><span> mapScene(vec</=
+span><span style=3D"color:#b45908">3</span><span> p) {
+        p.xz *=3D rot</span><span style=3D"color:#b45908">2</span><span>(uT=
+ime * </span><span style=3D"color:#b45908">0.24</span><span> + (uPointer.x =
+- </span><span style=3D"color:#b45908">0.5</span><span>) * </span><span sty=
+le=3D"color:#b45908">2.2</span><span>);
+        p.yz *=3D rot</span><span style=3D"color:#b45908">2</span><span>(uT=
+ime * </span><span style=3D"color:#b45908">0.16</span><span> + (uPointer.y =
+- </span><span style=3D"color:#b45908">0.5</span><span>) * </span><span sty=
+le=3D"color:#b45908">1.6</span><span>);
+
+        float dSierp =3D sdSierpinski(p * </span><span style=3D"color:#b459=
+08">1.15</span><span>, </span><span style=3D"color:#b45908">2.0</span><span=
+>) / </span><span style=3D"color:#b45908">1.15</span><span>;
+        float dSphere =3D abs(length(p) - (</span><span style=3D"color:#b45=
+908">0.86</span><span> + </span><span style=3D"color:#b45908">0.04</span><s=
+pan> * sin(uTime * </span><span style=3D"color:#b45908">1.8</span><span> + =
+uEnergy * </span><span style=3D"color:#b45908">3.0</span><span>))) - </span=
+><span style=3D"color:#b45908">0.012</span><span>;
+
+        // Wireframe bounding cube edges
+        float cubeOuter =3D sdBox(p, vec</span><span style=3D"color:#b45908=
+">3</span><span>(</span><span style=3D"color:#b45908">0.95</span><span>));
+        float cubeInnerX =3D sdBox(p, vec</span><span style=3D"color:#b4590=
+8">3</span><span>(</span><span style=3D"color:#b45908">1.10</span><span>, <=
+/span><span style=3D"color:#b45908">0.89</span><span>, </span><span style=
+=3D"color:#b45908">0.89</span><span>));
+        float cubeInnerY =3D sdBox(p, vec</span><span style=3D"color:#b4590=
+8">3</span><span>(</span><span style=3D"color:#b45908">0.89</span><span>, <=
+/span><span style=3D"color:#b45908">1.10</span><span>, </span><span style=
+=3D"color:#b45908">0.89</span><span>));
+        float cubeInnerZ =3D sdBox(p, vec</span><span style=3D"color:#b4590=
+8">3</span><span>(</span><span style=3D"color:#b45908">0.89</span><span>, <=
+/span><span style=3D"color:#b45908">0.89</span><span>, </span><span style=
+=3D"color:#b45908">1.10</span><span>));
+        float dCubeFrame =3D max(cubeOuter, -min(cubeInnerX, min(cubeInnerY=
+, cubeInnerZ)));
+
+        float matId =3D </span><span style=3D"color:#b45908">0.0</span><spa=
+n>;
+        float d =3D dSierp;
+        if (uMode =3D=3D </span><span style=3D"color:#b45908">2</span><span=
+>) {
+          d =3D min(dSphere, dCubeFrame);
+          matId =3D (dSphere &lt; dCubeFrame) ? </span><span style=3D"color=
+:#b45908">1.0</span><span> : </span><span style=3D"color:#b45908">2.0</span=
+><span>;
+        } else {
+          if (dSphere &lt; d) { d =3D dSphere; matId =3D </span><span style=
+=3D"color:#b45908">1.0</span><span>; }
+          if (dCubeFrame &lt; d) { d =3D dCubeFrame; matId =3D </span><span=
+ style=3D"color:#b45908">2.0</span><span>; }
+        }
+        return vec</span><span style=3D"color:#b45908">2</span><span>(d, ma=
+tId);
+      }
+
+      vec</span><span style=3D"color:#b45908">3</span><span> calcNormal(vec=
+</span><span style=3D"color:#b45908">3</span><span> p) {
+        vec</span><span style=3D"color:#b45908">2</span><span> e =3D vec</s=
+pan><span style=3D"color:#b45908">2</span><span>(</span><span style=3D"colo=
+r:#b45908">0.0015</span><span>, -</span><span style=3D"color:#b45908">0.001=
+5</span><span>);
+        return normalize(
+          e.xyy * mapScene(p + e.xyy).x +
+          e.yyx * mapScene(p + e.yyx).x +
+          e.yxy * mapScene(p + e.yxy).x +
+          e.xxx * mapScene(p + e.xxx).x
+        );
+      }
+
+      void main() {
+        vec</span><span style=3D"color:#b45908">2</span><span> uv =3D vUv;
+        vec</span><span style=3D"color:#b45908">2</span><span> aspectUv =3D=
+ (gl_FragCoord.xy - </span><span style=3D"color:#b45908">0.5</span><span> *=
+ uResolution.xy) / uResolution.y;
+
+        // Sample </span><span style=3D"color:#b45908">32</span><span>x</sp=
+an><span style=3D"color:#b45908">18</span><span> RAM Memblock Texture for c=
+urrent pixel-grouped cell
+        vec</span><span style=3D"color:#b45908">2</span><span> cellCoord =
+=3D floor(uv * uGridDim);
+        vec</span><span style=3D"color:#b45908">2</span><span> cellLocal =
+=3D fract(uv * uGridDim);
+        vec</span><span style=3D"color:#b45908">4</span><span> memData =3D =
+texture(uMemblockTex, (cellCoord + </span><span style=3D"color:#b45908">0.5=
+</span><span>) / uGridDim);
+
+        // </span><span style=3D"color:#b45908">1</span><span>. Background =
+Symplectic Hamiltonian Phase-Space Contours
+        float hVal =3D hamiltonianField(aspectUv * </span><span style=3D"co=
+lor:#b45908">1.65</span><span>, uTime);
+        float contourWave =3D abs(fract(hVal * </span><span style=3D"color:=
+#b45908">3.2</span><span>) - </span><span style=3D"color:#b45908">0.5</span=
+><span>);
+        float contourLine =3D smoothstep(</span><span style=3D"color:#b4590=
+8">0.045</span><span>, </span><span style=3D"color:#b45908">0.008</span><sp=
+an>, contourWave);
+
+        vec</span><span style=3D"color:#b45908">3</span><span> baseBg =3D m=
+ix(
+          vec</span><span style=3D"color:#b45908">3</span><span>(</span><sp=
+an style=3D"color:#b45908">0.015</span><span>, </span><span style=3D"color:=
+#b45908">0.028</span><span>, </span><span style=3D"color:#b45908">0.062</sp=
+an><span>),
+          vec</span><span style=3D"color:#b45908">3</span><span>(</span><sp=
+an style=3D"color:#b45908">0.035</span><span>, </span><span style=3D"color:=
+#b45908">0.110</span><span>, </span><span style=3D"color:#b45908">0.185</sp=
+an><span>),
+          clamp(</span><span style=3D"color:#b45908">0.5</span><span> + </s=
+pan><span style=3D"color:#b45908">0.35</span><span> * sin(hVal * </span><sp=
+an style=3D"color:#b45908">2.5</span><span> + memData.b * PI), </span><span=
+ style=3D"color:#b45908">0.0</span><span>, </span><span style=3D"color:#b45=
+908">1.0</span><span>)
+        );
+        vec</span><span style=3D"color:#b45908">3</span><span> col =3D base=
+Bg + vec</span><span style=3D"color:#b45908">3</span><span>(</span><span st=
+yle=3D"color:#b45908">0.06</span><span>, </span><span style=3D"color:#b4590=
+8">0.48</span><span>, </span><span style=3D"color:#b45908">0.62</span><span=
+>) * contourLine * </span><span style=3D"color:#b45908">0.42</span><span>;
+
+        // Subtle </span><span style=3D"color:#b45908">32</span><span>x</sp=
+an><span style=3D"color:#b45908">18</span><span> Pixel-Grouped Lattice Grid=
+ &amp; Memblock Energy Glow
+        float gridBorder =3D smoothstep(</span><span style=3D"color:#b45908=
+">0.035</span><span>, </span><span style=3D"color:#b45908">0.0</span><span>=
+, min(cellLocal.x, cellLocal.y)) +
+                           smoothstep(</span><span style=3D"color:#b45908">=
+0.965</span><span>, </span><span style=3D"color:#b45908">1.0</span><span>, =
+max(cellLocal.x, cellLocal.y));
+        col +=3D vec</span><span style=3D"color:#b45908">3</span><span>(</s=
+pan><span style=3D"color:#b45908">0.05</span><span>, </span><span style=3D"=
+color:#b45908">0.22</span><span>, </span><span style=3D"color:#b45908">0.32=
+</span><span>) * gridBorder * </span><span style=3D"color:#b45908">0.28</sp=
+an><span>;
+        col +=3D vec</span><span style=3D"color:#b45908">3</span><span>(</s=
+pan><span style=3D"color:#b45908">0.02</span><span>, </span><span style=3D"=
+color:#b45908">0.16</span><span>, </span><span style=3D"color:#b45908">0.24=
+</span><span>) * memData.r * </span><span style=3D"color:#b45908">0.22</spa=
+n><span>;
+
+        // </span><span style=3D"color:#b45908">2</span><span>. Raymarching=
+ </span><span style=3D"color:#b45908">3</span><span>D Sierpinski-Sphere-Cub=
+e Manifold (Modes </span><span style=3D"color:#b45908">0</span><span> &amp;=
+ </span><span style=3D"color:#b45908">2</span><span>)
+        if (uMode !=3D </span><span style=3D"color:#b45908">1</span><span>)=
+ {
+          vec</span><span style=3D"color:#b45908">3</span><span> ro =3D vec=
+</span><span style=3D"color:#b45908">3</span><span>(</span><span style=3D"c=
+olor:#b45908">0.0</span><span>, </span><span style=3D"color:#b45908">0.0</s=
+pan><span>, </span><span style=3D"color:#b45908">2.65</span><span>);
+          vec</span><span style=3D"color:#b45908">3</span><span> rd =3D nor=
+malize(vec</span><span style=3D"color:#b45908">3</span><span>(aspectUv, -</=
+span><span style=3D"color:#b45908">1.45</span><span>));
+
+          float t =3D </span><span style=3D"color:#b45908">0.0</span><span>=
+;
+          float hitMat =3D -</span><span style=3D"color:#b45908">1.0</span>=
+<span>;
+          float minDist =3D </span><span style=3D"color:#b45908">100.0</spa=
+n><span>;
+
+          for (int i =3D </span><span style=3D"color:#b45908">0</span><span=
+>; i &lt; </span><span style=3D"color:#b45908">64</span><span>; i++) {
+            vec</span><span style=3D"color:#b45908">3</span><span> pos =3D =
+ro + rd * t;
+            vec</span><span style=3D"color:#b45908">2</span><span> res =3D =
+mapScene(pos);
+            minDist =3D min(minDist, res.x);
+            if (res.x &lt; </span><span style=3D"color:#b45908">0.0018</spa=
+n><span>) {
+              hitMat =3D res.y;
+              break;
+            }
+            t +=3D res.x * </span><span style=3D"color:#b45908">0.85</span>=
+<span>;
+            if (t &gt; </span><span style=3D"color:#b45908">5.5</span><span=
+>) break;
+          }
+
+          if (hitMat &gt;=3D </span><span style=3D"color:#b45908">0.0</span=
+><span>) {
+            vec</span><span style=3D"color:#b45908">3</span><span> hitPos =
+=3D ro + rd * t;
+            vec</span><span style=3D"color:#b45908">3</span><span> n =3D ca=
+lcNormal(hitPos);
+            vec</span><span style=3D"color:#b45908">3</span><span> lightDir=
+ =3D normalize(vec</span><span style=3D"color:#b45908">3</span><span>(</spa=
+n><span style=3D"color:#b45908">0.65</span><span>, </span><span style=3D"co=
+lor:#b45908">0.85</span><span>, </span><span style=3D"color:#b45908">0.75</=
+span><span>));
+            float diff =3D max(dot(n, lightDir), </span><span style=3D"colo=
+r:#b45908">0.0</span><span>);
+            float fresnel =3D pow(</span><span style=3D"color:#b45908">1.0<=
+/span><span> - max(dot(n, -rd), </span><span style=3D"color:#b45908">0.0</s=
+pan><span>), </span><span style=3D"color:#b45908">3.0</span><span>);
+
+            vec</span><span style=3D"color:#b45908">3</span><span> matCol =
+=3D vec</span><span style=3D"color:#b45908">3</span><span>(</span><span sty=
+le=3D"color:#b45908">0.13</span><span>, </span><span style=3D"color:#b45908=
+">0.82</span><span>, </span><span style=3D"color:#b45908">0.93</span><span>=
+); // Cyan Sierpinski lattice
+            if (hitMat &gt; </span><span style=3D"color:#b45908">0.5</span>=
+<span> &amp;&amp; hitMat &lt; </span><span style=3D"color:#b45908">1.5</spa=
+n><span>) {
+              matCol =3D vec</span><span style=3D"color:#b45908">3</span><s=
+pan>(</span><span style=3D"color:#b45908">0.98</span><span>, </span><span s=
+tyle=3D"color:#b45908">0.78</span><span>, </span><span style=3D"color:#b459=
+08">0.18</span><span>); // Gold spherical manifold shell
+            } else if (hitMat &gt;=3D </span><span style=3D"color:#b45908">=
+1.5</span><span>) {
+              matCol =3D vec</span><span style=3D"color:#b45908">3</span><s=
+pan>(</span><span style=3D"color:#b45908">0.38</span><span>, </span><span s=
+tyle=3D"color:#b45908">0.95</span><span>, </span><span style=3D"color:#b459=
+08">0.68</span><span>); // Emerald cube boundary frame
+            }
+
+            vec</span><span style=3D"color:#b45908">3</span><span> shaded =
+=3D matCol * (</span><span style=3D"color:#b45908">0.22</span><span> + </sp=
+an><span style=3D"color:#b45908">0.78</span><span> * diff) + vec</span><spa=
+n style=3D"color:#b45908">3</span><span>(</span><span style=3D"color:#b4590=
+8">0.45</span><span>, </span><span style=3D"color:#b45908">0.92</span><span=
+>, </span><span style=3D"color:#b45908">1.0</span><span>) * fresnel * </spa=
+n><span style=3D"color:#b45908">0.65</span><span>;
+            col =3D mix(col, shaded, </span><span style=3D"color:#b45908">0=
+.92</span><span>);
+          } else {
+            // Volumetric atmospheric halo around fractal manifold
+            float glow =3D exp(-minDist * </span><span style=3D"color:#b459=
+08">14.0</span><span>);
+            col +=3D vec</span><span style=3D"color:#b45908">3</span><span>=
+(</span><span style=3D"color:#b45908">0.08</span><span>, </span><span style=
+=3D"color:#b45908">0.55</span><span>, </span><span style=3D"color:#b45908">=
+0.72</span><span>) * glow * </span><span style=3D"color:#b45908">0.45</span=
+><span>;
+          }
+        }
+
+        // </span><span style=3D"color:#b45908">3</span><span>. Target Cell=
+ Highlight (Cryptographic Ephemeral Port Anchor)
+        // Flip Y for grid row alignment with top-left HUD coordinates
+        vec</span><span style=3D"color:#b45908">2</span><span> topDownCell =
+=3D vec</span><span style=3D"color:#b45908">2</span><span>(cellCoord.x, (uG=
+ridDim.y - </span><span style=3D"color:#b45908">1.0</span><span>) - cellCoo=
+rd.y);
+        float isTarget =3D step(length(topDownCell - uTargetCell), </span><=
+span style=3D"color:#b45908">0.1</span><span>);
+        if (isTarget &gt; </span><span style=3D"color:#b45908">0.5</span><s=
+pan>) {
+          float pulse =3D </span><span style=3D"color:#b45908">0.65</span><=
+span> + </span><span style=3D"color:#b45908">0.35</span><span> * sin(uTime =
+* </span><span style=3D"color:#b45908">6.0</span><span>);
+          float boxEdge =3D smoothstep(</span><span style=3D"color:#b45908"=
+>0.08</span><span>, </span><span style=3D"color:#b45908">0.0</span><span>, =
+min(cellLocal.x, cellLocal.y)) +
+                          smoothstep(</span><span style=3D"color:#b45908">0=
+.92</span><span>, </span><span style=3D"color:#b45908">1.0</span><span>, ma=
+x(cellLocal.x, cellLocal.y));
+          col =3D mix(col, vec</span><span style=3D"color:#b45908">3</span>=
+<span>(</span><span style=3D"color:#b45908">0.98</span><span>, </span><span=
+ style=3D"color:#b45908">0.80</span><span>, </span><span style=3D"color:#b4=
+5908">0.15</span><span>), </span><span style=3D"color:#b45908">0.25</span><=
+span> * pulse);
+          col +=3D vec</span><span style=3D"color:#b45908">3</span><span>(<=
+/span><span style=3D"color:#b45908">1.0</span><span>, </span><span style=3D=
+"color:#b45908">0.85</span><span>, </span><span style=3D"color:#b45908">0.2=
+0</span><span>) * clamp(boxEdge, </span><span style=3D"color:#b45908">0.0</=
+span><span>, </span><span style=3D"color:#b45908">1.0</span><span>) * pulse=
+;
+        }
+
+        // </span><span style=3D"color:#b45908">4</span><span>. Interactive=
+ Hover Cell Highlight
+        float isHover =3D step(length(topDownCell - uHoverCell), </span><sp=
+an style=3D"color:#b45908">0.1</span><span>);
+        if (isHover &gt; </span><span style=3D"color:#b45908">0.5</span><sp=
+an>) {
+          float hoverEdge =3D smoothstep(</span><span style=3D"color:#b4590=
+8">0.06</span><span>, </span><span style=3D"color:#b45908">0.0</span><span>=
+, min(cellLocal.x, cellLocal.y)) +
+                            smoothstep(</span><span style=3D"color:#b45908"=
+>0.94</span><span>, </span><span style=3D"color:#b45908">1.0</span><span>, =
+max(cellLocal.x, cellLocal.y));
+          col +=3D vec</span><span style=3D"color:#b45908">3</span><span>(<=
+/span><span style=3D"color:#b45908">0.15</span><span>, </span><span style=
+=3D"color:#b45908">0.92</span><span>, </span><span style=3D"color:#b45908">=
+0.98</span><span>) * clamp(hoverEdge, </span><span style=3D"color:#b45908">=
+0.0</span><span>, </span><span style=3D"color:#b45908">1.0</span><span>) * =
+</span><span style=3D"color:#b45908">0.85</span><span>;
+        }
+
+        // Subtle CRT/Telemetry vignette
+        float vig =3D </span><span style=3D"color:#b45908">1.0</span><span>=
+ - </span><span style=3D"color:#b45908">0.28</span><span> * dot(aspectUv, a=
+spectUv);
+        col *=3D clamp(vig, </span><span style=3D"color:#b45908">0.35</span=
+><span>, </span><span style=3D"color:#b45908">1.0</span><span>);
+
+        fragColor =3D vec</span><span style=3D"color:#b45908">4</span><span=
+>(col, </span><span style=3D"color:#b45908">1.0</span><span>);
+      }
+    `;
+
+    function compileShader(type, src) {
+      const shader =3D gl.createShader(type);
+      gl.shaderSource(shader, src);
+      gl.compileShader(shader);
+      if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) {
+        const err =3D gl.getShaderInfoLog(shader);
+        logEvent(</span><span style=3D"color:#188038">&#39;SHADER_ERR&#39;<=
+/span><span>, err, </span><span style=3D"color:#188038">&#39;#f87171&#39;</=
+span><span>);
+        gl.deleteShader(shader);
+        return null;
+      }
+      return shader;
+    }
+
+    let program =3D null;
+    let memblockTexture =3D null;
+    let uniforms =3D {};
+
+    function initWebGL</span><span style=3D"color:#b45908">2</span><span>Pi=
+peline() {
+      if (!gl) {
+        logEvent(</span><span style=3D"color:#188038">&#39;WEBGL_ERR&#39;</=
+span><span>, </span><span style=3D"color:#188038">&#39;WebGL2 context unava=
+ilable in this browser.&#39;</span><span>, </span><span style=3D"color:#188=
+038">&#39;#f87171&#39;</span><span>);
+        return false;
+      }
+
+      const vs =3D compileShader(gl.VERTEX_SHADER, VERTEX_SHADER_SRC);
+      const fs =3D compileShader(gl.FRAGMENT_SHADER, FRAGMENT_SHADER_SRC);
+      if (!vs || !fs) return false;
+
+      program =3D gl.createProgram();
+      gl.attachShader(program, vs);
+      gl.attachShader(program, fs);
+      gl.linkProgram(program);
+
+      if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
+        logEvent(</span><span style=3D"color:#188038">&#39;LINK_ERR&#39;</s=
+pan><span>, gl.getProgramInfoLog(program), </span><span style=3D"color:#188=
+038">&#39;#f87171&#39;</span><span>);
+        return false;
+      }
+
+      gl.useProgram(program);
+
+      uniforms =3D {
+        uResolution: gl.getUniformLocation(program, </span><span style=3D"c=
+olor:#188038">&#39;uResolution&#39;</span><span>),
+        uTime: gl.getUniformLocation(program, </span><span style=3D"color:#=
+188038">&#39;uTime&#39;</span><span>),
+        uPointer: gl.getUniformLocation(program, </span><span style=3D"colo=
+r:#188038">&#39;uPointer&#39;</span><span>),
+        uTargetCell: gl.getUniformLocation(program, </span><span style=3D"c=
+olor:#188038">&#39;uTargetCell&#39;</span><span>),
+        uHoverCell: gl.getUniformLocation(program, </span><span style=3D"co=
+lor:#188038">&#39;uHoverCell&#39;</span><span>),
+        uGridDim: gl.getUniformLocation(program, </span><span style=3D"colo=
+r:#188038">&#39;uGridDim&#39;</span><span>),
+        uKappa: gl.getUniformLocation(program, </span><span style=3D"color:=
+#188038">&#39;uKappa&#39;</span><span>),
+        uEnergy: gl.getUniformLocation(program, </span><span style=3D"color=
+:#188038">&#39;uEnergy&#39;</span><span>),
+        uMode: gl.getUniformLocation(program, </span><span style=3D"color:#=
+188038">&#39;uMode&#39;</span><span>),
+        uSphereAngles: gl.getUniformLocation(program, </span><span style=3D=
+"color:#188038">&#39;uSphereAngles&#39;</span><span>),
+        uMemblockTex: gl.getUniformLocation(program, </span><span style=3D"=
+color:#188038">&#39;uMemblockTex&#39;</span><span>)
+      };
+
+      // Create </span><span style=3D"color:#b45908">32</span><span>x</span=
+><span style=3D"color:#b45908">18</span><span> RGBA</span><span style=3D"co=
+lor:#b45908">8</span><span> Texture Bridge for Direct RAM Memblock Upload
+      memblockTexture =3D gl.createTexture();
+      gl.activeTexture(gl.TEXTURE</span><span style=3D"color:#b45908">0</sp=
+an><span>);
+      gl.bindTexture(gl.TEXTURE_</span><span style=3D"color:#b45908">2</spa=
+n><span>D, memblockTexture);
+      gl.texParameteri(gl.TEXTURE_</span><span style=3D"color:#b45908">2</s=
+pan><span>D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+      gl.texParameteri(gl.TEXTURE_</span><span style=3D"color:#b45908">2</s=
+pan><span>D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+      gl.texParameteri(gl.TEXTURE_</span><span style=3D"color:#b45908">2</s=
+pan><span>D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_</span><span style=3D"color:#b45908">2</s=
+pan><span>D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      gl.texImage</span><span style=3D"color:#b45908">2</span><span>D(
+        gl.TEXTURE_</span><span style=3D"color:#b45908">2</span><span>D, </=
+span><span style=3D"color:#b45908">0</span><span>, gl.RGBA,
+        GRID_COLS, GRID_ROWS, </span><span style=3D"color:#b45908">0</span>=
+<span>,
+        gl.RGBA, gl.UNSIGNED_BYTE, ramMemblockBuffer
+      );
+
+      gl.uniform</span><span style=3D"color:#b45908">1</span><span>i(unifor=
+ms.uMemblockTex, </span><span style=3D"color:#b45908">0</span><span>);
+      gl.uniform</span><span style=3D"color:#b45908">2f</span><span>(unifor=
+ms.uGridDim, GRID_COLS, GRID_ROWS);
+
+      const emptyVao =3D gl.createVertexArray();
+      gl.bindVertexArray(emptyVao);
+
+      logEvent(</span><span style=3D"color:#188038">&#39;GPU_READY&#39;</sp=
+an><span>, </span><span style=3D"color:#188038">&#39;WebGL2 Fragment Graph =
+&amp; 32x18 RGBA8 Texture Bridge online.&#39;</span><span>, </span><span st=
+yle=3D"color:#188038">&#39;#34d399&#39;</span><span>);
+      return true;
+    }
+
+    function uploadRamMemblockToGPU() {
+      if (!gl || !memblockTexture) return;
+      gl.activeTexture(gl.TEXTURE</span><span style=3D"color:#b45908">0</sp=
+an><span>);
+      gl.bindTexture(gl.TEXTURE_</span><span style=3D"color:#b45908">2</spa=
+n><span>D, memblockTexture);
+      gl.texSubImage</span><span style=3D"color:#b45908">2</span><span>D(
+        gl.TEXTURE_</span><span style=3D"color:#b45908">2</span><span>D, </=
+span><span style=3D"color:#b45908">0</span><span>,
+        </span><span style=3D"color:#b45908">0</span><span>, </span><span s=
+tyle=3D"color:#b45908">0</span><span>, GRID_COLS, GRID_ROWS,
+        gl.RGBA, gl.UNSIGNED_BYTE, ramMemblockBuffer
+      );
+    }
+
+    function resizeViewport() {
+      const dpr =3D Math.min(window.devicePixelRatio || </span><span style=
+=3D"color:#b45908">1</span><span>, </span><span style=3D"color:#b45908">2</=
+span><span>);
+      const w =3D Math.floor(window.innerWidth * dpr);
+      const h =3D Math.floor(window.innerHeight * dpr);
+      if (canvas.width !=3D=3D w || canvas.height !=3D=3D h) {
+        canvas.width =3D w;
+        canvas.height =3D h;
+      }
+      if (gl) {
+        gl.viewport(</span><span style=3D"color:#b45908">0</span><span>, </=
+span><span style=3D"color:#b45908">0</span><span>, canvas.width, canvas.hei=
+ght);
+      }
+      state.targetPixel =3D {
+        x: Math.floor(((state.targetCell.col + </span><span style=3D"color:=
+#b45908">0.5</span><span>) / GRID_COLS) * window.innerWidth),
+        y: Math.floor(((state.targetCell.row + </span><span style=3D"color:=
+#b45908">0.5</span><span>) / GRID_ROWS) * window.innerHeight)
+      };
+    }
+
+    // --------------------------------------------------------------------=
+-----
+    // </span><span style=3D"color:#b45908">4</span><span>. Interactive Eve=
+nt Listeners &amp; Main Render Loop
+    // --------------------------------------------------------------------=
+-----
+    function updatePointerPosition(clientX, clientY) {
+      const vw =3D Math.max(</span><span style=3D"color:#b45908">1</span><s=
+pan>, window.innerWidth);
+      const vh =3D Math.max(</span><span style=3D"color:#b45908">1</span><s=
+pan>, window.innerHeight);
+      state.pointer.x =3D clientX;
+      state.pointer.y =3D clientY;
+      state.pointer.normX =3D Math.min(</span><span style=3D"color:#b45908"=
+>1</span><span>, Math.max(</span><span style=3D"color:#b45908">0</span><spa=
+n>, clientX / vw));
+      state.pointer.normY =3D Math.min(</span><span style=3D"color:#b45908"=
+>1</span><span>, Math.max(</span><span style=3D"color:#b45908">0</span><spa=
+n>, clientY / vh));
+
+      const col =3D Math.min(GRID_COLS - </span><span style=3D"color:#b4590=
+8">1</span><span>, Math.max(</span><span style=3D"color:#b45908">0</span><s=
+pan>, Math.floor(state.pointer.normX * GRID_COLS)));
+      const row =3D Math.min(GRID_ROWS - </span><span style=3D"color:#b4590=
+8">1</span><span>, Math.max(</span><span style=3D"color:#b45908">0</span><s=
+pan>, Math.floor(state.pointer.normY * GRID_ROWS)));
+      state.hoverCell =3D { col, row, idx: row * GRID_COLS + col };
+      document.getElementById(</span><span style=3D"color:#188038">&#39;hud=
+-sector&#39;</span><span>).textContent =3D
+        `SECTOR_${col}_${row} (H=3D${state.hamiltonianEnergy})`;
+    }
+
+    window.addEventListener(</span><span style=3D"color:#188038">&#39;point=
+ermove&#39;</span><span>, (e) =3D&gt; {
+      updatePointerPosition(e.clientX, e.clientY);
+    });
+
+    window.addEventListener(</span><span style=3D"color:#188038">&#39;point=
+erdown&#39;</span><span>, (e) =3D&gt; {
+      if (e.target.closest(</span><span style=3D"color:#188038">&#39;.hud-p=
+anel&#39;</span><span>)) return;
+      updatePointerPosition(e.clientX, e.clientY);
+      // Clicking a cell locks it as the active target sector &amp; appends=
+ to ledger
+      state.targetCell =3D { ...state.hoverCell };
+      state.mortonCode =3D encodeMorton</span><span style=3D"color:#b45908"=
+>2</span><span>D(state.targetCell.col, state.targetCell.row);
+      state.targetPixel =3D {
+        x: Math.floor(((state.targetCell.col + </span><span style=3D"color:=
+#b45908">0.5</span><span>) / GRID_COLS) * window.innerWidth),
+        y: Math.floor(((state.targetCell.row + </span><span style=3D"color:=
+#b45908">0.5</span><span>) / GRID_ROWS) * window.innerHeight)
+      };
+      runPermissionGateLoop();
+      updateTelemetryHUD();
+    });
+
+    window.addEventListener(</span><span style=3D"color:#188038">&#39;resiz=
+e&#39;</span><span>, () =3D&gt; {
+      resizeViewport();
+      updateTelemetryHUD();
+    });
+
+    document.getElementById(</span><span style=3D"color:#188038">&#39;mode-=
+select&#39;</span><span>).addEventListener(</span><span style=3D"color:#188=
+038">&#39;change&#39;</span><span>, (e) =3D&gt; {
+      state.latticeMode =3D parseInt(e.target.value, </span><span style=3D"=
+color:#b45908">10</span><span>) || </span><span style=3D"color:#b45908">0</=
+span><span>;
+      logEvent(</span><span style=3D"color:#188038">&#39;MODE_SET&#39;</spa=
+n><span>, `Switched renderer pipeline to Mode ${state.latticeMode}`, </span=
+><span style=3D"color:#188038">&#39;#a5f3fc&#39;</span><span>);
+    });
+
+    async function executeDerivationCycle() {
+      const inputVal =3D document.getElementById(</span><span style=3D"colo=
+r:#188038">&#39;seed-input&#39;</span><span>).value.trim();
+      state.seed =3D inputVal || </span><span style=3D"color:#188038">&#39;=
+HAMILTONIAN-DEFAULT-SEED&#39;</span><span>;
+      await computeSovereignHashAndInverse(state.seed);
+      populateRamMemblock(performance.now() * </span><span style=3D"color:#=
+b45908">0.001</span><span>);
+      uploadRamMemblockToGPU();
+      runPermissionGateLoop();
+      updateTelemetryHUD();
+    }
+
+    document.getElementById(</span><span style=3D"color:#188038">&#39;btn-d=
+erive&#39;</span><span>).addEventListener(</span><span style=3D"color:#1880=
+38">&#39;click&#39;</span><span>, () =3D&gt; {
+      executeDerivationCycle();
+    });
+
+    function renderLoop(nowMs) {
+      const timeSec =3D nowMs * </span><span style=3D"color:#b45908">0.001<=
+/span><span>;
+
+      if (gl &amp;&amp; program) {
+        populateRamMemblock(timeSec);
+        uploadRamMemblockToGPU();
+
+        gl.uniform</span><span style=3D"color:#b45908">2f</span><span>(unif=
+orms.uResolution, canvas.width, canvas.height);
+        gl.uniform</span><span style=3D"color:#b45908">1f</span><span>(unif=
+orms.uTime, timeSec);
+        gl.uniform</span><span style=3D"color:#b45908">2f</span><span>(unif=
+orms.uPointer, state.pointer.normX, state.pointer.normY);
+        gl.uniform</span><span style=3D"color:#b45908">2f</span><span>(unif=
+orms.uTargetCell, state.targetCell.col, state.targetCell.row);
+        gl.uniform</span><span style=3D"color:#b45908">2f</span><span>(unif=
+orms.uHoverCell, state.hoverCell.col, state.hoverCell.row);
+        gl.uniform</span><span style=3D"color:#b45908">1f</span><span>(unif=
+orms.uKappa, state.kappa);
+        gl.uniform</span><span style=3D"color:#b45908">1f</span><span>(unif=
+orms.uEnergy, state.hamiltonianEnergy);
+        gl.uniform</span><span style=3D"color:#b45908">1</span><span>i(unif=
+orms.uMode, state.latticeMode);
+        gl.uniform</span><span style=3D"color:#b45908">3f</span><span>(unif=
+orms.uSphereAngles, state.spherical.r, state.spherical.theta, state.spheric=
+al.phi);
+
+        gl.drawArrays(gl.TRIANGLES, </span><span style=3D"color:#b45908">0<=
+/span><span>, </span><span style=3D"color:#b45908">3</span><span>);
+      }
+
+      requestAnimationFrame(renderLoop);
+    }
+
+    // Bootstrap Pipeline
+    (async function boot() {
+      resizeViewport();
+      initWebGL</span><span style=3D"color:#b45908">2</span><span>Pipeline(=
+);
+      await executeDerivationCycle();
+      requestAnimationFrame(renderLoop);
+    })();
+  &lt;/</span><span style=3D"color:#9334e6">script</span><span>&gt;
+&lt;/</span><span style=3D"color:#9334e6">body</span><span>&gt;
+&lt;/</span><span style=3D"color:#9334e6">html</span><span>&gt;
+</span></code></pre></div><div><br></div><div></div></div>
+
+--000000000000b83dc806611cc7d4--
