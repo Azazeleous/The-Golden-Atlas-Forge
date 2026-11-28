@@ -14,6 +14,7 @@ Status: Initial inventory; not exhaustive
 - The existing root files are preserved. New engine material lives under `GOLDEN_ATLAS_FORGE/`.
 
 ## Connected GitHub identities inspected
+- Snapshot: `GOLDEN_ATLAS_FORGE/reports/connected-github-accounts.json` (retrieved 2026-11-28; 100 Machackabook repositories, 19 Azazeleous-visible repositories including NexusCryptic organization repositories, and 0 Crypticmetaverse repositories returned by the connector).
 - `Azazeleous` — selected write target.
 - `machackabook` — source discovery and cross-project reference account.
 - `Crypticmetaverse` — profile connected; initial repository listing returned no repositories.
