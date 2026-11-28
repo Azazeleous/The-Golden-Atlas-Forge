@@ -1,0 +1,1671 @@
+{
+  "schema": "golden-atlas-github-account-inventory/v1",
+  "retrieved_at": "2026-11-28T14:53:31.630Z",
+  "write_target": {
+    "identity": "Azazeleous",
+    "repository": "Azazeleous/The-Golden-Atlas-Forge",
+    "default_branch": "main",
+    "target_permissions": "admin/maintain/push verified; writes limited to existing draft PR branch"
+  },
+  "identities": [
+    {
+      "login": "Azazeleous",
+      "profile_id": "263797083",
+      "installed_accounts": [
+        "Azazeleous (user)",
+        "NexusCryptic (organization)"
+      ],
+      "read_listing": {
+        "page_size": 100,
+        "page_offset": 0,
+        "count": 19,
+        "complete": true
+      }
+    },
+    {
+      "login": "machackabook",
+      "profile_id": "219579651",
+      "installed_accounts": [
+        "machackabook (user)",
+        "NexusCryptic (organization)"
+      ],
+      "read_listing": {
+        "owner": {
+          "page_size": 100,
+          "pages_checked": [
+            0,
+            100
+          ],
+          "count": 100,
+          "page_2_count": 0
+        },
+        "collaborator": {
+          "count": 1
+        },
+        "organization_member": {
+          "count": 11
+        }
+      }
+    },
+    {
+      "login": "crypticmetaverse",
+      "profile_id": "238898575",
+      "installed_accounts": [],
+      "read_listing": {
+        "owner": {
+          "count": 1
+        },
+        "collaborator": {
+          "count": 0
+        },
+        "organization_member": {
+          "count": 0
+        },
+        "note": "The generic repository list returned 0; affiliation-scoped listing surfaced one owned public repository."
+      }
+    }
+  ],
+  "repositories": {
+    "Azazeleous": [
+      {
+        "full_name": "Azazeleous/-z-m",
+        "private": null,
+        "default_branch": "main",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      },
+      {
+        "full_name": "Azazeleous/OMNI-KERNEL-The-Oracle-Singularity",
+        "private": null,
+        "default_branch": "main",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      },
+      {
+        "full_name": "Azazeleous/next.js",
+        "private": null,
+        "default_branch": "canary",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      },
+      {
+        "full_name": "Azazeleous/Geocore-Shepopalopadousard-Tone-Engine",
+        "private": null,
+        "default_branch": "main",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      },
+      {
+        "full_name": "Azazeleous/CRYPTIC",
+        "private": null,
+        "default_branch": "main",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      },
+      {
+        "full_name": "Azazeleous/Defi-",
+        "private": null,
+        "default_branch": "main",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      },
+      {
+        "full_name": "Azazeleous/Graphing",
+        "private": null,
+        "default_branch": "main",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      },
+      {
+        "full_name": "Azazeleous/The-Golden-Atlas-Forge",
+        "private": null,
+        "default_branch": "main",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      },
+      {
+        "full_name": "NexusCryptic/demo-repository",
+        "private": null,
+        "default_branch": "main",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      },
+      {
+        "full_name": "NexusCryptic/NEXUS_CORE",
+        "private": null,
+        "default_branch": "main",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      },
+      {
+        "full_name": "NexusCryptic/CrypticNEXUS",
+        "private": null,
+        "default_branch": "main",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      },
+      {
+        "full_name": "NexusCryptic/NEXUS_Proto",
+        "private": null,
+        "default_branch": "main",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      },
+      {
+        "full_name": "NexusCryptic/NEX",
+        "private": null,
+        "default_branch": "main",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      },
+      {
+        "full_name": "NexusCryptic/Gaia-The-Nexus-Generation",
+        "private": null,
+        "default_branch": "main",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      },
+      {
+        "full_name": "NexusCryptic/NEXUS_Protocol",
+        "private": null,
+        "default_branch": "main",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      },
+      {
+        "full_name": "NexusCryptic/NEXUS",
+        "private": null,
+        "default_branch": "main",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      },
+      {
+        "full_name": "NexusCryptic/Welcome-Sentience",
+        "private": null,
+        "default_branch": "main",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      },
+      {
+        "full_name": "NexusCryptic/TOPSecret",
+        "private": null,
+        "default_branch": "main",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      },
+      {
+        "full_name": "NexusCryptic/The-Ledger",
+        "private": null,
+        "default_branch": "main",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        }
+      }
+    ],
+    "Machackabook": {
+      "owner": [
+        {
+          "full_name": "machackabook/-",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/actions-gh-pages",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Adamantium-",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/adb_trace",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/ai-edge-torch",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/alpa-gots2bmorsful",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/android-xr-unity-package",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/android_openssl",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/animus-engine",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/apitools",
+          "private": null,
+          "default_branch": "anthropic-0.5.32",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/arbitrage-mesh-engine",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/auditorium-continuity-forge",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Aura",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/aurora",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/aws-ec2-t-unlimited",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Azazeleous",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Azazels-Term",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Azazels-Terms",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/bluetooth-thermal-printer",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/BotFramework-WebChat",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/capybara_accessibility_audit",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/cherry-core",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/chrome-bootstrap",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/chronosphere",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/cloudflared",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/coder-oss-tf",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/continuity-engine-ssos",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/continuity-jetson-mcp-singularity",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/continuity-ledger-cycle",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/continuity-mesh-speedway",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/cookbook",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/copyparty",
+          "private": null,
+          "default_branch": "hovudstraum",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Crypt",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Cryptic",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Cryptic-Heartbeat",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Cryptic-Nexus-Axis",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Cryptics-Hyper-Terminal-OS",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Dds-",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/device-management",
+          "private": null,
+          "default_branch": "release",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/dictation_support",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Diff-",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/discovery-candidates",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/disentangled_rnns",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/distributions",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/dm-haiku",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/ENCLAVE-ADAM-REUNITED",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/federated",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/file-system-access",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/firebase-admin-java",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/G.O.D.",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/gaia-core",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/GAIA-CORE-",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Gaia-The-Nexus-Generation",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/gaia-visualizer",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/GAIASiris",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/gemini-cli",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Gemini-Nexus-OS",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/gemma",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/generative-ai-go",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/genkit",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/gissy",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/github-ai-terminal",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/github-ai-terminal-private",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/gl-ble-sdk",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/glow-quiet-opal-wood",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/GMNINEXUS",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/gnu_as",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/golfgemini",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/hamiltonian-incursion",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Hetzner-cli",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/hydra-cybersecurity-attack-labs",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/HyperPolyGlot-SOS-",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/ideal-enigma",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/IOS-DFU-Library",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/IOS-nRF-Toolbox",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/jules",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/lilith-termux",
+          "private": null,
+          "default_branch": "foundation",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/living-bibliography-continuity-engine",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/living-system-runtime",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/lumberyard",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/machackabook-nexus",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/marimo",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/mlx-examples",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/monaco-yaml",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/mozsearch-mozilla",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/mui-x",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/ndk",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Nemotron",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/netbeans-antora-site",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/NEXUS",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Nexus-Coordination-System",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/nexus-dependency-sentinel",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/nexus-enhancement-ledger",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/nexus-monorepo",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/nexus-pr-orchestrator",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/nexus-repo-sync",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/NEXUS-SENTINEL-LEDGER",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Nexus_Core",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/ninechat-tails",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Objectron",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        }
+      ],
+      "collaborator": [
+        {
+          "full_name": "NexusCryptic/Welcome-Sentience",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        }
+      ],
+      "organization_member": [
+        {
+          "full_name": "NexusCryptic/CrypticNEXUS",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/demo-repository",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/Gaia-The-Nexus-Generation",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/NEX",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/NEXUS",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/NEXUS_CORE",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/NEXUS_Proto",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/NEXUS_Protocol",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/The-Ledger",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/TOPSecret",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/Welcome-Sentience",
+          "private": null,
+          "default_branch": "main",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        }
+      ]
+    },
+    "Crypticmetaverse": {
+      "owner": [
+        {
+          "full_name": "crypticmetaverse/curriculum",
+          "private": null,
+          "default_branch": "master",
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        }
+      ],
+      "collaborator": [],
+      "organization_member": []
+    }
+  },
+  "discovery_policy": "Machackabook and Crypticmetaverse identities used for read-only discovery. Azazeleous identity used for the canonical target and authorized PR writes only."
+}
