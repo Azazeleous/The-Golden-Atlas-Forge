@@ -56,8 +56,8 @@ The Oracle score prioritizes research; it never grants permission. SANDBOX means
 
 ## Verification boundary
 - Compile and unit tests are configured to run before discovery.
-- The prior successful workflow receipt belongs to an older commit; it does not validate the current PR head.
-- Current-head CI receipt is pending.
+- PR validation run [46159249723](https://github.com/Azazeleous/The-Golden-Atlas-Forge/actions/runs/46159249723) completed **SUCCESS** on commit `8446a930a62ce7cab6ea29885f8bcd087c2a886d`. The `Compile and test` step succeeded; the scheduled discovery job was skipped as expected for a pull-request event.
+- This is a PR validation receipt, not an hourly scheduled-scout execution receipt.
 - No external code import, package installation, device operation, credential change, merge or deployment occurred.
 - Root source corpus remains intact.
 
