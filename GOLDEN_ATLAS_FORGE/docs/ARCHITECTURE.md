@@ -1,6 +1,6 @@
 [SS][TDOC-META-WRAPPER-V8-§-GOLDEN-ATLAS-ARCH]
 Document: GAF-ARCH-001
-Version: 1.1.0
+Version: 1.2.0
 Status: Active baseline; draft PR review pending
 
 # Architecture
@@ -44,7 +44,7 @@ Each normalized artifact carries:
 The current parser uses Python's standard-library AST for Python syntax metadata, lexical import extraction for JavaScript/TypeScript and shell, JSON parsing, Markdown heading extraction, HTML token counts, and YAML top-level-key hints. It caps deep parsing at 2,000,000 input bytes and 50,000 AST nodes. It does not execute source, import candidate modules, install packages or evaluate HTML event attributes.
 
 ## Source provenance and adoption
-SourceProvenance records repository, branch, commit SHA, file path, blob SHA, retrieval time, SPDX identifier, license evidence URL, full-license review state, compatibility review, dependencies and test evidence. The source-adoption gate requires pinned identity, verified provenance, reviewed compatible license evidence and an explicit HumanApproval. A route or score never substitutes for approval.
+SourceProvenance records repository, branch, commit SHA, file path, blob SHA, retrieval time, SPDX identifier, license evidence URL, full-license review state, compatibility review, dependencies and test evidence. The source-adoption gate requires pinned identity (repository, branch, commit, path and blob), verified SPDX/full-license evidence, dependency evidence plus explicit dependency review, security-advisory evidence plus security review, compatibility evidence plus compatibility review, test/CI evidence plus test review, VERIFIED provenance and a complete HumanApproval record. Missing any evidence or review flag blocks adoption. The approval object is an explicit review record, not an authenticated GitHub identity assertion. A route or score never substitutes for approval.
 
 ## Oracle and strange-loop controls
 - Deterministic scoring over bounded, validated dimensions.
