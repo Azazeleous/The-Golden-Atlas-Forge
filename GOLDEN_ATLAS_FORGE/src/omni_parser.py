@@ -42,7 +42,7 @@ def detect_format(path: str, content: bytes) -> tuple[str, str]:
         return "document", "pdf"
     if content.startswith(b"\x89PNG\r\n\x1a\n"):
         return "image", "png"
-    if b"<!DOCTYPE html" in content[:512].upper() or b"<html" in content[:512].lower():
+    if b"<!DOCTYPE HTML" in content[:512].upper() or b"<html" in content[:512].lower():
         return "document", "html"
     return "binary" if b"\x00" in content[:4096] else "text", "unknown"
 
@@ -66,7 +66,7 @@ def normalize(path: str, content: bytes) -> ArtifactEnvelope:
         metadata["title"] = (re.search(r"(?is)<title[^>]*>(.*?)</title>", text) or [None, None])[1]
         metadata["script_count"] = len(re.findall(r"(?is)<script\b", text))
     artifact_id = sha256((path + "\0" + digest).encode()).hexdigest()[:24]
-    return ArtifactEnvelope(artifact_id, path, digest, language, language,
+    return ArtifactEnvelope(artifact_id, path, digest, kind, language,
                             len(content), metadata)
 
 
