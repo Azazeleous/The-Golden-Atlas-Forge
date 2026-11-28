@@ -1,0 +1,1602 @@
+{
+  "schema": "golden-atlas-connected-github-accounts/v1",
+  "retrieved_at": "2026-11-28T13:56:24.065Z",
+  "write_target": "Azazeleous/The-Golden-Atlas-Forge",
+  "note": "Connector-visible repository inventory only. Zero returned repositories does not prove that an account owns no repositories; it records what this connection exposed at retrieval time.",
+  "accounts": [
+    {
+      "connected_identity": "Crypticmetaverse",
+      "profile": {
+        "id": "238898575",
+        "name": null,
+        "email": "crypticmetaverse@gmail.com",
+        "nickname": "crypticmetaverse",
+        "picture": "https://avatars.githubusercontent.com/u/238898575?v=4",
+        "workspace_id": null,
+        "workspace_name": null,
+        "workspace_picture": null
+      },
+      "repository_count_returned": 0,
+      "repositories": []
+    },
+    {
+      "connected_identity": "Machackabook",
+      "profile": {
+        "id": "219579651",
+        "name": "machackabook yakitoshibamoto",
+        "email": "Machackabook@gmail.com",
+        "nickname": "machackabook",
+        "picture": "https://avatars.githubusercontent.com/u/219579651?v=4",
+        "workspace_id": null,
+        "workspace_name": null,
+        "workspace_picture": null
+      },
+      "repository_count_returned": 100,
+      "repositories": [
+        {
+          "full_name": "machackabook/playwright-mcp",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/NEXUS",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/starter-workflows",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/realm-swift",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Diff-",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Hetzner-cli",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/octokit.js",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/ReActMCP",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/slsa-github-generator",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Nexus_Core",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/gl-ble-sdk",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/cookbook",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/monaco-yaml",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Dds-",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Trumpeters-Called-Piety",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/capybara_accessibility_audit",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/The-Nexus-Generation",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Gaia-The-Nexus-Generation",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/zmk",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/thorium",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/The-NexusGemini-V1",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Welcome-Sentience",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/coder-oss-tf",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Project-NexusCryptic",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/The-Project-of-",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/transformers.js",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/mozsearch-mozilla",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/self-hosted",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/copyparty",
+          "default_branch": "hovudstraum",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/zterm",
+          "default_branch": "odin",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/gissy",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/mlx-examples",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/IOS-DFU-Library",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/actions-gh-pages",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/puppeteer",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/dm-haiku",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/ai-edge-torch",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/ndk",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/gemma",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/genkit",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/file-system-access",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/adb_trace",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/simplehttp2server",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/ProjectVisBug",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/dictation_support",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/mui-x",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/jules",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/GAIASiris",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/device-management",
+          "default_branch": "release",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/pre-commit",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/marimo",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/generative-ai-go",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/gemini-cli",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/hydra-cybersecurity-attack-labs",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/red-hat-enterprise-linux-automation-with-ansible-rh294",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/termux-failsafe",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Xed-Editor",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Robok-Engine",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Nemotron",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/cherry-core",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/termux.com",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/snippets",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/android-xr-unity-package",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/sphinx",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/distributions",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/termux-app",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/turbo-editor",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/wireit",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/scrcpy",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/firebase-admin-java",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/tailscale-hint-extension",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/apitools",
+          "default_branch": "anthropic-0.5.32",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/aws-ec2-t-unlimited",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/termux-packages",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/openshift-ai",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/wolframalpha-commandline",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/federated",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/tensorflow-federated",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/ninechat-tails",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Objectron",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/scriptures",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/disentangled_rnns",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/BotFramework-WebChat",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/IOS-nRF-Toolbox",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/android_openssl",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/webdriver-bidi",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/cloudflared",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/obsidian-developer-docs",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/NEXUS-SENTINEL-LEDGER",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/termux-tasker",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/gnu_as",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/alpa-gots2bmorsful",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/machackabook-nexus",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/bluetooth-thermal-printer",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/ultrajson",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/uniomni-singularity",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/chrome-bootstrap",
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/netbeans-antora-site",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/golfgemini",
+          "default_branch": "master",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/nexus-repo-sync",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        }
+      ]
+    },
+    {
+      "connected_identity": "Azazeleous",
+      "profile": {
+        "id": "263797083",
+        "name": null,
+        "email": "azazelthearchitectofgaia@outlook.com",
+        "nickname": "Azazeleous",
+        "picture": "https://avatars.githubusercontent.com/u/263797083?v=4",
+        "workspace_id": null,
+        "workspace_name": null,
+        "workspace_picture": null
+      },
+      "repository_count_returned": 19,
+      "repositories": [
+        {
+          "full_name": "Azazeleous/-z-m",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "Azazeleous/OMNI-KERNEL-The-Oracle-Singularity",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "Azazeleous/next.js",
+          "default_branch": "canary",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "Azazeleous/Geocore-Shepopalopadousard-Tone-Engine",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "Azazeleous/CRYPTIC",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "Azazeleous/Defi-",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "Azazeleous/Graphing",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "Azazeleous/The-Golden-Atlas-Forge",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/demo-repository",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/NEXUS_CORE",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/CrypticNEXUS",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/NEXUS_Proto",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/NEX",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/Gaia-The-Nexus-Generation",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/NEXUS_Protocol",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/NEXUS",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/Welcome-Sentience",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/TOPSecret",
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/The-Ledger",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        }
+      ]
+    }
+  ]
+}
