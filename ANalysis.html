@@ -1,0 +1,2997 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DocuPulse Studio — Notebook-Style Dynamic Synthesis, Video-Audio Explainer &amp; Mind Map</title>
+  <!-- Google Identity Services & Google API Client -->
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="https://apis.google.com/js/api.js" async defer></script>
+  <style>
+    :root {
+      --bg-primary: #0b0f19;
+      --bg-secondary: #131a2a;
+      --bg-card: #1a2336;
+      --bg-hover: #222d44;
+      --border: #2c3a57;
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --accent-glow: rgba(56, 189, 248, 0.2);
+      --success: #10b981;
+      --warning: #f59e0b;
+      --danger: #ef4444;
+      --purple: #a855f7;
+      --google-blue: #4285f4;
+      --radius: 12px;
+      --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.4);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      padding-bottom: 120px;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(180deg, #111827 0%, var(--bg-primary) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 1.15rem 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent), var(--purple));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      color: #fff;
+      box-shadow: 0 0 15px var(--accent-glow);
+    }
+
+    .brand h1 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand p {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .drive-badge {
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #6ee7b7;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      display: none;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    /* Buttons */
+    button {
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 0.875rem;
+      font-weight: 600;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      padding: 0.55rem 1rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #090d16;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-google {
+      background: #ffffff;
+      color: #1f2937;
+      border-color: #d1d5db;
+    }
+
+    .btn-google:hover:not(:disabled) {
+      background: #f3f4f6;
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover:not(:disabled) {
+      background: var(--bg-hover);
+      border-color: var(--accent);
+    }
+
+    .btn-danger {
+      background: rgba(239, 68, 68, 0.15);
+      color: #fca5a5;
+      border-color: rgba(239, 68, 68, 0.3);
+    }
+
+    .btn-danger:hover:not(:disabled) {
+      background: rgba(239, 68, 68, 0.25);
+    }
+
+    button:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    /* Main Container */
+    main {
+      max-width: 1440px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      flex: 1;
+    }
+
+    /* Notification Banner */
+    #toast-banner {
+      display: none;
+      padding: 0.85rem 1.25rem;
+      border-radius: var(--radius);
+      background: var(--bg-card);
+      border-left: 4px solid var(--accent);
+      color: var(--text-primary);
+      font-size: 0.9rem;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      box-shadow: var(--shadow);
+    }
+
+    #toast-banner.error {
+      border-left-color: var(--danger);
+      background: rgba(239, 68, 68, 0.12);
+    }
+
+    #toast-banner.success {
+      border-left-color: var(--success);
+      background: rgba(16, 185, 129, 0.12);
+    }
+
+    /* Upload Dropzone */
+    .upload-zone {
+      background: var(--bg-secondary);
+      border: 2px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      text-align: center;
+      transition: all 0.25s ease;
+      position: relative;
+    }
+
+    .upload-zone.drag-over {
+      border-color: var(--accent);
+      background: rgba(56, 189, 248, 0.06);
+      box-shadow: 0 0 25px var(--accent-glow);
+    }
+
+    .upload-zone > svg {
+      width: 36px;
+      height: 36px;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .upload-zone h2 {
+      font-size: 1.1rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .upload-zone p {
+      color: var(--text-secondary);
+      font-size: 0.86rem;
+      max-width: 680px;
+      margin: 0 auto 1rem;
+    }
+
+    .upload-controls {
+      display: flex;
+      gap: 0.75rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    #file-input {
+      display: none;
+    }
+
+    #processing-bar-wrap {
+      display: none;
+      margin-top: 1.15rem;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background: var(--bg-primary);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 0.4rem;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--purple));
+      transition: width 0.2s ease;
+    }
+
+    /* Narrative Synthesis Hero Banner */
+    .narrative-hero {
+      background: linear-gradient(135deg, rgba(26, 35, 54, 0.95) 0%, rgba(19, 26, 42, 0.98) 100%);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: var(--radius);
+      padding: 1.35rem 1.5rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .narrative-hero-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .narrative-pill {
+      background: rgba(168, 85, 247, 0.18);
+      color: #d8b4fe;
+      border: 1px solid rgba(168, 85, 247, 0.35);
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .narrative-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+
+    .narrative-block {
+      background: rgba(11, 15, 25, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.95rem 1rem;
+    }
+
+    .narrative-block h3 {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+
+    .narrative-block p {
+      font-size: 0.9rem;
+      color: var(--text-primary);
+      line-height: 1.6;
+    }
+
+    /* Notebook Studio Creations Bar */
+    .studio-creations-bar {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .creations-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .creation-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 0.75rem;
+    }
+
+    .creation-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.8rem 0.95rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      text-align: left;
+    }
+
+    .creation-card:hover {
+      border-color: var(--accent);
+      background: var(--bg-hover);
+      transform: translateY(-2px);
+    }
+
+    .creation-card.active {
+      border-color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      box-shadow: 0 0 15px var(--accent-glow);
+    }
+
+    .creation-card-title {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .creation-card-desc {
+      font-size: 0.76rem;
+      color: var(--text-secondary);
+    }
+
+    /* Workspace Grid */
+    .workspace-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 1.5rem;
+    }
+
+    @media (max-width: 1080px) {
+      .workspace-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .panel {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .panel-header {
+      padding: 0.95rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      background: rgba(26, 35, 54, 0.5);
+    }
+
+    .panel-title {
+      font-size: 1rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .panel-body {
+      padding: 1.25rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    /* Video-Audio Explainer Stage */
+    .video-stage {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      min-height: 270px;
+      background: radial-gradient(circle at top right, #1e293b, #060911);
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    #explainer-video-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .video-controls-overlay {
+      position: absolute;
+      bottom: 10px;
+      right: 12px;
+      display: flex;
+      gap: 0.5rem;
+      z-index: 5;
+    }
+
+    /* Interactive Mind Map & Concept Graph Canvas */
+    .canvas-container {
+      width: 100%;
+      height: 360px;
+      background: #080c14;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #correlation-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .canvas-legend {
+      position: absolute;
+      bottom: 10px;
+      left: 12px;
+      background: rgba(11, 15, 25, 0.88);
+      border: 1px solid var(--border);
+      padding: 0.4rem 0.75rem;
+      border-radius: 8px;
+      font-size: 0.74rem;
+      color: var(--text-secondary);
+      display: flex;
+      gap: 0.9rem;
+      flex-wrap: wrap;
+      pointer-events: none;
+    }
+
+    .legend-dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      margin-right: 4px;
+    }
+
+    /* Tabs */
+    .tabs {
+      display: flex;
+      gap: 0.45rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      background: transparent;
+      color: var(--text-secondary);
+      border: 1px solid transparent;
+      padding: 0.4rem 0.8rem;
+      font-size: 0.8rem;
+    }
+
+    .tab-btn.active {
+      background: var(--bg-card);
+      color: var(--accent);
+      border-color: var(--border);
+    }
+
+    .tab-content {
+      display: none;
+      flex-direction: column;
+      gap: 0.85rem;
+      max-height: 410px;
+      overflow-y: auto;
+      padding-right: 0.25rem;
+    }
+
+    .tab-content.active {
+      display: flex;
+    }
+
+    /* Dynamic Artifact Viewer (Study Guide / Briefing / FAQ / Timeline) */
+    .artifact-box {
+      background: #080c14;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.15rem;
+      max-height: 490px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .artifact-section {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.95rem 1.05rem;
+    }
+
+    .artifact-section h4 {
+      color: var(--accent);
+      font-size: 0.92rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .artifact-section p, .artifact-section li {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .artifact-section ul {
+      padding-left: 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    /* Conversational Audio Script Box */
+    .script-box {
+      background: #080c14;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.1rem;
+      font-size: 0.92rem;
+      line-height: 1.72;
+      color: var(--text-secondary);
+      max-height: 490px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .script-segment {
+      padding: 0.65rem 0.85rem;
+      border-radius: 8px;
+      border-left: 3px solid transparent;
+      background: rgba(255, 255, 255, 0.02);
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .script-segment:hover {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-primary);
+    }
+
+    .script-segment.speaking {
+      background: rgba(56, 189, 248, 0.16);
+      border-left-color: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+    }
+
+    .speaker-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.1rem 0.45rem;
+      border-radius: 4px;
+      margin-right: 0.5rem;
+      vertical-align: middle;
+    }
+
+    .speaker-host {
+      background: rgba(56, 189, 248, 0.18);
+      color: var(--accent);
+    }
+
+    .speaker-analyst {
+      background: rgba(168, 85, 247, 0.2);
+      color: #d8b4fe;
+    }
+
+    /* Document List & Correlation Cards */
+    .doc-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.9rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .doc-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .doc-name {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--text-primary);
+      word-break: break-word;
+    }
+
+    .doc-meta {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    .source-tag {
+      display: inline-block;
+      font-size: 0.68rem;
+      padding: 0.1rem 0.45rem;
+      border-radius: 4px;
+      background: rgba(66, 133, 244, 0.2);
+      color: #93c5fd;
+      border: 1px solid rgba(66, 133, 244, 0.35);
+      margin-left: 0.4rem;
+      vertical-align: middle;
+    }
+
+    .tag-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.25rem;
+    }
+
+    .keyword-tag {
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      padding: 0.15rem 0.55rem;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 500;
+    }
+
+    .correlation-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+    }
+
+    .corr-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.5rem;
+      gap: 0.5rem;
+    }
+
+    .corr-score {
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      background: rgba(16, 185, 129, 0.15);
+      color: var(--success);
+    }
+
+    /* Interactive Ask Your Sources Bar */
+    .qa-bar {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 0.25rem;
+    }
+
+    .text-input {
+      background: var(--bg-primary);
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+      border-radius: 8px;
+      padding: 0.55rem 0.85rem;
+      font-size: 0.86rem;
+      width: 100%;
+    }
+
+    .text-input:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    /* Compact Supporting Metrics Footer */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.85rem;
+    }
+
+    .stat-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.85rem 1.1rem;
+    }
+
+    .stat-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-secondary);
+    }
+
+    .stat-value {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 0.15rem;
+    }
+
+    .stat-sub {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    /* Modal Backdrop & Dialog for Google Drive Auth */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 8, 15, 0.82);
+      backdrop-filter: blur(6px);
+      z-index: 250;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      width: 100%;
+      max-width: 680px;
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.75);
+      overflow: hidden;
+    }
+
+    .modal-header {
+      padding: 1.1rem 1.4rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg-card);
+    }
+
+    .modal-body {
+      padding: 1.35rem;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .modal-footer {
+      padding: 0.95rem 1.4rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      background: var(--bg-card);
+      flex-wrap: wrap;
+    }
+
+    .info-callout {
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 8px;
+      padding: 0.85rem 1rem;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    .info-callout code {
+      background: rgba(0, 0, 0, 0.35);
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+      color: var(--accent);
+      word-break: break-all;
+    }
+
+    .drive-file-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      max-height: 300px;
+      overflow-y: auto;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.5rem;
+      background: var(--bg-primary);
+    }
+
+    .drive-file-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.65rem 0.85rem;
+      border-radius: 8px;
+      background: var(--bg-card);
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+
+    .drive-file-row:hover {
+      border-color: var(--accent);
+      background: var(--bg-hover);
+    }
+
+    .drive-file-row.selected {
+      border-color: var(--success);
+      background: rgba(16, 185, 129, 0.12);
+    }
+
+    /* Sticky Audio Readout Studio Bar */
+    .audio-dock {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(15, 23, 42, 0.96);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      padding: 0.85rem 1.5rem;
+      z-index: 100;
+      box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .audio-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .audio-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .audio-settings {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+
+    select {
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.42rem 0.6rem;
+      font-size: 0.8rem;
+      max-width: 210px;
+    }
+
+    .audio-status {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--text-muted);
+    }
+
+    .pulse-dot.active {
+      background: var(--success);
+      box-shadow: 0 0 10px var(--success);
+      animation: pulse 1.2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.4); opacity: 0.6; }
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <div class="brand-icon">DP</div>
+      <div>
+        <h1>DocuPulse Notebook Studio</h1>
+        <p>Google Drive Sync, Long-Form Audio Overviews, Video Explainer &amp; Interactive Mind Maps</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <span class="drive-badge" id="drive-status-badge">
+        <span style="width:8px;height:8px;border-radius:50%;background:#10b981;display:inline-block;"></span>
+        <span id="drive-user-email">Drive Connected</span>
+      </span>
+      <span class="badge" id="capacity-badge">0.00 / 100.00 MB Used</span>
+      <button class="btn-google" id="open-drive-auth-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+          <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+          <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+          <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+          <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+        </svg>
+        <span id="drive-auth-btn-label">Sign in with Google Drive</span>
+      </button>
+      <button class="btn-secondary" id="load-sample-btn" title="Load multi-document sample dataset">
+        Load Sample Dataset
+      </button>
+      <button class="btn-danger" id="clear-all-btn" disabled>
+        Clear Workspace
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <div id="toast-banner" role="status">
+      <span id="toast-message"></span>
+      <button class="btn-secondary" style="padding: 0.25rem 0.6rem; font-size: 0.75rem;" onclick="hideToast()">Dismiss</button>
+    </div>
+
+    <!-- Upload Dropzone -->
+    <section class="upload-zone" id="drop-zone">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+        <polyline points="17 8 12 3 7 8"></polyline>
+        <line x1="12" y1="3" x2="12" y2="15"></line>
+      </svg>
+      <h2>Import from Google Drive or Local Files (Up to 100 MB Total)</h2>
+      <p>Connect your Google Drive or drop local files to generate Notebook-scale deep audio overviews (up to 30+ mins), animated Video-Audio Explainers, interactive Mind Maps, and structured study guides.</p>
+      <div class="upload-controls">
+        <input type="file" id="file-input" multiple accept=".txt,.md,.csv,.json,.log,.html,.xml,.pdf,.docx,.tsv,.yaml,.yml" />
+        <button class="btn-google" id="import-drive-btn">
+          Browse Google Drive Files
+        </button>
+        <button class="btn-primary" id="browse-btn">Upload Local Files (Max 100 MB)</button>
+      </div>
+      <div id="processing-bar-wrap">
+        <div style="display:flex; justify-content:space-between; font-size:0.8rem; color:var(--text-secondary);">
+          <span id="processing-label">Reading files...</span>
+          <span id="processing-pct">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="processing-fill"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Big-Picture Context & Meaning Hero Card -->
+    <section class="narrative-hero" id="narrative-hero">
+      <div class="narrative-hero-header">
+        <div style="display:flex; align-items:center; gap:0.65rem;">
+          <span class="narrative-pill">Executive Context &amp; Meaning</span>
+          <strong style="font-size:1.05rem;">What These Documents Are Really About</strong>
+        </div>
+        <span style="font-size:0.8rem; color:var(--text-secondary);" id="context-domain-tag">Awaiting documents...</span>
+      </div>
+      <div class="narrative-grid" id="narrative-grid">
+        <div class="narrative-block">
+          <h3>1. Overall Context &amp; Domain</h3>
+          <p>Sign in with Google Drive or upload local files to synthesize the broader real-world situation and domain context behind your documents.</p>
+        </div>
+        <div class="narrative-block">
+          <h3>2. Core Objective &amp; Purpose</h3>
+          <p>We analyze intent signals, action directives, and problem statements to identify what these records are trying to solve, prove, or guide.</p>
+        </div>
+        <div class="narrative-block">
+          <h3>3. What It Means &amp; Key Implications</h3>
+          <p>Your audio &amp; video overviews weave together risks, breakthroughs, and cross-document takeaways into a rich, Notebook-style discussion.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notebook Studio Dynamic Creations Selector -->
+    <section class="studio-creations-bar">
+      <div class="creations-header">
+        <div style="display:flex; align-items:center; gap:0.6rem;">
+          <strong style="font-size:0.98rem;">Notebook Studio Creations</strong>
+          <span style="font-size:0.78rem; color:var(--text-secondary);">Switch between dynamic synthesis formats</span>
+        </div>
+        <div style="display:flex; align-items:center; gap:0.65rem; flex-wrap:wrap;">
+          <label style="font-size:0.78rem; color:var(--text-secondary);">Target Overview Length:
+            <select id="duration-select" title="Controls depth and duration of generated Audio & Video Overview">
+              <option value="concise">Concise (~3–5 mins)</option>
+              <option value="standard" selected>Notebook Standard (~10–15 mins)</option>
+              <option value="deep">Extended Deep-Dive (~20–30+ mins)</option>
+            </select>
+          </label>
+          <button class="btn-secondary" id="save-to-drive-btn" style="padding:0.4rem 0.75rem; font-size:0.78rem;">Save Creation to Drive</button>
+          <button class="btn-secondary" id="copy-script-btn" style="padding:0.4rem 0.75rem; font-size:0.78rem;">Copy Active Output</button>
+        </div>
+      </div>
+
+      <div class="creation-cards">
+        <button class="creation-card active" data-creation="audio-dialogue">
+          <div class="creation-card-title"><span>Audio Overview</span><span>🎙️</span></div>
+          <div class="creation-card-desc">Two-host conversational deep dive into context, meaning &amp; correlations</div>
+        </button>
+        <button class="creation-card" data-creation="video-explainer">
+          <div class="creation-card-title"><span>Video-Audio Explainer</span><span>🎬</span></div>
+          <div class="creation-card-desc">Synchronized visual slide deck + live speaker waveforms &amp; narration</div>
+        </button>
+        <button class="creation-card" data-creation="briefing-doc">
+          <div class="creation-card-title"><span>Executive Briefing Doc</span><span>📄</span></div>
+          <div class="creation-card-desc">Structured synthesis of core themes, risks, and strategic takeaways</div>
+        </button>
+        <button class="creation-card" data-creation="study-guide">
+          <div class="creation-card-title"><span>Study Guide &amp; Q&amp;A</span><span>🧠</span></div>
+          <div class="creation-card-desc">Key concept glossary, analytical questions &amp; cross-file timeline</div>
+        </button>
+      </div>
+    </section>
+
+    <!-- Main Analysis Workspace -->
+    <section class="workspace-grid">
+      <!-- Left: Active Studio Creation Output (Audio Script / Video Explainer / Briefing / Study Guide) -->
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title">
+            <span id="left-panel-title">Conversational Audio Overview &amp; Deep Synthesis</span>
+          </div>
+          <div style="display:flex; gap:0.5rem; align-items:center;">
+            <select id="readout-mode" title="Choose focus angle">
+              <option value="conversational">Deep-Dive Dialogue (Context &amp; Meaning)</option>
+              <option value="debate">Critical Perspectives &amp; Risk Analysis</option>
+              <option value="fulltext">Complete Document Readout + Commentary</option>
+            </select>
+          </div>
+        </div>
+        <div class="panel-body">
+          <!-- Video-Audio Explainer Stage (Visible when Video Explainer or Audio is active) -->
+          <div id="video-explainer-wrapper" style="display:none; flex-direction:column; gap:0.65rem;">
+            <div class="video-stage" id="video-stage-box">
+              <canvas id="explainer-video-canvas"></canvas>
+              <div class="video-controls-overlay">
+                <button class="btn-primary" style="padding:0.35rem 0.75rem; font-size:0.78rem;" onclick="toggleVideoPlay()">▶ Play / Pause Video Explainer</button>
+              </div>
+            </div>
+            <div style="font-size:0.78rem; color:var(--text-secondary); display:flex; justify-content:space-between;">
+              <span id="video-slide-indicator">Slide 1 of 1 — Visual Narration Synced</span>
+              <span>Auto-advances slides with spoken dialogue</span>
+            </div>
+          </div>
+
+          <!-- Conversational Audio Script View -->
+          <div id="audio-script-wrapper" style="display:flex; flex-direction:column; gap:0.75rem;">
+            <p style="font-size:0.82rem; color:var(--text-secondary);">
+              Begins with the big-picture story, objective, and practical meaning—weaving correlations throughout. Click any turn to jump straight to that moment in the audio.
+            </p>
+            <div class="script-box" id="script-container">
+              <div class="empty-state">Your conversational audio overview will appear here once documents are imported from Google Drive or uploaded locally.</div>
+            </div>
+          </div>
+
+          <!-- Structured Briefing / Study Guide Artifact View -->
+          <div id="artifact-wrapper" class="artifact-box" style="display:none;"></div>
+
+          <!-- Interactive Ask Your Sources Bar -->
+          <div class="qa-bar">
+            <input type="text" id="ask-source-input" class="text-input" placeholder="Ask a question across your uploaded documents (e.g., 'What is the main risk?')" />
+            <button class="btn-secondary" id="ask-source-btn">Ask &amp; Narrate</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Interactive Mind Map, Correlation Network & Evidence Tabs -->
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title">
+            <span id="graph-panel-title">Interactive Mind Map &amp; Correlation Canvas</span>
+          </div>
+          <div style="display:flex; gap:0.45rem; align-items:center;">
+            <select id="graph-mode-select" style="padding:0.32rem 0.55rem; font-size:0.78rem;">
+              <option value="mindmap">Hierarchical Mind Map</option>
+              <option value="network">Correlation Network</option>
+            </select>
+            <button class="btn-secondary" id="recenter-graph-btn" style="padding:0.35rem 0.7rem; font-size:0.78rem;">Reset Layout</button>
+          </div>
+        </div>
+        <div class="panel-body">
+          <div class="canvas-container" id="canvas-wrapper">
+            <canvas id="correlation-canvas"></canvas>
+            <div class="canvas-legend" id="graph-legend">
+              <span><i class="legend-dot" style="background:#a855f7;"></i>Core Thesis</span>
+              <span><i class="legend-dot" style="background:#38bdf8;"></i>Document Branch</span>
+              <span><i class="legend-dot" style="background:#10b981;"></i>Sub-Concept (Click to Expand/Inspect)</span>
+            </div>
+          </div>
+
+          <div class="tabs">
+            <button class="tab-btn active" data-tab="tab-correlations">Meaningful Connections</button>
+            <button class="tab-btn" data-tab="tab-concepts">Mind Map Nodes</button>
+            <button class="tab-btn" data-tab="tab-documents">Source Files (<span id="doc-tab-count">0</span>)</button>
+          </div>
+
+          <div class="tab-content active" id="tab-correlations">
+            <div class="empty-state">Import or upload at least two documents to see how their narratives, risks, and objectives connect.</div>
+          </div>
+
+          <div class="tab-content" id="tab-concepts">
+            <div class="empty-state">Click any branch in the Mind Map or inspect extracted themes here.</div>
+          </div>
+
+          <div class="tab-content" id="tab-documents">
+            <div class="empty-state">No documents loaded yet.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Supporting Technical Metadata (Footer) -->
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">Est. Overview Duration</div>
+        <div class="stat-value" id="stat-audio-time">0 min</div>
+        <div class="stat-sub" id="stat-sentences">0 conversational turns</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Strongest Thematic Link</div>
+        <div class="stat-value" id="stat-top-corr">—</div>
+        <div class="stat-sub" id="stat-top-pair">Load 2+ docs to compare</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Analyzed Corpus</div>
+        <div class="stat-value" id="stat-words">0 words</div>
+        <div class="stat-sub" id="stat-unique">0 unique concepts</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Workspace Storage</div>
+        <div class="stat-value" id="stat-docs">0 files</div>
+        <div class="stat-sub" id="stat-size">0 KB / 100 MB</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Google Drive OAuth & File Browser Modal -->
+  <div class="modal-backdrop" id="drive-modal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3>
+          <span style="color:var(--accent);">Google Drive</span> Real-Time Connection &amp; File Selector
+        </h3>
+        <button class="btn-secondary" style="padding:0.25rem 0.65rem;" onclick="closeDriveModal()">✕</button>
+      </div>
+      <div class="modal-body">
+        <div id="drive-auth-section">
+          <div class="info-callout" style="margin-bottom:0.85rem;">
+            <strong>How Real Google Drive OAuth Works:</strong> Enter your <strong>Google Cloud OAuth 2.0 Web Client ID</strong> to authenticate directly with Google (`drive.readonly` &amp; `drive.file` scopes).<br/>
+            <span style="display:inline-block; margin-top:0.35rem;">Authorized JavaScript Origin to whitelist in Google Cloud Console: <code id="current-origin-display"></code></span>
+          </div>
+
+          <div class="form-group">
+            <label for="google-client-id-input">Google OAuth 2.0 Client ID (ends with .apps.googleusercontent.com)</label>
+            <input type="text" id="google-client-id-input" class="text-input" placeholder="1234567890-abcdefg.apps.googleusercontent.com" />
+          </div>
+
+          <div style="display:flex; gap:0.65rem; margin-top:0.85rem; flex-wrap:wrap; align-items:center;">
+            <button class="btn-google" id="trigger-google-oauth-btn">
+              Authorize &amp; Sign In with Google
+            </button>
+            <button class="btn-danger" id="disconnect-drive-btn" style="display:none;">
+              Disconnect Account
+            </button>
+            <span id="oauth-state-label" style="font-size:0.8rem; color:var(--text-secondary);"></span>
+          </div>
+        </div>
+
+        <div id="drive-browser-section" style="display:none; flex-direction:column; gap:0.75rem; border-top:1px solid var(--border); padding-top:1rem;">
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <input type="text" id="drive-search-input" class="text-input" style="flex:1;" placeholder="Search your Google Drive files by name..." />
+            <button class="btn-secondary" id="drive-search-btn">Search</button>
+            <button class="btn-secondary" id="drive-refresh-btn">Refresh</button>
+          </div>
+          <div style="font-size:0.78rem; color:var(--text-secondary);">
+            Select one or more Google Docs, Sheets, PDFs, CSVs, or text files to download and analyze (up to 100 MB total):
+          </div>
+          <div class="drive-file-list" id="drive-file-list">
+            <div class="empty-state">Sign in above to load your Google Drive files.</div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <span id="drive-selected-count" style="font-size:0.82rem; color:var(--text-secondary);">0 files selected</span>
+        <div style="display:flex; gap:0.6rem;">
+          <button class="btn-secondary" onclick="closeDriveModal()">Cancel</button>
+          <button class="btn-primary" id="import-selected-drive-btn" disabled>Import Selected into Studio</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Audio Studio Dock -->
+  <div class="audio-dock">
+    <div class="audio-inner">
+      <div class="audio-controls">
+        <button class="btn-primary" id="play-btn" disabled>▶ Play Overview</button>
+        <button class="btn-secondary" id="pause-btn" disabled>⏸ Pause</button>
+        <button class="btn-secondary" id="stop-btn" disabled>⏹ Stop</button>
+      </div>
+
+      <div class="audio-status">
+        <span class="pulse-dot" id="audio-pulse"></span>
+        <span id="audio-status-text">Audio &amp; Video Studio Ready</span>
+      </div>
+
+      <div class="audio-settings">
+        <label style="font-size:0.78rem; color:var(--text-secondary);">Primary Voice:
+          <select id="voice-select"></select>
+        </label>
+        <label style="font-size:0.78rem; color:var(--text-secondary);">Pace:
+          <select id="rate-select">
+            <option value="0.9">0.9x</option>
+            <option value="1.0" selected>1.0x (Normal)</option>
+            <option value="1.15">1.15x</option>
+            <option value="1.3">1.3x</option>
+            <option value="1.5">1.5x</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // STATE & CONSTANTS
+    // =========================================================================
+    const MAX_TOTAL_BYTES = 100 * 1024 * 1024; // 100 MB limit
+    const DRIVE_SCOPES = "https://www.googleapis.com/auth/drive.readonly https://www.googleapis.com/auth/drive.file https://www.googleapis.com/auth/userinfo.email";
+    const STORAGE_KEY_CLIENT_ID = "docupulse_google_client_id";
+
+    const STOP_WORDS = new Set([
+      "the","be","to","of","and","a","in","that","have","i","it","for","not","on","with","he","as","you",
+      "do","at","this","but","his","by","from","they","we","say","her","she","or","an","will","my","one",
+      "all","would","there","their","what","so","up","out","if","about","who","get","which","go","me",
+      "when","make","can","like","time","no","just","him","know","take","people","into","year","your",
+      "good","some","could","them","see","other","than","then","now","look","only","come","its","over",
+      "think","also","back","after","use","two","how","our","work","first","well","way","even","new",
+      "want","because","any","these","give","day","most","us","is","are","was","were","been","has","had",
+      "does","did","such","more","very","may","should","must","between","both","each","through","during"
+    ]);
+
+    const DOMAIN_PROFILES = [
+      {
+        label: "Operations, Supply Chain & Logistics Strategy",
+        keywords: ["supply", "chain", "logistics", "warehouse", "inventory", "freight", "shipping", "procurement", "vendor", "semiconductor", "manufacturing", "delivery", "capacity"],
+        purposeHint: "evaluating operational bottlenecks, stabilizing fulfillment pipelines, and optimizing resource allocation",
+        implicationHint: "strengthening resilience against external disruptions while reducing holding and transit inefficiencies"
+      },
+      {
+        label: "Financial Performance, Budgeting & Risk Governance",
+        keywords: ["revenue", "cost", "budget", "quarter", "financial", "margin", "profit", "expense", "capital", "audit", "compliance", "investment", "growth", "forecast", "fiscal"],
+        purposeHint: "assessing fiscal health, capital allocation priorities, and exposure to cost or compliance risks",
+        implicationHint: "guiding leadership decisions on where to tighten spending versus where to accelerate strategic investment"
+      },
+      {
+        label: "Technology Architecture, AI & Product Engineering",
+        keywords: ["system", "data", "model", "server", "software", "api", "latency", "security", "cloud", "inference", "hardware", "deployment", "architecture", "algorithm", "telemetry"],
+        purposeHint: "defining technical system requirements, scaling infrastructure performance, and mitigating reliability risks",
+        implicationHint: "ensuring the underlying technology stack can handle real-world workloads safely and efficiently"
+      },
+      {
+        label: "Sustainability, Environmental & Regulatory Compliance",
+        keywords: ["carbon", "emissions", "sustainability", "energy", "recyclable", "environmental", "compliance", "climate", "waste", "renewable", "audit", "governance", "esg"],
+        purposeHint: "measuring environmental footprint, verifying vendor compliance, and tracking progress toward sustainability targets",
+        implicationHint: "aligning day-to-day operations with regulatory standards and long-term environmental commitments"
+      },
+      {
+        label: "Healthcare, Clinical Research & Patient Outcomes",
+        keywords: ["patient", "clinical", "treatment", "study", "medical", "trial", "outcomes", "diagnosis", "therapy", "health", "hospital", "care", "protocol"],
+        purposeHint: "evaluating clinical evidence, treatment efficacy, and care delivery protocols",
+        implicationHint: "improving patient safety and translating research findings into practical clinical standards"
+      },
+      {
+        label: "Legal, Policy & Contractual Governance",
+        keywords: ["agreement", "clause", "liability", "policy", "regulation", "party", "rights", "obligation", "termination", "dispute", "law", "legal", "contract"],
+        purposeHint: "establishing binding responsibilities, defining risk boundaries, and ensuring institutional compliance",
+        implicationHint: "protecting stakeholders from ambiguity, liability exposure, and regulatory penalties"
+      }
+    ];
+
+    const state = {
+      documents: [],
+      correlations: [],
+      globalThemes: [],
+      synthesis: {
+        domain: "",
+        overallContext: "",
+        coreObjective: "",
+        realWorldMeaning: ""
+      },
+      activeCreation: "audio-dialogue",
+      scriptSegments: [], // { speaker, tag, text, slideTitle, slideBullets }
+      currentSegmentIdx: 0,
+      isPlaying: false,
+      isPaused: false,
+      nodes: [],
+      expandedDocIds: new Set(),
+      draggingNode: null,
+      videoAnimFrame: null,
+      drive: {
+        tokenClient: null,
+        accessToken: null,
+        userEmail: null,
+        files: [],
+        selectedIds: new Set()
+      }
+    };
+
+    // =========================================================================
+    // DOM REFERENCES
+    // =========================================================================
+    const fileInput = document.getElementById("file-input");
+    const browseBtn = document.getElementById("browse-btn");
+    const dropZone = document.getElementById("drop-zone");
+    const clearAllBtn = document.getElementById("clear-all-btn");
+    const loadSampleBtn = document.getElementById("load-sample-btn");
+    const capacityBadge = document.getElementById("capacity-badge");
+    const processingWrap = document.getElementById("processing-bar-wrap");
+    const processingLabel = document.getElementById("processing-label");
+    const processingPct = document.getElementById("processing-pct");
+    const processingFill = document.getElementById("processing-fill");
+
+    const playBtn = document.getElementById("play-btn");
+    const pauseBtn = document.getElementById("pause-btn");
+    const stopBtn = document.getElementById("stop-btn");
+    const voiceSelect = document.getElementById("voice-select");
+    const rateSelect = document.getElementById("rate-select");
+    const readoutMode = document.getElementById("readout-mode");
+    const durationSelect = document.getElementById("duration-select");
+    const graphModeSelect = document.getElementById("graph-mode-select");
+    const audioStatusText = document.getElementById("audio-status-text");
+    const audioPulse = document.getElementById("audio-pulse");
+    const scriptContainer = document.getElementById("script-container");
+    const artifactWrapper = document.getElementById("artifact-wrapper");
+    const videoExplainerWrapper = document.getElementById("video-explainer-wrapper");
+    const audioScriptWrapper = document.getElementById("audio-script-wrapper");
+    const copyScriptBtn = document.getElementById("copy-script-btn");
+    const saveToDriveBtn = document.getElementById("save-to-drive-btn");
+
+    // Drive Modal DOM
+    const driveModal = document.getElementById("drive-modal");
+    const clientIdInput = document.getElementById("google-client-id-input");
+    const triggerOAuthBtn = document.getElementById("trigger-google-oauth-btn");
+    const disconnectDriveBtn = document.getElementById("disconnect-drive-btn");
+    const oauthStateLabel = document.getElementById("oauth-state-label");
+    const driveBrowserSection = document.getElementById("drive-browser-section");
+    const driveFileListEl = document.getElementById("drive-file-list");
+    const driveSelectedCountEl = document.getElementById("drive-selected-count");
+    const importSelectedDriveBtn = document.getElementById("import-selected-drive-btn");
+
+    const canvas = document.getElementById("correlation-canvas");
+    const ctx = canvas.getContext("2d");
+    const videoCanvas = document.getElementById("explainer-video-canvas");
+    const vCtx = videoCanvas.getContext("2d");
+
+    // =========================================================================
+    // UTILITY & TOAST NOTIFICATIONS
+    // =========================================================================
+    function showToast(msg, type = "info") {
+      const banner = document.getElementById("toast-banner");
+      const text = document.getElementById("toast-message");
+      banner.className = type;
+      text.textContent = msg;
+      banner.style.display = "flex";
+    }
+
+    function hideToast() {
+      document.getElementById("toast-banner").style.display = "none";
+    }
+
+    function formatBytes(bytes) {
+      if (!bytes || bytes === 0) return "0 Bytes";
+      const k = 1024;
+      const sizes = ["Bytes", "KB", "MB", "GB"];
+      const i = Math.floor(Math.log(bytes) / Math.log(k));
+      return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + " " + sizes[i];
+    }
+
+    function cleanHumanTitle(filename) {
+      return filename
+        .replace(/\.[^/.]+$/, "")
+        .replace(/[_-]+/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    // =========================================================================
+    // GOOGLE DRIVE OAUTH 2.0 & API INTEGRATION
+    // =========================================================================
+    function openDriveModal() {
+      document.getElementById("current-origin-display").textContent = window.location.origin;
+      const savedId = localStorage.getItem(STORAGE_KEY_CLIENT_ID);
+      if (savedId && !clientIdInput.value) {
+        clientIdInput.value = savedId;
+      }
+      driveModal.classList.add("open");
+      if (state.drive.accessToken) {
+        fetchDriveFiles();
+      }
+    }
+
+    function closeDriveModal() {
+      driveModal.classList.remove("open");
+    }
+
+    function initGoogleOAuthAndSignIn() {
+      const clientId = clientIdInput.value.trim();
+      if (!clientId || !clientId.includes(".apps.googleusercontent.com")) {
+        showToast("Please enter a valid Google OAuth 2.0 Client ID ending in .apps.googleusercontent.com", "error");
+        return;
+      }
+
+      if (typeof google === "undefined" || !google.accounts || !google.accounts.oauth2) {
+        showToast("Google Identity Services script is still loading. Please try again in a second.", "error");
+        return;
+      }
+
+      localStorage.setItem(STORAGE_KEY_CLIENT_ID, clientId);
+      oauthStateLabel.textContent = "Opening Google sign-in popup...";
+
+      try {
+        state.drive.tokenClient = google.accounts.oauth2.initTokenClient({
+          client_id: clientId,
+          scope: DRIVE_SCOPES,
+          callback: async (tokenResponse) => {
+            if (tokenResponse && tokenResponse.access_token) {
+              state.drive.accessToken = tokenResponse.access_token;
+              oauthStateLabel.textContent = "Authenticated! Fetching profile & files...";
+              await fetchGoogleUserProfile();
+              updateDriveConnectionUI(true);
+              await fetchDriveFiles();
+            } else {
+              oauthStateLabel.textContent = "Authorization was cancelled or failed.";
+            }
+          },
+          error_callback: (err) => {
+            oauthStateLabel.textContent = "OAuth Error: " + (err.message || "Popup closed or origin mismatch.");
+            showToast("Google Sign-In failed. Ensure your current origin is added to Authorized JavaScript Origins in Google Cloud Console.", "error");
+          }
+        });
+
+        state.drive.tokenClient.requestAccessToken({ prompt: "consent" });
+      } catch (e) {
+        oauthStateLabel.textContent = "Initialization error: " + e.message;
+        showToast("Error initializing Google OAuth: " + e.message, "error");
+      }
+    }
+
+    async function fetchGoogleUserProfile() {
+      if (!state.drive.accessToken) return;
+      try {
+        const res = await fetch("https://www.googleapis.com/oauth2/v3/userinfo", {
+          headers: { Authorization: `Bearer ${state.drive.accessToken}` }
+        });
+        if (res.ok) {
+          const data = await res.json();
+          state.drive.userEmail = data.email || "Google Drive Connected";
+        }
+      } catch (_) {
+        state.drive.userEmail = "Google Drive Connected";
+      }
+    }
+
+    function disconnectGoogleDrive() {
+      if (state.drive.accessToken && typeof google !== "undefined" && google.accounts) {
+        google.accounts.oauth2.revoke(state.drive.accessToken, () => {});
+      }
+      state.drive.accessToken = null;
+      state.drive.userEmail = null;
+      state.drive.files = [];
+      state.drive.selectedIds.clear();
+      updateDriveConnectionUI(false);
+      showToast("Disconnected from Google Drive.", "info");
+    }
+
+    function updateDriveConnectionUI(connected) {
+      const statusBadge = document.getElementById("drive-status-badge");
+      const userEmailSpan = document.getElementById("drive-user-email");
+      const authBtnLabel = document.getElementById("drive-auth-btn-label");
+
+      if (connected) {
+        statusBadge.style.display = "inline-flex";
+        userEmailSpan.textContent = state.drive.userEmail || "Drive Connected";
+        authBtnLabel.textContent = "Google Drive Account";
+        disconnectDriveBtn.style.display = "inline-flex";
+        driveBrowserSection.style.display = "flex";
+        oauthStateLabel.textContent = `Signed in as ${state.drive.userEmail || "Google User"}`;
+      } else {
+        statusBadge.style.display = "none";
+        authBtnLabel.textContent = "Sign in with Google Drive";
+        disconnectDriveBtn.style.display = "none";
+        driveBrowserSection.style.display = "none";
+        oauthStateLabel.textContent = "";
+        driveFileListEl.innerHTML = `<div class="empty-state">Sign in above to load your Google Drive files.</div>`;
+      }
+    }
+
+    async function fetchDriveFiles(searchQuery = "") {
+      if (!state.drive.accessToken) {
+        openDriveModal();
+        return;
+      }
+
+      driveFileListEl.innerHTML = `<div class="empty-state">Loading files from your Google Drive...</div>`;
+      state.drive.selectedIds.clear();
+      updateDriveSelectionCount();
+
+      const mimeConditions = [
+        "mimeType = 'application/vnd.google-apps.document'",
+        "mimeType = 'application/vnd.google-apps.spreadsheet'",
+        "mimeType = 'application/pdf'",
+        "mimeType contains 'text/'",
+        "mimeType = 'application/json'"
+      ].join(" or ");
+
+      let q = `trashed = false and (${mimeConditions})`;
+      if (searchQuery.trim()) {
+        const safeTerm = searchQuery.trim().replace(/'/g, "\\'");
+        q += ` and name contains '${safeTerm}'`;
+      }
+
+      const url = `https://www.googleapis.com/drive/v3/files?pageSize=40&fields=files(id,name,mimeType,size,modifiedTime)&orderBy=modifiedTime desc&q=${encodeURIComponent(q)}`;
+
+      try {
+        const res = await fetch(url, {
+          headers: { Authorization: `Bearer ${state.drive.accessToken}` }
+        });
+
+        if (res.status === 401) {
+          disconnectGoogleDrive();
+          showToast("Google Drive session expired. Please sign in again.", "error");
+          return;
+        }
+
+        if (!res.ok) {
+          throw new Error(`Drive API returned status ${res.status}`);
+        }
+
+        const data = await res.json();
+        state.drive.files = data.files || [];
+        renderDriveFileList();
+      } catch (err) {
+        driveFileListEl.innerHTML = `<div class="empty-state" style="color:#fca5a5;">Failed to list Drive files: ${escapeHtml(err.message)}</div>`;
+      }
+    }
+
+    function getFriendlyMimeLabel(mimeType) {
+      if (mimeType === "application/vnd.google-apps.document") return "Google Doc";
+      if (mimeType === "application/vnd.google-apps.spreadsheet") return "Google Sheet";
+      if (mimeType === "application/pdf") return "PDF Document";
+      if (mimeType === "application/json") return "JSON";
+      if (mimeType.includes("csv")) return "CSV";
+      return "Text File";
+    }
+
+    function renderDriveFileList() {
+      if (!state.drive.files.length) {
+        driveFileListEl.innerHTML = `<div class="empty-state">No compatible documents found in your Google Drive.</div>`;
+        return;
+      }
+
+      driveFileListEl.innerHTML = state.drive.files
+        .map((f) => {
+          const isSelected = state.drive.selectedIds.has(f.id);
+          const sizeStr = f.size ? formatBytes(parseInt(f.size, 10)) : "Google Workspace Doc";
+          const dateStr = f.modifiedTime ? new Date(f.modifiedTime).toLocaleDateString() : "";
+          return `
+            <div class="drive-file-row ${isSelected ? "selected" : ""}" onclick="toggleDriveFileSelection('${f.id}')">
+              <div style="display:flex; align-items:center; gap:0.65rem; min-width:0;">
+                <input type="checkbox" ${isSelected ? "checked" : ""} style="pointer-events:none; accent-color:var(--success); width:16px; height:16px;" />
+                <div style="min-width:0;">
+                  <div style="font-weight:600; font-size:0.88rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${escapeHtml(f.name)}</div>
+                  <div style="font-size:0.75rem; color:var(--text-secondary);">${getFriendlyMimeLabel(f.mimeType)} &bull; ${sizeStr} &bull; Modified ${dateStr}</div>
+                </div>
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+    }
+
+    window.toggleDriveFileSelection = function (fileId) {
+      if (state.drive.selectedIds.has(fileId)) {
+        state.drive.selectedIds.delete(fileId);
+      } else {
+        state.drive.selectedIds.add(fileId);
+      }
+      renderDriveFileList();
+      updateDriveSelectionCount();
+    };
+
+    function updateDriveSelectionCount() {
+      const count = state.drive.selectedIds.size;
+      driveSelectedCountEl.textContent = `${count} file${count === 1 ? "" : "s"} selected`;
+      importSelectedDriveBtn.disabled = count === 0;
+    }
+
+    async function importSelectedDriveFiles() {
+      if (!state.drive.accessToken || state.drive.selectedIds.size === 0) return;
+
+      const selectedFiles = state.drive.files.filter((f) => state.drive.selectedIds.has(f.id));
+      closeDriveModal();
+
+      processingWrap.style.display = "block";
+      let importedCount = 0;
+
+      for (const file of selectedFiles) {
+        const currentBytes = state.documents.reduce((acc, d) => acc + d.size, 0);
+        const estimatedSize = file.size ? parseInt(file.size, 10) : 50000;
+
+        if (currentBytes + estimatedSize > MAX_TOTAL_BYTES) {
+          showToast(`Skipping "${file.name}" because it exceeds the 100 MB workspace cap.`, "error");
+          continue;
+        }
+
+        processingLabel.textContent = `Downloading "${file.name}" from Google Drive...`;
+        processingFill.style.width = "35%";
+        processingPct.textContent = "35%";
+
+        try {
+          let downloadUrl = "";
+          if (file.mimeType === "application/vnd.google-apps.document") {
+            downloadUrl = `https://www.googleapis.com/drive/v3/files/${file.id}/export?mimeType=text/plain`;
+          } else if (file.mimeType === "application/vnd.google-apps.spreadsheet") {
+            downloadUrl = `https://www.googleapis.com/drive/v3/files/${file.id}/export?mimeType=text/csv`;
+          } else {
+            downloadUrl = `https://www.googleapis.com/drive/v3/files/${file.id}?alt=media`;
+          }
+
+          const res = await fetch(downloadUrl, {
+            headers: { Authorization: `Bearer ${state.drive.accessToken}` }
+          });
+
+          if (!res.ok) {
+            throw new Error(`HTTP ${res.status} downloading ${file.name}`);
+          }
+
+          const blob = await res.blob();
+          const actualSize = blob.size || estimatedSize;
+
+          if (currentBytes + actualSize > MAX_TOTAL_BYTES) {
+            showToast(`"${file.name}" (${formatBytes(actualSize)}) exceeds the 100 MB workspace limit.`, "error");
+            continue;
+          }
+
+          const pseudoFile = new File([blob], file.name, { type: file.mimeType });
+          const text = await readFileInChunks(pseudoFile, (pct) => {
+            processingFill.style.width = pct + "%";
+            processingPct.textContent = pct + "%";
+          });
+
+          if (!text || text.trim().length < 10) {
+            showToast(`"${file.name}" had no extractable text content.`, "error");
+            continue;
+          }
+
+          const docObj = analyzeSingleDocument(file.name, actualSize, text, "Google Drive");
+          state.documents.push(docObj);
+          state.expandedDocIds.add(docObj.id);
+          importedCount++;
+        } catch (err) {
+          showToast(`Error importing "${file.name}": ${err.message}`, "error");
+        }
+      }
+
+      processingWrap.style.display = "none";
+      state.drive.selectedIds.clear();
+
+      if (importedCount > 0) {
+        runCrossDocumentAnalysis();
+        renderAll();
+        showToast(`Imported & synthesized ${importedCount} Google Drive file(s).`, "success");
+      }
+    }
+
+    async function saveOverviewToGoogleDrive() {
+      if (!state.scriptSegments.length) {
+        showToast("Generate an analysis first before saving to Google Drive.", "error");
+        return;
+      }
+      if (!state.drive.accessToken) {
+        showToast("Please sign in with Google Drive first to export your synthesis.", "info");
+        openDriveModal();
+        return;
+      }
+
+      const transcriptText = [
+        `DOCUPULSE NOTEBOOK STUDIO SYNTHESIS`,
+        `Domain: ${state.synthesis.domain}`,
+        `Generated: ${new Date().toLocaleString()}`,
+        `\n--- EXECUTIVE SYNTHESIS ---`,
+        `Context: ${state.synthesis.overallContext}`,
+        `Objective: ${state.synthesis.coreObjective}`,
+        `Meaning & Impact: ${state.synthesis.realWorldMeaning}`,
+        `\n--- CONVERSATIONAL AUDIO / VIDEO SCRIPT ---\n`,
+        ...state.scriptSegments.map((s) => `[${s.speaker} - ${s.tag}]\n${s.text}\n`)
+      ].join("\n");
+
+      const metadata = {
+        name: `DocuPulse_Notebook_Overview_${new Date().toISOString().slice(0, 10)}.txt`,
+        mimeType: "text/plain"
+      };
+
+      const boundary = "docupulse_multipart_boundary";
+      const multipartBody =
+        `--${boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n` +
+        JSON.stringify(metadata) +
+        `\r\n--${boundary}\r\nContent-Type: text/plain; charset=UTF-8\r\n\r\n` +
+        transcriptText +
+        `\r\n--${boundary}--`;
+
+      try {
+        saveToDriveBtn.disabled = true;
+        saveToDriveBtn.textContent = "Saving...";
+
+        const res = await fetch("https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart", {
+          method: "POST",
+          headers: {
+            Authorization: `Bearer ${state.drive.accessToken}`,
+            "Content-Type": `multipart/related; boundary=${boundary}`
+          },
+          body: multipartBody
+        });
+
+        if (!res.ok) throw new Error(`Upload failed (${res.status})`);
+        const created = await res.json();
+        showToast(`Saved "${created.name}" directly to your Google Drive!`, "success");
+      } catch (err) {
+        showToast(`Could not save to Google Drive: ${err.message}`, "error");
+      } finally {
+        saveToDriveBtn.disabled = false;
+        saveToDriveBtn.textContent = "Save Creation to Drive";
+      }
+    }
+
+    // =========================================================================
+    // FILE READING (CHUNKED FOR LARGE FILES UP TO 100MB)
+    // =========================================================================
+    async function readFileInChunks(file, onProgress) {
+      const CHUNK_SIZE = 2 * 1024 * 1024;
+      const totalChunks = Math.max(1, Math.ceil(file.size / CHUNK_SIZE));
+      const decoder = new TextDecoder("utf-8", { fatal: false });
+      let extractedText = "";
+
+      for (let i = 0; i < totalChunks; i++) {
+        const start = i * CHUNK_SIZE;
+        const end = Math.min(start + CHUNK_SIZE, file.size);
+        const slice = file.slice(start, end);
+        const buffer = await slice.arrayBuffer();
+        let chunkStr = decoder.decode(buffer, { stream: i < totalChunks - 1 });
+
+        if (file.name.toLowerCase().endsWith(".pdf") || file.name.toLowerCase().endsWith(".docx") || file.type === "application/pdf") {
+          chunkStr = extractPrintableStrings(chunkStr);
+        }
+
+        extractedText += chunkStr;
+        if (onProgress) {
+          onProgress(Math.round(((i + 1) / totalChunks) * 100));
+        }
+        await new Promise((r) => setTimeout(r, 0));
+      }
+
+      return extractedText;
+    }
+
+    function extractPrintableStrings(raw) {
+      const withoutTags = raw.replace(/<[^>]+>/g, " ");
+      const matches = withoutTags.match(/[A-Za-z0-9.,;:'"()\-!?/\s]{12,}/g);
+      if (!matches) return "";
+      return matches
+        .filter((s) => !s.includes("endobj") && !s.includes("stream") && !s.includes("xref"))
+        .join(" ")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
+    async function handleFiles(fileList) {
+      hideToast();
+      const files = Array.from(fileList);
+      if (!files.length) return;
+
+      const currentBytes = state.documents.reduce((acc, d) => acc + d.size, 0);
+      const incomingBytes = files.reduce((acc, f) => acc + f.size, 0);
+
+      if (currentBytes + incomingBytes > MAX_TOTAL_BYTES) {
+        showToast(
+          `Upload exceeds the 100 MB workspace limit. Current: ${formatBytes(currentBytes)}, Selected: ${formatBytes(incomingBytes)}.`,
+          "error"
+        );
+        return;
+      }
+
+      processingWrap.style.display = "block";
+      let processedCount = 0;
+
+      for (const file of files) {
+        processingLabel.textContent = `Reading & extracting meaning from "${file.name}"...`;
+        processingFill.style.width = "0%";
+        processingPct.textContent = "0%";
+
+        try {
+          const text = await readFileInChunks(file, (pct) => {
+            processingFill.style.width = pct + "%";
+            processingPct.textContent = pct + "%";
+          });
+
+          if (!text || text.trim().length < 10) {
+            showToast(`"${file.name}" contained little or no extractable plain text. Try TXT, CSV, JSON, MD, or text-based PDFs.`, "error");
+            continue;
+          }
+
+          const docObj = analyzeSingleDocument(file.name, file.size, text, "Local Upload");
+          state.documents.push(docObj);
+          state.expandedDocIds.add(docObj.id);
+          processedCount++;
+        } catch (err) {
+          showToast(`Error reading "${file.name}": ${err.message}`, "error");
+        }
+      }
+
+      processingWrap.style.display = "none";
+      fileInput.value = "";
+
+      if (processedCount > 0) {
+        runCrossDocumentAnalysis();
+        renderAll();
+        showToast(`Synthesized Notebook-scale audio, video explainer & mind map for ${processedCount} file(s).`, "success");
+      }
+    }
+
+    // =========================================================================
+    // SEMANTIC CONTEXT, OBJECTIVE & CORRELATION ANALYSIS ENGINE
+    // =========================================================================
+    function tokenize(text) {
+      const sample = text.length > 2000000 ? text.slice(0, 2000000) : text;
+      const words = sample.toLowerCase().match(/\b[a-z][a-z0-9\-]{2,24}\b/g) || [];
+      return words.filter((w) => !STOP_WORDS.has(w));
+    }
+
+    function extractSentences(text) {
+      const sample = text.length > 1000000 ? text.slice(0, 1000000) : text;
+      return sample
+        .replace(/\s+/g, " ")
+        .split(/(?<=[.!?])\s+/)
+        .map((s) => s.trim())
+        .filter((s) => s.length >= 25 && s.length <= 450);
+    }
+
+    function inferDocumentObjectiveAndMeaning(name, sentences, topKeywords) {
+      const objectiveMarkers = [
+        "recommend", "goal", "objective", "purpose", "priority", "priorities", "strategy",
+        "ensure", "reduce", "improve", "accelerating", "shifted", "confirm", "demonstrates",
+        "reveals", "require", "required", "plan", "target", "focus", "aim"
+      ];
+      const impactMarkers = [
+        "percent", "%", "risk", "bottleneck", "volatility", "reduction", "growth", "cost",
+        "impact", "critical", "significant", "compliance", "stabilized", "congestion", "demand"
+      ];
+
+      let bestObjectiveSentence = sentences[0] || "";
+      let bestObjScore = -1;
+
+      let bestImpactSentence = sentences[sentences.length - 1] || sentences[0] || "";
+      let bestImpScore = -1;
+
+      const topSet = new Set(topKeywords.slice(0, 8).map((k) => k.term));
+
+      sentences.forEach((s) => {
+        const lower = s.toLowerCase();
+        const tokens = tokenize(s);
+        let keywordHits = 0;
+        tokens.forEach((t) => {
+          if (topSet.has(t)) keywordHits++;
+        });
+
+        let objScore = keywordHits;
+        objectiveMarkers.forEach((m) => {
+          if (lower.includes(m)) objScore += 3;
+        });
+        if (objScore > bestObjScore) {
+          bestObjScore = objScore;
+          bestObjectiveSentence = s;
+        }
+
+        let impScore = keywordHits;
+        impactMarkers.forEach((m) => {
+          if (lower.includes(m)) impScore += 3;
+        });
+        if (impScore > bestImpScore && s !== bestObjectiveSentence) {
+          bestImpScore = impScore;
+          bestImpactSentence = s;
+        }
+      });
+
+      return {
+        humanTitle: cleanHumanTitle(name),
+        openingContext: sentences[0] || "",
+        objectiveSentence: bestObjectiveSentence,
+        impactSentence: bestImpactSentence
+      };
+    }
+
+    function analyzeSingleDocument(name, size, text, source = "Local Upload") {
+      const tokens = tokenize(text);
+      const termFreq = {};
+      for (const token of tokens) {
+        termFreq[token] = (termFreq[token] || 0) + 1;
+      }
+
+      const sortedTerms = Object.entries(termFreq)
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 30);
+
+      const topKeywords = sortedTerms.slice(0, 12).map(([term, count]) => ({ term, count }));
+      const topSet = new Set(sortedTerms.slice(0, 18).map(([t]) => t));
+
+      const sentences = extractSentences(text);
+      const scoredSentences = sentences.map((sentence, idx) => {
+        const sTokens = tokenize(sentence);
+        let score = 0;
+        for (const t of sTokens) {
+          if (topSet.has(t)) score += 2;
+        }
+        return { sentence, idx, score: sTokens.length ? score / Math.sqrt(sTokens.length) : 0 };
+      });
+
+      // Extract up to 18 high-value passages per doc to fuel long-form 15-30 min Notebook overviews
+      const keyPassages = scoredSentences
+        .sort((a, b) => b.score - a.score)
+        .slice(0, 18)
+        .sort((a, b) => a.idx - b.idx)
+        .map((item) => item.sentence);
+
+      const semantics = inferDocumentObjectiveAndMeaning(name, sentences, topKeywords);
+
+      return {
+        id: "doc_" + Date.now() + "_" + Math.random().toString(36).slice(2, 7),
+        name,
+        humanTitle: semantics.humanTitle,
+        source,
+        size,
+        text,
+        wordCount: tokens.length,
+        uniqueCount: Object.keys(termFreq).length,
+        termFreq,
+        topKeywords,
+        keyPassages,
+        allSentences: sentences,
+        semantics
+      };
+    }
+
+    function cosineSimilarity(freqA, freqB) {
+      let dot = 0;
+      let magA = 0;
+      let magB = 0;
+
+      for (const key in freqA) {
+        const valA = freqA[key];
+        magA += valA * valA;
+        if (freqB[key]) {
+          dot += valA * freqB[key];
+        }
+      }
+
+      for (const key in freqB) {
+        const valB = freqB[key];
+        magB += valB * valB;
+      }
+
+      if (magA === 0 || magB === 0) return 0;
+      return dot / (Math.sqrt(magA) * Math.sqrt(magB));
+    }
+
+    function synthesizeCorpusMeaning() {
+      const docs = state.documents;
+      if (!docs.length) {
+        state.synthesis = { domain: "", overallContext: "", coreObjective: "", realWorldMeaning: "" };
+        return;
+      }
+
+      const combinedFreq = {};
+      docs.forEach((d) => {
+        for (const [term, count] of Object.entries(d.termFreq)) {
+          combinedFreq[term] = (combinedFreq[term] || 0) + count;
+        }
+      });
+
+      let bestProfile = {
+        label: "Cross-Functional Strategic & Operational Analysis",
+        purposeHint: "capturing key findings, aligning priorities, and documenting actionable recommendations",
+        implicationHint: "connecting isolated facts into a cohesive picture for informed decision-making"
+      };
+      let bestProfileScore = 0;
+
+      DOMAIN_PROFILES.forEach((profile) => {
+        let score = 0;
+        profile.keywords.forEach((kw) => {
+          if (combinedFreq[kw]) score += combinedFreq[kw];
+        });
+        if (score > bestProfileScore) {
+          bestProfileScore = score;
+          bestProfile = profile;
+        }
+      });
+
+      const topConcepts = state.globalThemes.slice(0, 5).map((t) => t.term);
+      const conceptPhrase = topConcepts.length
+        ? topConcepts.slice(0, -1).join(", ") + (topConcepts.length > 1 ? ` and ${topConcepts[topConcepts.length - 1]}` : topConcepts[0])
+        : "core operational themes";
+
+      const docNamesHuman = docs.map((d) => `"${d.humanTitle}"`);
+      const docListPhrase =
+        docNamesHuman.length === 1
+          ? docNamesHuman[0]
+          : docNamesHuman.slice(0, -1).join(", ") + " and " + docNamesHuman[docNamesHuman.length - 1];
+
+      const overallContext =
+        docs.length === 1
+          ? `This document—${docListPhrase}—is situated within ${bestProfile.label}. Rather than serving as a raw data dump, it frames a focused narrative centered around ${conceptPhrase}.`
+          : `Taken together, ${docListPhrase} form a connected body of evidence in the realm of ${bestProfile.label}. Across all ${docs.length} records, the conversation revolves heavily around ${conceptPhrase}.`;
+
+      const coreObjective =
+        docs.length === 1
+          ? `The primary objective of this file is ${bestProfile.purposeHint}. Specifically, it aims to clarify: "${docs[0].semantics.objectiveSentence}"`
+          : `Collectively, these documents are designed for ${bestProfile.purposeHint}. Each file contributes a distinct lens—ranging from ${docs[0].humanTitle.toLowerCase()} to ${docs[docs.length - 1].humanTitle.toLowerCase()}—to build a complete operational picture.`;
+
+      let realWorldMeaning = "";
+      if (state.correlations.length > 0) {
+        const top = state.correlations[0];
+        const sharedBridge = top.sharedTerms.slice(0, 3).join(", ") || "shared strategic priorities";
+        realWorldMeaning = `What this actually means in practice is that issues in "${top.docA.humanTitle}" directly ripple into "${top.docB.humanTitle}"—especially around ${sharedBridge} (${top.similarity}% thematic alignment). Ultimately, these findings point toward ${bestProfile.implicationHint}.`;
+      } else {
+        realWorldMeaning = `In practical terms, the takeaway here centers on ${bestProfile.implicationHint}. Key evidence highlights: "${docs[0].semantics.impactSentence}"`;
+      }
+
+      state.synthesis = {
+        domain: bestProfile.label,
+        overallContext,
+        coreObjective,
+        realWorldMeaning
+      };
+    }
+
+    function runCrossDocumentAnalysis() {
+      const docs = state.documents;
+      state.correlations = [];
+      const docFrequency = {};
+      const totalTermFreq = {};
+
+      for (const doc of docs) {
+        const seenInDoc = new Set();
+        for (const [term, count] of Object.entries(doc.termFreq)) {
+          totalTermFreq[term] = (totalTermFreq[term] || 0) + count;
+          if (!seenInDoc.has(term)) {
+            seenInDoc.add(term);
+            docFrequency[term] = (docFrequency[term] || 0) + 1;
+          }
+        }
+      }
+
+      state.globalThemes = Object.entries(docFrequency)
+        .filter(([_, dCount]) => (docs.length > 1 ? dCount >= 2 : dCount >= 1))
+        .map(([term, docCount]) => ({
+          term,
+          docCount,
+          totalFreq: totalTermFreq[term]
+        }))
+        .sort((a, b) => b.docCount - a.docCount || b.totalFreq - a.totalFreq)
+        .slice(0, 20);
+
+      for (let i = 0; i < docs.length; i++) {
+        for (let j = i + 1; j < docs.length; j++) {
+          const docA = docs[i];
+          const docB = docs[j];
+          const sim = cosineSimilarity(docA.termFreq, docB.termFreq);
+
+          const shared = [];
+          for (const term in docA.termFreq) {
+            if (docB.termFreq[term]) {
+              shared.push({
+                term,
+                combinedScore: Math.min(docA.termFreq[term], docB.termFreq[term])
+              });
+            }
+          }
+          shared.sort((a, b) => b.combinedScore - a.combinedScore);
+
+          state.correlations.push({
+            docA,
+            docB,
+            similarity: Math.round(sim * 100),
+            sharedTerms: shared.slice(0, 8).map((s) => s.term)
+          });
+        }
+      }
+
+      state.correlations.sort((a, b) => b.similarity - a.similarity);
+      synthesizeCorpusMeaning();
+      buildGraphNodes();
+    }
+
+    // =========================================================================
+    // INTERACTIVE HIERARCHICAL MIND MAP & CORRELATION NETWORK
+    // =========================================================================
+    function buildGraphNodes() {
+      const width = canvas.width || 600;
+      const height = canvas.height || 360;
+      const cx = width / 2;
+      const cy = height / 2;
+      const mode = graphModeSelect.value;
+
+      state.nodes = [];
+      const docs = state.documents;
+      if (!docs.length) {
+        drawGraph();
+        return;
+      }
+
+      if (mode === "mindmap") {
+        // Root Thesis Node in Center
+        const rootLabel = state.synthesis.domain.split(",")[0] || "Core Synthesis";
+        state.nodes.push({
+          id: "root_thesis",
+          label: rootLabel.length > 24 ? rootLabel.slice(0, 22) + "..." : rootLabel,
+          fullLabel: state.synthesis.domain,
+          type: "root",
+          x: cx,
+          y: cy,
+          r: 25
+        });
+
+        // Primary Document Branches radiating outward
+        docs.forEach((doc, idx) => {
+          const angle = (idx / docs.length) * Math.PI * 2 - Math.PI / 2;
+          const docRadius = Math.min(width, height) * 0.27;
+          const dx = cx + Math.cos(angle) * docRadius;
+          const dy = cy + Math.sin(angle) * docRadius;
+          const isExpanded = state.expandedDocIds.has(doc.id);
+
+          state.nodes.push({
+            id: doc.id,
+            parentId: "root_thesis",
+            docRef: doc,
+            label: (isExpanded ? "▾ " : "▸ ") + (doc.humanTitle.length > 18 ? doc.humanTitle.slice(0, 16) + "..." : doc.humanTitle),
+            fullLabel: doc.humanTitle,
+            type: "doc",
+            x: dx,
+            y: dy,
+            r: 20
+          });
+
+          // Child Concept Leaf Nodes if branch is expanded
+          if (isExpanded) {
+            const subConcepts = doc.topKeywords.slice(0, 3);
+            subConcepts.forEach((kw, kIdx) => {
+              const spread = 0.42;
+              const subAngle = angle + (kIdx - (subConcepts.length - 1) / 2) * spread;
+              const leafRadius = Math.min(width, height) * 0.44;
+              state.nodes.push({
+                id: `${doc.id}_kw_${kw.term}`,
+                parentId: doc.id,
+                label: kw.term,
+                fullLabel: `${kw.term} (${kw.count}x in ${doc.humanTitle})`,
+                type: "leaf",
+                x: Math.max(35, Math.min(width - 35, cx + Math.cos(subAngle) * leafRadius)),
+                y: Math.max(25, Math.min(height - 35, cy + Math.sin(subAngle) * leafRadius)),
+                r: 12
+              });
+            });
+          }
+        });
+      } else {
+        // Correlation Network Mode
+        const topThemes = state.globalThemes.slice(0, 6);
+        docs.forEach((doc, idx) => {
+          const angle = (idx / Math.max(docs.length, 1)) * Math.PI * 2 - Math.PI / 2;
+          const radius = Math.min(width, height) * 0.33;
+          state.nodes.push({
+            id: doc.id,
+            docRef: doc,
+            label: doc.humanTitle.length > 22 ? doc.humanTitle.slice(0, 20) + "..." : doc.humanTitle,
+            fullLabel: doc.name,
+            type: "doc",
+            x: cx + Math.cos(angle) * radius,
+            y: cy + Math.sin(angle) * radius,
+            r: 22
+          });
+        });
+
+        if (docs.length > 1) {
+          topThemes.forEach((theme, idx) => {
+            const angle = (idx / Math.max(topThemes.length, 1)) * Math.PI * 2;
+            const radius = Math.min(width, height) * 0.14;
+            state.nodes.push({
+              id: "theme_" + theme.term,
+              label: theme.term,
+              fullLabel: `${theme.term} (${theme.totalFreq} mentions)`,
+              type: "theme",
+              x: cx + Math.cos(angle) * radius,
+              y: cy + Math.sin(angle) * radius,
+              r: 14
+            });
+          });
+        }
+      }
+
+      drawGraph();
+    }
+
+    function resizeCanvas() {
+      const wrapper = document.getElementById("canvas-wrapper");
+      const rect = wrapper.getBoundingClientRect();
+      canvas.width = rect.width;
+      canvas.height = rect.height;
+      if (state.nodes.length) {
+        buildGraphNodes();
+      } else {
+        drawGraph();
+      }
+      renderExplainerSlide();
+    }
+
+    function drawGraph() {
+      const w = canvas.width;
+      const h = canvas.height;
+      ctx.clearRect(0, 0, w, h);
+
+      ctx.strokeStyle = "rgba(44, 58, 87, 0.25)";
+      ctx.lineWidth = 1;
+      for (let x = 0; x < w; x += 32) {
+        ctx.beginPath();
+        ctx.moveTo(x, 0);
+        ctx.lineTo(x, h);
+        ctx.stroke();
+      }
+      for (let y = 0; y < h; y += 32) {
+        ctx.beginPath();
+        ctx.moveTo(0, y);
+        ctx.lineTo(w, y);
+        ctx.stroke();
+      }
+
+      if (!state.documents.length) {
+        ctx.fillStyle = "#64748b";
+        ctx.font = "14px sans-serif";
+        ctx.textAlign = "center";
+        ctx.fillText("Interactive Mind Map & Correlation Canvas — Import Drive or local files", w / 2, h / 2);
+        return;
+      }
+
+      const nodeMap = {};
+      state.nodes.forEach((n) => (nodeMap[n.id] = n));
+
+      if (graphModeSelect.value === "mindmap") {
+        // Draw curved Mind Map branches
+        for (const node of state.nodes) {
+          if (node.parentId && nodeMap[node.parentId]) {
+            const p = nodeMap[node.parentId];
+            ctx.beginPath();
+            ctx.moveTo(p.x, p.y);
+            const cpx = (p.x + node.x) / 2;
+            const cpy = p.y;
+            ctx.quadraticCurveTo(cpx, cpy, node.x, node.y);
+            ctx.strokeStyle = node.type === "doc" ? "rgba(56, 189, 248, 0.65)" : "rgba(16, 185, 129, 0.55)";
+            ctx.lineWidth = node.type === "doc" ? 2.5 : 1.5;
+            ctx.stroke();
+          }
+        }
+      } else {
+        // Draw Correlation Network links
+        for (const corr of state.correlations) {
+          const nA = nodeMap[corr.docA.id];
+          const nB = nodeMap[corr.docB.id];
+          if (!nA || !nB) continue;
+
+          ctx.beginPath();
+          ctx.moveTo(nA.x, nA.y);
+          ctx.lineTo(nB.x, nB.y);
+          ctx.strokeStyle = corr.similarity > 40 ? "rgba(16, 185, 129, 0.75)" : "rgba(56, 189, 248, 0.35)";
+          ctx.lineWidth = Math.max(1.5, (corr.similarity / 100) * 6);
+          ctx.stroke();
+
+          const mx = (nA.x + nB.x) / 2;
+          const my = (nA.y + nB.y) / 2;
+          ctx.fillStyle = "#0f172a";
+          ctx.fillRect(mx - 20, my - 10, 40, 20);
+          ctx.strokeStyle = "#10b981";
+          ctx.lineWidth = 1;
+          ctx.strokeRect(mx - 20, my - 10, 40, 20);
+
+          ctx.fillStyle = "#10b981";
+          ctx.font = "bold 11px sans-serif";
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillText(corr.similarity + "%", mx, my);
+        }
+
+        for (const doc of state.documents) {
+          const dNode = nodeMap[doc.id];
+          if (!dNode) continue;
+          for (const node of state.nodes) {
+            if (node.type === "theme" && doc.termFreq[node.label]) {
+              ctx.beginPath();
+              ctx.moveTo(dNode.x, dNode.y);
+              ctx.lineTo(node.x, node.y);
+              ctx.strokeStyle = "rgba(168, 85, 247, 0.25)";
+              ctx.lineWidth = 1;
+              ctx.stroke();
+            }
+          }
+        }
+      }
+
+      // Draw Nodes
+      for (const node of state.nodes) {
+        ctx.beginPath();
+        ctx.arc(node.x, node.y, node.r, 0, Math.PI * 2);
+
+        if (node.type === "root" || node.type === "theme") {
+          ctx.fillStyle = "#7e22ce";
+          ctx.strokeStyle = "#d8b4fe";
+        } else if (node.type === "doc") {
+          ctx.fillStyle = "#0284c7";
+          ctx.strokeStyle = "#7dd3fc";
+        } else {
+          ctx.fillStyle = "#059669";
+          ctx.strokeStyle = "#6ee7b7";
+        }
+
+        ctx.fill();
+        ctx.lineWidth = 2.2;
+        ctx.stroke();
+
+        ctx.fillStyle = "#f8fafc";
+        ctx.font = node.type === "doc" || node.type === "root" ? "bold 11px sans-serif" : "10.5px sans-serif";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "top";
+        ctx.fillText(node.label, node.x, node.y + node.r + 4);
+      }
+    }
+
+    let pointerDownPos = null;
+
+    function getPointerPos(evt) {
+      const rect = canvas.getBoundingClientRect();
+      const clientX = evt.touches ? evt.touches[0].clientX : evt.clientX;
+      const clientY = evt.touches ? evt.touches[0].clientY : evt.clientY;
+      return { x: clientX - rect.left, y: clientY - rect.top };
+    }
+
+    function onPointerDown(evt) {
+      const pos = getPointerPos(evt);
+      pointerDownPos = pos;
+      for (let i = state.nodes.length - 1; i >= 0; i--) {
+        const n = state.nodes[i];
+        const dist = Math.hypot(pos.x - n.x, pos.y - n.y);
+        if (dist <= n.r + 6) {
+          state.draggingNode = n;
+          break;
+        }
+      }
+    }
+
+    function onPointerMove(evt) {
+      if (!state.draggingNode) return;
+      evt.preventDefault();
+      const pos = getPointerPos(evt);
+      state.draggingNode.x = Math.max(25, Math.min(canvas.width - 25, pos.x));
+      state.draggingNode.y = Math.max(25, Math.min(canvas.height - 25, pos.y));
+      drawGraph();
+    }
+
+    function onPointerUp(evt) {
+      if (state.draggingNode && pointerDownPos) {
+        const endPos = evt.changedTouches
+          ? { x: evt.changedTouches[0].clientX - canvas.getBoundingClientRect().left, y: evt.changedTouches[0].clientY - canvas.getBoundingClientRect().top }
+          : getPointerPos(evt);
+        const moved = Math.hypot(endPos.x - pointerDownPos.x, endPos.y - pointerDownPos.y);
+        // Click detection to toggle Mind Map branch expansion
+        if (moved < 5 && state.draggingNode.type === "doc" && graphModeSelect.value === "mindmap") {
+          const docId = state.draggingNode.id;
+          if (state.expandedDocIds.has(docId)) {
+            state.expandedDocIds.delete(docId);
+          } else {
+            state.expandedDocIds.add(docId);
+          }
+          buildGraphNodes();
+        }
+      }
+      state.draggingNode = null;
+      pointerDownPos = null;
+    }
+
+    canvas.addEventListener("mousedown", onPointerDown);
+    canvas.addEventListener("mousemove", onPointerMove);
+    window.addEventListener("mouseup", onPointerUp);
+    canvas.addEventListener("touchstart", onPointerDown, { passive: false });
+    canvas.addEventListener("touchmove", onPointerMove, { passive: false });
+    window.addEventListener("touchend", onPointerUp);
+
+    // =========================================================================
+    // VIDEO-AUDIO EXPLAINER RENDERING ENGINE (HTML5 CANVAS SLIDES + WAVEFORM)
+    // =========================================================================
+    function renderExplainerSlide() {
+      const stageBox = document.getElementById("video-stage-box");
+      if (!stageBox || videoExplainerWrapper.style.display === "none") return;
+
+      const rect = stageBox.getBoundingClientRect();
+      if (rect.width > 0 && rect.height > 0) {
+        videoCanvas.width = rect.width;
+        videoCanvas.height = rect.height;
+      }
+
+      const w = videoCanvas.width || 640;
+      const h = videoCanvas.height || 360;
+      vCtx.clearRect(0, 0, w, h);
+
+      // Slide Background Gradient
+      const grad = vCtx.createLinearGradient(0, 0, w, h);
+      grad.addColorStop(0, "#0f172a");
+      grad.addColorStop(1, "#1e1b4b");
+      vCtx.fillStyle = grad;
+      vCtx.fillRect(0, 0, w, h);
+
+      // Top Accent Bar
+      vCtx.fillStyle = "#38bdf8";
+      vCtx.fillRect(0, 0, w, 4);
+
+      if (!state.scriptSegments.length) {
+        vCtx.fillStyle = "#94a3b8";
+        vCtx.font = "15px sans-serif";
+        vCtx.textAlign = "center";
+        vCtx.fillText("Load documents to launch the synchronized Video-Audio Explainer", w / 2, h / 2);
+        return;
+      }
+
+      const seg = state.scriptSegments[state.currentSegmentIdx] || state.scriptSegments[0];
+      document.getElementById("video-slide-indicator").textContent =
+        `Slide ${state.currentSegmentIdx + 1} of ${state.scriptSegments.length} — ${seg.tag}`;
+
+      // Slide Tag Pill
+      vCtx.fillStyle = "rgba(56, 189, 248, 0.18)";
+      vCtx.fillRect(24, 22, 220, 26);
+      vCtx.fillStyle = "#38bdf8";
+      vCtx.font = "bold 11px sans-serif";
+      vCtx.textAlign = "left";
+      vCtx.fillText(seg.tag.toUpperCase(), 34, 39);
+
+      // Slide Headline
+      vCtx.fillStyle = "#f8fafc";
+      vCtx.font = "bold 18px sans-serif";
+      const slideHeadline = seg.slideTitle || state.synthesis.domain || "Executive Synthesis";
+      vCtx.fillText(slideHeadline.slice(0, 56), 24, 76);
+
+      // Wrapped Visual Slide Bullet / Spoken Takeaway
+      vCtx.fillStyle = "#cbd5e1";
+      vCtx.font = "14px sans-serif";
+      wrapCanvasText(vCtx, seg.text, 24, 108, w - 48, 22, 5);
+
+      // Animated Audio Waveform & Active Speaker Indicator at Bottom
+      const barY = h - 46;
+      vCtx.fillStyle = "rgba(15, 23, 42, 0.85)";
+      vCtx.fillRect(0, barY, w, 46);
+
+      vCtx.fillStyle = seg.speaker === "Host" ? "#38bdf8" : "#c084fc";
+      vCtx.font = "bold 12px sans-serif";
+      vCtx.fillText(`● ${seg.speaker.toUpperCase()} NARRATING`, 24, barY + 27);
+
+      // Live Waveform Bars
+      const now = Date.now() / 120;
+      const barCount = 24;
+      for (let i = 0; i < barCount; i++) {
+        const amp = state.isPlaying && !state.isPaused
+          ? 6 + Math.abs(Math.sin(now + i * 0.6)) * 18
+          : 4;
+        vCtx.fillStyle = seg.speaker === "Host" ? "#38bdf8" : "#a855f7";
+        vCtx.fillRect(w - 230 + i * 8, barY + 23 - amp / 2, 4, amp);
+      }
+
+      if (state.isPlaying && !state.isPaused) {
+        state.videoAnimFrame = requestAnimationFrame(renderExplainerSlide);
+      }
+    }
+
+    function wrapCanvasText(context, text, x, y, maxWidth, lineHeight, maxLines) {
+      const words = text.split(" ");
+      let line = "";
+      let lineCount = 0;
+      for (let n = 0; n < words.length; n++) {
+        const testLine = line + words[n] + " ";
+        const metrics = context.measureText(testLine);
+        if (metrics.width > maxWidth && n > 0) {
+          context.fillText(line.trim(), x, y);
+          line = words[n] + " ";
+          y += lineHeight;
+          lineCount++;
+          if (lineCount >= maxLines - 1) {
+            context.fillText(line.trim() + "...", x, y);
+            return;
+          }
+        } else {
+          line = testLine;
+        }
+      }
+      context.fillText(line.trim(), x, y);
+    }
+
+    window.toggleVideoPlay = function () {
+      if (state.isPlaying) {
+        pauseAudio();
+      } else {
+        speakFromIndex(state.currentSegmentIdx);
+      }
+    };
+
+    // =========================================================================
+    // NOTEBOOK-SCALE AUDIO & VIDEO SCRIPT BUILDER (SCALES UP TO 20–30+ MINS)
+    // =========================================================================
+    function generateAudioScript() {
+      const docs = state.documents;
+      if (!docs.length) {
+        state.scriptSegments = [];
+        return;
+      }
+
+      const mode = readoutMode.value;
+      const durationTier = durationSelect.value; // 'concise' | 'standard' | 'deep'
+      const passagesPerDoc = durationTier === "concise" ? 2 : durationTier === "standard" ? 7 : 16;
+
+      const segments = [];
+      const syn = state.synthesis;
+
+      // 1. Contextual & Objective Opening
+      segments.push({
+        speaker: "Host",
+        tag: "Big-Picture Context",
+        slideTitle: syn.domain,
+        text: `Welcome to your Notebook Studio overview. Let's jump straight into what really matters here—the bigger picture behind your material. ${syn.overallContext}`
+      });
+
+      segments.push({
+        speaker: "Analyst",
+        tag: "Core Objective",
+        slideTitle: "Core Purpose & Strategic Intent",
+        text: `Exactly. When you look past the surface text and ask what these documents are actually trying to accomplish, a clear objective emerges. ${syn.coreObjective}`
+      });
+
+      segments.push({
+        speaker: "Host",
+        tag: "Practical Meaning",
+        slideTitle: "Why It Matters in Practice",
+        text: `And why does that matter in the real world? ${syn.realWorldMeaning}`
+      });
+
+      // 2. Deep Multi-Turn Exploration per Document (Scales with Duration Selector)
+      if (mode === "conversational" || mode === "debate") {
+        docs.forEach((doc, idx) => {
+          const isFirst = idx === 0;
+          segments.push({
+            speaker: idx % 2 === 0 ? "Analyst" : "Host",
+            tag: `Exploring ${doc.humanTitle}`,
+            slideTitle: `Source ${idx + 1}: ${doc.humanTitle}`,
+            text: `${isFirst ? "Let's unpack the first major thread:" : "Building on that foundation, let's examine"} "${doc.humanTitle}". At its core, this source frames the situation around ${doc.topKeywords.slice(0, 4).map((k) => k.term).join(", ")}. Its central goal is clear: "${doc.semantics.objectiveSentence}"`
+          });
+
+          const selectedPassages = doc.keyPassages.slice(0, passagesPerDoc);
+          selectedPassages.forEach((passage, pIdx) => {
+            const isHostTurn = (idx + pIdx) % 2 === 0;
+            if (mode === "debate") {
+              segments.push({
+                speaker: isHostTurn ? "Host" : "Analyst",
+                tag: `Critical Angle: ${doc.humanTitle}`,
+                slideTitle: `Critical Examination — ${doc.humanTitle}`,
+                text: isHostTurn
+                  ? `Hold on—let's test the assumptions behind that point. The record states: "${passage}" What happens if those underlying conditions shift unexpectedly?`
+                  : `That's the exact tension decision-makers have to weigh. Because ${doc.humanTitle} emphasizes ${doc.topKeywords[pIdx % Math.max(1, doc.topKeywords.length)]?.term || "core execution"}, any disruption here directly challenges the broader objective.`
+              });
+            } else {
+              segments.push({
+                speaker: isHostTurn ? "Host" : "Analyst",
+                tag: `Deep Insight (${pIdx + 1}/${selectedPassages.length})`,
+                slideTitle: `${doc.humanTitle} — Key Finding ${pIdx + 1}`,
+                text: isHostTurn
+                  ? `Digging deeper into "${doc.humanTitle}", a pivotal detail stands out: "${passage}"`
+                  : `And look at what that implies for the bigger picture—it reinforces why ${doc.topKeywords[pIdx % Math.max(1, doc.topKeywords.length)]?.term || "this theme"} is a central driver across the entire narrative.`
+              });
+            }
+          });
+        });
+
+        // 3. Cross-Document Correlation Deep-Dive
+        if (state.correlations.length > 0) {
+          state.correlations.forEach((corr, cIdx) => {
+            if (durationTier === "concise" && cIdx > 0) return;
+            const sharedList = corr.sharedTerms.slice(0, 5).join(", ");
+            segments.push({
+              speaker: "Host",
+              tag: `Cross-Document Link (${corr.similarity}%)`,
+              slideTitle: `${corr.docA.humanTitle} ↔ ${corr.docB.humanTitle}`,
+              text: `Now let's connect the dots between "${corr.docA.humanTitle}" and "${corr.docB.humanTitle}". They share a ${corr.similarity} percent thematic alignment, anchored by recurring concepts like ${sharedList || "shared strategic priorities"}.`
+            });
+
+            segments.push({
+              speaker: "Analyst",
+              tag: "Synthesis & Implications",
+              slideTitle: "How These Narratives Reinforce Each Other",
+              text: `When you read those two sources side by side, one explains the other. The context established in "${corr.docA.humanTitle}" directly informs the strategic priorities laid out in "${corr.docB.humanTitle}".`
+            });
+          });
+        }
+
+        // 4. Global Theme Synthesis for Extended Deep-Dives
+        if (durationTier === "deep" && state.globalThemes.length > 0) {
+          state.globalThemes.slice(0, 6).forEach((theme) => {
+            segments.push({
+              speaker: "Host",
+              tag: `Core Theme: ${theme.term.toUpperCase()}`,
+              slideTitle: `Recurring Pillar: "${theme.term}"`,
+              text: `Let's pause on the concept of "${theme.term}", which surfaces ${theme.totalFreq} times across ${theme.docCount} of your sources. In the context of ${syn.domain}, "${theme.term}" acts as a connective bridge tying operational execution to strategic outcomes.`
+            });
+          });
+        }
+
+        segments.push({
+          speaker: "Analyst",
+          tag: "Final Synthesis",
+          slideTitle: "Key Takeaways & Next Steps",
+          text: `To bring the entire discussion together: across your ${docs.length === 1 ? "document" : `${docs.length} documents`}, the overarching story is about turning insight into coordinated action within ${syn.domain}. You can explore the interactive Mind Map or ask specific questions anytime.`
+        });
+      } else if (mode === "fulltext") {
+        docs.forEach((doc) => {
+          segments.push({
+            speaker: "Host",
+            tag: `Introducing ${doc.humanTitle}`,
+            slideTitle: `Full Readout: ${doc.humanTitle}`,
+            text: `Let's walk through the complete text of "${doc.humanTitle}". Keep in mind its core objective: ${doc.semantics.objectiveSentence}`
+          });
+
+          const sents = doc.allSentences.slice(0, 300);
+          sents.forEach((s) => {
+            segments.push({
+              speaker: "Analyst",
+              tag: doc.humanTitle,
+              slideTitle: doc.humanTitle,
+              text: s
+            });
+          });
+        });
+      }
+
+      state.scriptSegments = segments;
+      state.currentSegmentIdx = 0;
+    }
+
+    // =========================================================================
+    // DYNAMIC STUDIO ARTIFACTS (BRIEFING DOC, STUDY GUIDE, INTERACTIVE Q&A)
+    // =========================================================================
+    function renderStructuredArtifact() {
+      const docs = state.documents;
+      if (!docs.length) {
+        artifactWrapper.innerHTML = `<div class="empty-state">Load documents from Google Drive or your device to generate structured Briefing Docs and Study Guides.</div>`;
+        return;
+      }
+
+      if (state.activeCreation === "briefing-doc") {
+        artifactWrapper.innerHTML = `
+          <div class="artifact-section">
+            <h4>Executive Briefing: ${escapeHtml(state.synthesis.domain)}</h4>
+            <p>${escapeHtml(state.synthesis.overallContext)}</p>
+          </div>
+          <div class="artifact-section">
+            <h4>Core Objective &amp; Strategic Purpose</h4>
+            <p>${escapeHtml(state.synthesis.coreObjective)}</p>
+          </div>
+          <div class="artifact-section">
+            <h4>Key Cross-Document Takeaways &amp; Meaning</h4>
+            <ul>
+              <li><strong>Primary Implication:</strong> ${escapeHtml(state.synthesis.realWorldMeaning)}</li>
+              ${docs.map((d) => `<li><strong>${escapeHtml(d.humanTitle)}:</strong> ${escapeHtml(d.semantics.impactSentence)}</li>`).join("")}
+            </ul>
+          </div>
+        `;
+      } else if (state.activeCreation === "study-guide") {
+        const glossaryTerms = state.globalThemes.slice(0, 8);
+        artifactWrapper.innerHTML = `
+          <div class="artifact-section">
+            <h4>Key Concept Glossary</h4>
+            <ul>
+              ${glossaryTerms.map((t) => `<li><strong>${escapeHtml(t.term.toUpperCase())}:</strong> Appears ${t.totalFreq} times across ${t.docCount} source(s), serving as a foundational concept in ${escapeHtml(state.synthesis.domain)}.</li>`).join("")}
+            </ul>
+          </div>
+          <div class="artifact-section">
+            <h4>Deep-Dive Analytical &amp; Review Questions</h4>
+            <ul>
+              ${docs.map((d) => `<li>How does <strong>${escapeHtml(d.humanTitle)}</strong> advance the goal of <em>"${escapeHtml(d.semantics.objectiveSentence)}"</em>?</li>`).join("")}
+              ${state.correlations.slice(0, 2).map((c) => `<li>What operational dependencies link <strong>${escapeHtml(c.docA.humanTitle)}</strong> and <strong>${escapeHtml(c.docB.humanTitle)}</strong> around <em>${escapeHtml(c.sharedTerms.slice(0, 3).join(", "))}</em>?</li>`).join("")}
+            </ul>
+          </div>
+        `;
+      }
+    }
+
+    function answerUserQuestion() {
+      const inputEl = document.getElementById("ask-source-input");
+      const query = inputEl.value.trim();
+      if (!query) return;
+      if (!state.documents.length) {
+        showToast("Please upload or import documents first so I can search them.", "info");
+        return;
+      }
+
+      const qTokens = new Set(tokenize(query));
+      let bestMatch = null;
+      let bestScore = -1;
+
+      state.documents.forEach((doc) => {
+        doc.allSentences.forEach((sent) => {
+          const sTokens = tokenize(sent);
+          let score = 0;
+          sTokens.forEach((t) => {
+            if (qTokens.has(t)) score += 3;
+          });
+          if (score > bestScore) {
+            bestScore = score;
+            bestMatch = { doc, sent };
+          }
+        });
+      });
+
+      const answerText = bestMatch && bestScore > 0
+        ? `Based on "${bestMatch.doc.humanTitle}", here is the most relevant finding regarding your question: "${bestMatch.sent}" In the broader context of ${state.synthesis.domain}, this directly supports the objective to ${state.synthesis.coreObjective.toLowerCase()}`
+        : `Across your ${state.documents.length} source(s), the overarching takeaway most closely tied to your question is: ${state.synthesis.realWorldMeaning}`;
+
+      state.scriptSegments.unshift({
+        speaker: "Analyst",
+        tag: `Q&A: "${query.slice(0, 32)}"`,
+        slideTitle: `Source Answer: ${query.slice(0, 42)}`,
+        text: answerText
+      });
+
+      inputEl.value = "";
+      renderScriptList();
+      speakFromIndex(0);
+    }
+
+    // =========================================================================
+    // WEB SPEECH API AUDIO ENGINE
+    // =========================================================================
+    function populateVoices() {
+      if (!("speechSynthesis" in window)) {
+        voiceSelect.innerHTML = "<option>Speech API Unsupported</option>";
+        return;
+      }
+      const voices = window.speechSynthesis.getVoices();
+      if (!voices.length) return;
+
+      voiceSelect.innerHTML = "";
+      voices.forEach((v, idx) => {
+        const opt = document.createElement("option");
+        opt.value = idx;
+        opt.textContent = `${v.name} (${v.lang})`;
+        if (v.default || (v.lang.startsWith("en") && idx < 3)) {
+          opt.selected = true;
+        }
+        voiceSelect.appendChild(opt);
+      });
+    }
+
+    if ("speechSynthesis" in window) {
+      populateVoices();
+      window.speechSynthesis.onvoiceschanged = populateVoices;
+    }
+
+    function speakFromIndex(index) {
+      if (!("speechSynthesis" in window)) {
+        showToast("Your browser does not support Web Speech synthesis.", "error");
+        return;
+      }
+      if (!state.scriptSegments.length) return;
+
+      window.speechSynthesis.cancel();
+      state.currentSegmentIdx = index;
+      state.isPlaying = true;
+      state.isPaused = false;
+      updateAudioControlsUI();
+      renderExplainerSlide();
+
+      const speakNext = () => {
+        if (!state.isPlaying || state.currentSegmentIdx >= state.scriptSegments.length) {
+          stopAudio();
+          return;
+        }
+
+        highlightCurrentSegment();
+        renderExplainerSlide();
+
+        const seg = state.scriptSegments[state.currentSegmentIdx];
+        const utterance = new SpeechSynthesisUtterance(seg.text);
+
+        const voices = window.speechSynthesis.getVoices();
+        const primaryIdx = parseInt(voiceSelect.value, 10) || 0;
+        if (seg.speaker === "Analyst" && voices.length > 1) {
+          const altIdx = (primaryIdx + 1) % voices.length;
+          utterance.voice = voices[altIdx].lang.slice(0, 2) === (voices[primaryIdx]?.lang.slice(0, 2) || "en")
+            ? voices[altIdx]
+            : voices[primaryIdx];
+          utterance.pitch = 0.96;
+        } else if (voices[primaryIdx]) {
+          utterance.voice = voices[primaryIdx];
+          utterance.pitch = 1.04;
+        }
+
+        utterance.rate = parseFloat(rateSelect.value) || 1.0;
+
+        audioStatusText.textContent = `${seg.speaker} (${seg.tag}) — Part ${state.currentSegmentIdx + 1} of ${state.scriptSegments.length}`;
+
+        utterance.onend = () => {
+          if (state.isPlaying && !state.isPaused) {
+            state.currentSegmentIdx++;
+            speakNext();
+          }
+        };
+
+        utterance.onerror = () => {
+          stopAudio();
+        };
+
+        window.speechSynthesis.speak(utterance);
+      };
+
+      speakNext();
+    }
+
+    function pauseAudio() {
+      if (!state.isPlaying) return;
+      if (state.isPaused) {
+        window.speechSynthesis.resume();
+        state.isPaused = false;
+        audioStatusText.textContent = `Resumed part ${state.currentSegmentIdx + 1} of ${state.scriptSegments.length}`;
+        renderExplainerSlide();
+      } else {
+        window.speechSynthesis.pause();
+        state.isPaused = true;
+        audioStatusText.textContent = "Audio & Video Overview Paused";
+      }
+      updateAudioControlsUI();
+    }
+
+    function stopAudio() {
+      if ("speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      }
+      if (state.videoAnimFrame) {
+        cancelAnimationFrame(state.videoAnimFrame);
+      }
+      state.isPlaying = false;
+      state.isPaused = false;
+      state.currentSegmentIdx = 0;
+      highlightCurrentSegment(-1);
+      renderExplainerSlide();
+      audioStatusText.textContent = "Audio & Video Studio Ready";
+      updateAudioControlsUI();
+    }
+
+    function updateAudioControlsUI() {
+      const hasScript = state.scriptSegments.length > 0;
+      playBtn.disabled = !hasScript || (state.isPlaying && !state.isPaused);
+      pauseBtn.disabled = !state.isPlaying;
+      stopBtn.disabled = !state.isPlaying;
+      pauseBtn.textContent = state.isPaused ? "▶ Resume" : "⏸ Pause";
+
+      if (state.isPlaying && !state.isPaused) {
+        
