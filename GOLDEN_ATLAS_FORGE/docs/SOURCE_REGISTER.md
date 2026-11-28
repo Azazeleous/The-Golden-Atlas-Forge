@@ -74,7 +74,7 @@ Full commit/path/blob/dependency/test/CI evidence, uploaded-file correlations an
 - Added deterministic decision fingerprints and queue, cycle, duplicate and depth limits.
 - Expanded Omni-Parser with bounded Python AST metadata, JavaScript/TypeScript import extraction, shell dependency hints, JSON, Markdown, HTML listener/strong-tag counts and YAML key hints.
 - Added tests for queue cap, cycle detection, depth cap, deterministic scoring, proposal approval separation, provenance adoption gates and parser non-execution.
-- Hourly workflow now separates a contents:read validation job (compileall + unit tests) from a scheduled/manual discovery job that receives contents:write only after validation succeeds. A prior PR run succeeded on an older commit; current-head validation is pending.
+- Hourly workflow now separates a contents:read validation job (compileall + unit tests) from a scheduled/manual discovery job that receives contents:write only after validation succeeds. PR validation run 46159249723 completed SUCCESS on commit 8446a930a62ce7cab6ea29885f8bcd087c2a886d; the validate job passed compileall and unit tests, and discovery was skipped as expected for pull_request. No scheduled hourly discovery receipt has yet been observed.
 
 ## Evidence and action status
 - No third-party source code imported.
