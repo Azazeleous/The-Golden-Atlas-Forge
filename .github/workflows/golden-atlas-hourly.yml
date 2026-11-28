@@ -1,0 +1,44 @@
+name: Golden Atlas hourly discovery
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: golden-atlas-hourly
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile and test first
+        run: |
+          python -m compileall -q GOLDEN_ATLAS_FORGE
+          python -m unittest discover -s GOLDEN_ATLAS_FORGE/tests -v
+      - name: Discover candidate metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python GOLDEN_ATLAS_FORGE/tools/scout.py --output GOLDEN_ATLAS_FORGE/reports --categories 2
+      - name: Commit report if changed
+        run: |
+          git config user.name "golden-atlas-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add GOLDEN_ATLAS_FORGE/reports
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(golden-atlas): refresh hourly candidate report"
+            git push
+          else
+            echo "No report changes."
+          fi
