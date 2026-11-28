@@ -12,7 +12,7 @@ Status: Cross-account snapshot 2026-11-28; inventory remains open
 - Target access: admin / maintain / push verified.
 - Active review branch: golden-atlas-forge/initial-integration
 - Existing pull request: [#1 — Build Golden Atlas Forge governed discovery baseline](https://github.com/Azazeleous/The-Golden-Atlas-Forge/pull/1), draft; continue this PR, do not create a duplicate.
-- Root source corpus: preserved. This cycle changes only files under GOLDEN_ATLAS_FORGE/ and the existing Golden Atlas workflow.
+- Root source corpus: preserved. The PR also updates the repository README.md; original root source-corpus files are unchanged. Engineering changes remain within GOLDEN_ATLAS_FORGE/ plus the existing Golden Atlas workflow.
 
 ## Connected identity and repository inventory
 The account identities and affiliation-scoped listings were inspected before writes:
