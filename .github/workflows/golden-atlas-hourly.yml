@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+  pull_request:
+    paths:
+      - "GOLDEN_ATLAS_FORGE/**"
+      - ".github/workflows/golden-atlas-hourly.yml"
 
 permissions:
   contents: write
@@ -28,10 +32,12 @@ jobs:
           python -m compileall -q GOLDEN_ATLAS_FORGE
           python -m unittest discover -s GOLDEN_ATLAS_FORGE/tests -v
       - name: Discover candidate metadata
+        if: github.event_name != 'pull_request'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python GOLDEN_ATLAS_FORGE/tools/scout.py --output GOLDEN_ATLAS_FORGE/reports --categories 2
       - name: Commit report if changed
+        if: github.event_name != 'pull_request'
         run: |
           git config user.name "golden-atlas-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
