@@ -60,10 +60,18 @@ class SourceProvenance:
     license_text_verified: bool = False
     license_compatible: bool = False
     dependencies: tuple[str, ...] = ()
+    dependency_evidence: tuple[str, ...] = ()
+    security_evidence: tuple[str, ...] = ()
+    compatibility_evidence: tuple[str, ...] = ()
     test_evidence: tuple[str, ...] = ()
+    dependencies_reviewed: bool = False
+    security_reviewed: bool = False
+    compatibility_reviewed: bool = False
+    tests_reviewed: bool = False
     provenance_state: EvidenceState = EvidenceState.UNKNOWN
 
     def can_adopt_source(self, approval: HumanApproval | None = None) -> bool:
+        """Require pinned identity, license, provenance, all review evidence and approval."""
         identity_complete = all((
             self.repository.strip(),
             self.branch.strip(),
@@ -74,12 +82,23 @@ class SourceProvenance:
         ))
         license_complete = bool(self.license_spdx and self.license_evidence_url)
         license_reviewed = self.license_text_verified and self.license_compatible
+        review_evidence_complete = all((
+            self.dependencies_reviewed,
+            self.security_reviewed,
+            self.compatibility_reviewed,
+            self.tests_reviewed,
+            bool(self.dependency_evidence),
+            bool(self.security_evidence),
+            bool(self.compatibility_evidence),
+            bool(self.test_evidence),
+        ))
         human_gate = approval is not None and approval.is_complete()
         return (
             identity_complete
             and license_complete
             and license_reviewed
             and self.provenance_state is EvidenceState.VERIFIED
+            and review_evidence_complete
             and human_gate
         )
 
