@@ -99,7 +99,10 @@ class BoundedState:
         if self.stop_reason:
             return False
         if self.cycles >= self.max_cycles:
-            self.stop_reason = "cycle budget exhausted"
+            self.stop_reason = (
+                "queue remains after cycle budget" if self.queue
+                else "cycle budget exhausted"
+            )
             return False
         self.cycles += 1
         return True
