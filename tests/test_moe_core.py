@@ -48,6 +48,36 @@ def make_registry(blocker=None) -> ExpertRegistry:
     return registry
 
 
+def make_verification_registry(second_value: int) -> ExpertRegistry:
+    registry = ExpertRegistry()
+    registry.register(ExpertSpec(
+        expert_id="math.primary",
+        capabilities=frozenset({"math"}),
+        adapter=FunctionAdapter(lambda _task: {"value": 42}),
+        priority=2.0,
+    ))
+    registry.register(ExpertSpec(
+        expert_id="math.independent",
+        capabilities=frozenset({"math"}),
+        adapter=FunctionAdapter(lambda _task: {"value": second_value}),
+        priority=1.9,
+    ))
+
+    def verify(task):
+        previous = task.payload["expert_results"]
+        values = [item["value"] for item in previous.values()]
+        return {"verified": bool(values) and all(value == 42 for value in values), "observed": values}
+
+    registry.register(ExpertSpec(
+        expert_id="math.verifier",
+        capabilities=frozenset({"math", "verification"}),
+        adapter=FunctionAdapter(verify),
+        priority=1.0,
+        verifier=True,
+    ))
+    return registry
+
+
 class ContractTests(unittest.TestCase):
     def test_task_contract_and_read_only_payload(self):
         task = make_task()
@@ -93,6 +123,26 @@ class SchedulerTests(unittest.TestCase):
             receipt = scheduler.submit(task, proposal).result(timeout=3)
         self.assertEqual(receipt.status, "denied")
         self.assertEqual(called, [])
+
+    def test_verifier_runs_last_and_receives_expert_evidence(self):
+        registry = make_verification_registry(second_value=42)
+        task = make_task(require_verifier=True)
+        proposal = DeterministicRouter(registry, authorize=lambda _: True).propose(task)
+        with BoundedScheduler(registry, authorize_execution=lambda _t, _p: True) as scheduler:
+            receipt = scheduler.submit(task, proposal).result(timeout=3)
+        self.assertEqual(receipt.status, "completed")
+        verifier = receipt.results["math.verifier"]
+        self.assertTrue(verifier["verified"])
+        self.assertEqual(verifier["observed"], [42, 42])
+
+    def test_failed_verification_rejects_completion(self):
+        registry = make_verification_registry(second_value=43)
+        task = make_task(require_verifier=True)
+        proposal = DeterministicRouter(registry, authorize=lambda _: True).propose(task)
+        with BoundedScheduler(registry, authorize_execution=lambda _t, _p: True) as scheduler:
+            receipt = scheduler.submit(task, proposal).result(timeout=3)
+        self.assertEqual(receipt.status, "rejected")
+        self.assertIn("math.verifier", receipt.errors)
 
     def test_execution_receipt_and_hash_chain_recovery(self):
         with tempfile.TemporaryDirectory() as directory:
