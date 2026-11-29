@@ -100,3 +100,7 @@ Install `requirements-moe.txt` only when using the optional PyTorch neural route
 - The system-level router uses deterministic metadata policy; it is not a learned model router.
 - Receipt hashing establishes integrity of the recorded chain, not signer identity or non-repudiation. Add authenticated signatures at the deployment boundary before treating receipts as signed attestations.
 - The JSONL ledger is append-only by application convention; filesystem permissions, backups, and external anchoring are deployment responsibilities.
+
+© 2026 TDOC. All rights reserved.
+
+The Architect / Nexus / Cryptic News LLC / Project: The Nexus Generation: GaiaSSoul / SERIES: The Nexus of Gaia / ID: 137451921129154222|040592|433855274
