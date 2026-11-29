@@ -1,0 +1,136 @@
+"""Standard-library tests for the MoE core contracts and execution boundary."""
+
+from __future__ import annotations
+
+import tempfile
+import threading
+import unittest
+from pathlib import Path
+
+from moe_core.adapters import FunctionAdapter
+from moe_core.contracts import TaskEnvelope, TaskRisk
+from moe_core.registry import ExpertRegistry, ExpertSpec
+from moe_core.router import DeterministicRouter, RoutingError
+from moe_core.scheduler import BoundedScheduler, ReceiptLedger, SchedulerFull
+
+
+def make_task(
+    task_id: str = "task-001",
+    *,
+    risk: TaskRisk = TaskRisk.MEDIUM,
+    require_verifier: bool = False,
+) -> TaskEnvelope:
+    return TaskEnvelope(
+        task_id=task_id,
+        intent="calculate and verify a bounded result",
+        required_capabilities=("math",),
+        payload={"expression": "6 * 7"},
+        risk=risk,
+        authorization_proof="test-grant",
+        require_verifier=require_verifier,
+    )
+
+
+def make_registry(blocker=None) -> ExpertRegistry:
+    registry = ExpertRegistry()
+    for index in range(8):
+        verifier = index == 7
+        function = blocker if index == 0 and blocker else (lambda task, i=index: {"expert": i, "value": 42})
+        registry.register(ExpertSpec(
+            expert_id=f"expert-{index:02d}",
+            capabilities=frozenset({"math"}),
+            adapter=FunctionAdapter(function),
+            priority=2.0 if index < 2 else 1.0,
+            reliability=0.99,
+            estimated_latency_ms=10 + index,
+            verifier=verifier,
+        ))
+    return registry
+
+
+class RouterTests(unittest.TestCase):
+    def test_deterministic_top_k(self):
+        router = DeterministicRouter(make_registry(), authorize=lambda task: True)
+        first = router.propose(make_task())
+        second = router.propose(make_task())
+        self.assertEqual(first.selected_experts, second.selected_experts)
+        self.assertEqual(first.route_id, second.route_id)
+        self.assertEqual(first.k, 2)
+
+    def test_verifier_is_mandatory_and_separate_from_k(self):
+        router = DeterministicRouter(make_registry(), authorize=lambda task: True)
+        proposal = router.propose(make_task(require_verifier=True))
+        self.assertEqual(proposal.k, 2)
+        self.assertEqual(proposal.verifier_expert, "expert-07")
+        self.assertIn("expert-07", proposal.selected_experts)
+
+    def test_authorization_precedes_routing(self):
+        router = DeterministicRouter(make_registry(), authorize=lambda task: False)
+        with self.assertRaisesRegex(RoutingError, "authorization denied"):
+            router.propose(make_task())
+
+
+class SchedulerTests(unittest.TestCase):
+    def test_proposal_is_not_execution_authorization(self):
+        called = []
+        registry = ExpertRegistry()
+        registry.register(ExpertSpec(
+            expert_id="only",
+            capabilities=frozenset({"math"}),
+            adapter=FunctionAdapter(lambda task: called.append(task.task_id) or {"ok": True}),
+        ))
+        task = make_task()
+        proposal = DeterministicRouter(registry, authorize=lambda _: True).propose(task)
+        with BoundedScheduler(registry, authorize_execution=lambda _t, _p: False) as scheduler:
+            receipt = scheduler.submit(task, proposal).result(timeout=3)
+        self.assertEqual(receipt.status, "denied")
+        self.assertEqual(called, [])
+
+    def test_execution_receipt_and_hash_chain_recovery(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "receipts.jsonl"
+            ledger = ReceiptLedger(path)
+            registry = make_registry()
+            task = make_task()
+            proposal = DeterministicRouter(registry, authorize=lambda _: True).propose(task)
+            with BoundedScheduler(registry, authorize_execution=lambda _t, _p: True, ledger=ledger) as scheduler:
+                receipt = scheduler.submit(task, proposal).result(timeout=3)
+            self.assertEqual(receipt.status, "completed")
+            self.assertEqual(len(receipt.evidence_hash), 64)
+            recovered = ReceiptLedger(path)
+            self.assertEqual(recovered.receipts[0].receipt_hash, receipt.receipt_hash)
+
+    def test_bounded_queue_rejects_overflow(self):
+        started = threading.Event()
+        release = threading.Event()
+
+        def slow(_task):
+            started.set()
+            if not release.wait(timeout=3):
+                raise TimeoutError("test gate timed out")
+            return {"released": True}
+
+        registry = make_registry(blocker=slow)
+        router = DeterministicRouter(registry, authorize=lambda _: True)
+        first = make_task("first")
+        second = make_task("second")
+        scheduler = BoundedScheduler(
+            registry,
+            authorize_execution=lambda _t, _p: True,
+            max_workers=1,
+            max_pending=0,
+        )
+        try:
+            future = scheduler.submit(first, router.propose(first))
+            self.assertTrue(started.wait(timeout=2))
+            with self.assertRaises(SchedulerFull):
+                scheduler.submit(second, router.propose(second))
+            release.set()
+            self.assertEqual(future.result(timeout=3).status, "completed")
+        finally:
+            release.set()
+            scheduler.close()
+
+
+if __name__ == "__main__":
+    unittest.main()
