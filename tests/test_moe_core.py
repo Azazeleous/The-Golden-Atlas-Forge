@@ -48,6 +48,14 @@ def make_registry(blocker=None) -> ExpertRegistry:
     return registry
 
 
+class ContractTests(unittest.TestCase):
+    def test_task_contract_and_read_only_payload(self):
+        task = make_task()
+        self.assertEqual(task.contract, "SOV-MOE-TASK-1.0")
+        with self.assertRaises(TypeError):
+            task.payload["expression"] = "changed"
+
+
 class RouterTests(unittest.TestCase):
     def test_deterministic_top_k(self):
         router = DeterministicRouter(make_registry(), authorize=lambda task: True)
@@ -130,6 +138,37 @@ class SchedulerTests(unittest.TestCase):
         finally:
             release.set()
             scheduler.close()
+
+
+try:
+    import torch
+    from torch import nn
+    from moe_core.neural import DynamicBrainRouter, FrozenBaseWithLoRA
+except ImportError:
+    torch = None
+    nn = None
+
+
+@unittest.skipIf(torch is None, "optional PyTorch dependency is not installed")
+class NeuralRouterTests(unittest.TestCase):
+    def test_batched_sparse_routing_and_gradients(self):
+        router = DynamicBrainRouter(d_model=16, num_experts=8, experts_per_token=2)
+        inputs = torch.randn(2, 5, 16, requires_grad=True)
+        output, auxiliary_loss, trace = router(inputs)
+        self.assertEqual(tuple(output.shape), (2, 5, 16))
+        self.assertEqual(tuple(trace["expert_indices"].shape), (2, 5, 2))
+        self.assertTrue(torch.allclose(trace["expert_weights"].sum(dim=-1), torch.ones(2, 5)))
+        (output.square().mean() + auxiliary_loss).backward()
+        self.assertIsNotNone(router.gatekeeper.weight.grad)
+
+    def test_frozen_base_and_trainable_lora(self):
+        base = nn.Linear(16, 16)
+        wrapped = FrozenBaseWithLoRA(base, input_dim=16, output_dim=16, rank=4)
+        output = wrapped(torch.randn(3, 16))
+        output.sum().backward()
+        self.assertFalse(base.weight.requires_grad)
+        self.assertIsNotNone(wrapped.lora_a.weight.grad)
+        self.assertIsNotNone(wrapped.lora_b.weight.grad)
 
 
 if __name__ == "__main__":
