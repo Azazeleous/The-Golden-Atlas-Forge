@@ -3,7 +3,11 @@
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
+
+# Allow direct execution from a source checkout without an editable install.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from moe_core.adapters import FunctionAdapter
 from moe_core.contracts import TaskEnvelope, TaskRisk
