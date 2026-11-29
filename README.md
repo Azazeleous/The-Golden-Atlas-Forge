@@ -22,8 +22,9 @@ The first executable Mixture-of-Experts core lives in `moe_core/`.
 - [Core and neural tests](tests/test_moe_core.py)
 - [Runnable local integration example](examples/moe_core_demo.py)
 
-Run from the repository root:
+Install the package and run from the repository root:
 
+    python -m pip install -e .
     python -m unittest discover -s tests -v
     python examples/moe_core_demo.py
 
