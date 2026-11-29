@@ -10,7 +10,6 @@
   "identities": [
     {
       "login": "Azazeleous",
-      "profile_id": "263797083",
       "installed_accounts": [
         "Azazeleous (user)",
         "NexusCryptic (organization)"
@@ -24,7 +23,6 @@
     },
     {
       "login": "machackabook",
-      "profile_id": "219579651",
       "installed_accounts": [
         "machackabook (user)",
         "NexusCryptic (organization)"
@@ -49,7 +47,6 @@
     },
     {
       "login": "crypticmetaverse",
-      "profile_id": "238898575",
       "installed_accounts": [],
       "read_listing": {
         "owner": {
@@ -164,7 +161,7 @@
         }
       },
       {
-        "full_name": "NexusCryptic/demo-repository",
+        "full_name": "PRIVATE_REPOSITORY_REDACTED",
         "private": null,
         "default_branch": "main",
         "permissions": {
@@ -176,7 +173,7 @@
         }
       },
       {
-        "full_name": "NexusCryptic/NEXUS_CORE",
+        "full_name": "PRIVATE_REPOSITORY_REDACTED",
         "private": null,
         "default_branch": "main",
         "permissions": {
@@ -188,7 +185,7 @@
         }
       },
       {
-        "full_name": "NexusCryptic/CrypticNEXUS",
+        "full_name": "PRIVATE_REPOSITORY_REDACTED",
         "private": null,
         "default_branch": "main",
         "permissions": {
@@ -200,7 +197,7 @@
         }
       },
       {
-        "full_name": "NexusCryptic/NEXUS_Proto",
+        "full_name": "PRIVATE_REPOSITORY_REDACTED",
         "private": null,
         "default_branch": "main",
         "permissions": {
@@ -212,7 +209,7 @@
         }
       },
       {
-        "full_name": "NexusCryptic/NEX",
+        "full_name": "PRIVATE_REPOSITORY_REDACTED",
         "private": null,
         "default_branch": "main",
         "permissions": {
@@ -224,7 +221,7 @@
         }
       },
       {
-        "full_name": "NexusCryptic/Gaia-The-Nexus-Generation",
+        "full_name": "PRIVATE_REPOSITORY_REDACTED",
         "private": null,
         "default_branch": "main",
         "permissions": {
@@ -236,7 +233,7 @@
         }
       },
       {
-        "full_name": "NexusCryptic/NEXUS_Protocol",
+        "full_name": "PRIVATE_REPOSITORY_REDACTEDcol",
         "private": null,
         "default_branch": "main",
         "permissions": {
@@ -248,7 +245,7 @@
         }
       },
       {
-        "full_name": "NexusCryptic/NEXUS",
+        "full_name": "PRIVATE_REPOSITORY_REDACTEDUS",
         "private": null,
         "default_branch": "main",
         "permissions": {
@@ -272,7 +269,7 @@
         }
       },
       {
-        "full_name": "NexusCryptic/TOPSecret",
+        "full_name": "PRIVATE_REPOSITORY_REDACTED",
         "private": null,
         "default_branch": "main",
         "permissions": {
@@ -299,7 +296,7 @@
     "Machackabook": {
       "owner": [
         {
-          "full_name": "machackabook/-",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -311,7 +308,7 @@
           }
         },
         {
-          "full_name": "machackabook/actions-gh-pages",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -323,7 +320,7 @@
           }
         },
         {
-          "full_name": "machackabook/Adamantium-",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -335,7 +332,7 @@
           }
         },
         {
-          "full_name": "machackabook/adb_trace",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "master",
           "permissions": {
@@ -347,7 +344,7 @@
           }
         },
         {
-          "full_name": "machackabook/ai-edge-torch",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -359,7 +356,7 @@
           }
         },
         {
-          "full_name": "machackabook/alpa-gots2bmorsful",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -371,7 +368,7 @@
           }
         },
         {
-          "full_name": "machackabook/android-xr-unity-package",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -383,7 +380,7 @@
           }
         },
         {
-          "full_name": "machackabook/android_openssl",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "master",
           "permissions": {
@@ -395,7 +392,7 @@
           }
         },
         {
-          "full_name": "machackabook/animus-engine",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -407,7 +404,7 @@
           }
         },
         {
-          "full_name": "machackabook/apitools",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "anthropic-0.5.32",
           "permissions": {
@@ -419,7 +416,7 @@
           }
         },
         {
-          "full_name": "machackabook/arbitrage-mesh-engine",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -431,7 +428,7 @@
           }
         },
         {
-          "full_name": "machackabook/auditorium-continuity-forge",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -443,7 +440,7 @@
           }
         },
         {
-          "full_name": "machackabook/Aura",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -455,7 +452,7 @@
           }
         },
         {
-          "full_name": "machackabook/aurora",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -467,7 +464,7 @@
           }
         },
         {
-          "full_name": "machackabook/aws-ec2-t-unlimited",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "master",
           "permissions": {
@@ -491,7 +488,7 @@
           }
         },
         {
-          "full_name": "machackabook/Azazels-Term",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -503,7 +500,7 @@
           }
         },
         {
-          "full_name": "machackabook/Azazels-Terms",
+          "full_name": "PRIVATE_REPOSITORY_REDACTEDs",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -515,7 +512,7 @@
           }
         },
         {
-          "full_name": "machackabook/bluetooth-thermal-printer",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "master",
           "permissions": {
@@ -527,7 +524,7 @@
           }
         },
         {
-          "full_name": "machackabook/BotFramework-WebChat",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -539,7 +536,7 @@
           }
         },
         {
-          "full_name": "machackabook/capybara_accessibility_audit",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -551,7 +548,7 @@
           }
         },
         {
-          "full_name": "machackabook/cherry-core",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "master",
           "permissions": {
@@ -563,7 +560,7 @@
           }
         },
         {
-          "full_name": "machackabook/chrome-bootstrap",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "master",
           "permissions": {
@@ -575,7 +572,7 @@
           }
         },
         {
-          "full_name": "machackabook/chronosphere",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -587,7 +584,7 @@
           }
         },
         {
-          "full_name": "machackabook/cloudflared",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "master",
           "permissions": {
@@ -599,7 +596,7 @@
           }
         },
         {
-          "full_name": "machackabook/coder-oss-tf",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -611,7 +608,7 @@
           }
         },
         {
-          "full_name": "machackabook/continuity-engine-ssos",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -623,7 +620,7 @@
           }
         },
         {
-          "full_name": "machackabook/continuity-jetson-mcp-singularity",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -635,7 +632,7 @@
           }
         },
         {
-          "full_name": "machackabook/continuity-ledger-cycle",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -647,7 +644,7 @@
           }
         },
         {
-          "full_name": "machackabook/continuity-mesh-speedway",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -659,7 +656,7 @@
           }
         },
         {
-          "full_name": "machackabook/cookbook",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -671,7 +668,7 @@
           }
         },
         {
-          "full_name": "machackabook/copyparty",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "hovudstraum",
           "permissions": {
@@ -707,7 +704,7 @@
           }
         },
         {
-          "full_name": "machackabook/Cryptic-Heartbeat",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -743,7 +740,7 @@
           }
         },
         {
-          "full_name": "machackabook/Dds-",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -755,7 +752,7 @@
           }
         },
         {
-          "full_name": "machackabook/device-management",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "release",
           "permissions": {
@@ -767,7 +764,7 @@
           }
         },
         {
-          "full_name": "machackabook/dictation_support",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -779,7 +776,7 @@
           }
         },
         {
-          "full_name": "machackabook/Diff-",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -803,7 +800,7 @@
           }
         },
         {
-          "full_name": "machackabook/disentangled_rnns",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -815,7 +812,7 @@
           }
         },
         {
-          "full_name": "machackabook/distributions",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "master",
           "permissions": {
@@ -827,7 +824,7 @@
           }
         },
         {
-          "full_name": "machackabook/dm-haiku",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -839,7 +836,7 @@
           }
         },
         {
-          "full_name": "machackabook/ENCLAVE-ADAM-REUNITED",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -851,7 +848,7 @@
           }
         },
         {
-          "full_name": "machackabook/federated",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "master",
           "permissions": {
@@ -863,7 +860,7 @@
           }
         },
         {
-          "full_name": "machackabook/file-system-access",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -875,7 +872,7 @@
           }
         },
         {
-          "full_name": "machackabook/firebase-admin-java",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -899,7 +896,7 @@
           }
         },
         {
-          "full_name": "machackabook/gaia-core",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -959,7 +956,7 @@
           }
         },
         {
-          "full_name": "machackabook/gemini-cli",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -971,7 +968,7 @@
           }
         },
         {
-          "full_name": "machackabook/Gemini-Nexus-OS",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -983,7 +980,7 @@
           }
         },
         {
-          "full_name": "machackabook/gemma",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -995,7 +992,7 @@
           }
         },
         {
-          "full_name": "machackabook/generative-ai-go",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1007,7 +1004,7 @@
           }
         },
         {
-          "full_name": "machackabook/genkit",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1019,7 +1016,7 @@
           }
         },
         {
-          "full_name": "machackabook/gissy",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1031,7 +1028,7 @@
           }
         },
         {
-          "full_name": "machackabook/github-ai-terminal",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1043,7 +1040,7 @@
           }
         },
         {
-          "full_name": "machackabook/github-ai-terminal-private",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED-private",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1055,7 +1052,7 @@
           }
         },
         {
-          "full_name": "machackabook/gl-ble-sdk",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "master",
           "permissions": {
@@ -1067,7 +1064,7 @@
           }
         },
         {
-          "full_name": "machackabook/glow-quiet-opal-wood",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1079,7 +1076,7 @@
           }
         },
         {
-          "full_name": "machackabook/GMNINEXUS",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1091,7 +1088,7 @@
           }
         },
         {
-          "full_name": "machackabook/gnu_as",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "master",
           "permissions": {
@@ -1127,7 +1124,7 @@
           }
         },
         {
-          "full_name": "machackabook/Hetzner-cli",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1139,7 +1136,7 @@
           }
         },
         {
-          "full_name": "machackabook/hydra-cybersecurity-attack-labs",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "master",
           "permissions": {
@@ -1175,7 +1172,7 @@
           }
         },
         {
-          "full_name": "machackabook/IOS-DFU-Library",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1187,7 +1184,7 @@
           }
         },
         {
-          "full_name": "machackabook/IOS-nRF-Toolbox",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1199,7 +1196,7 @@
           }
         },
         {
-          "full_name": "machackabook/jules",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1211,7 +1208,7 @@
           }
         },
         {
-          "full_name": "machackabook/lilith-termux",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "foundation",
           "permissions": {
@@ -1235,7 +1232,7 @@
           }
         },
         {
-          "full_name": "machackabook/living-system-runtime",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1247,7 +1244,7 @@
           }
         },
         {
-          "full_name": "machackabook/lumberyard",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "master",
           "permissions": {
@@ -1259,7 +1256,7 @@
           }
         },
         {
-          "full_name": "machackabook/machackabook-nexus",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1271,7 +1268,7 @@
           }
         },
         {
-          "full_name": "machackabook/marimo",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1283,7 +1280,7 @@
           }
         },
         {
-          "full_name": "machackabook/mlx-examples",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1295,7 +1292,7 @@
           }
         },
         {
-          "full_name": "machackabook/monaco-yaml",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1307,7 +1304,7 @@
           }
         },
         {
-          "full_name": "machackabook/mozsearch-mozilla",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "master",
           "permissions": {
@@ -1319,7 +1316,7 @@
           }
         },
         {
-          "full_name": "machackabook/mui-x",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "master",
           "permissions": {
@@ -1331,7 +1328,7 @@
           }
         },
         {
-          "full_name": "machackabook/ndk",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "master",
           "permissions": {
@@ -1343,7 +1340,7 @@
           }
         },
         {
-          "full_name": "machackabook/Nemotron",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1355,7 +1352,7 @@
           }
         },
         {
-          "full_name": "machackabook/netbeans-antora-site",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1367,7 +1364,7 @@
           }
         },
         {
-          "full_name": "machackabook/NEXUS",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1379,7 +1376,7 @@
           }
         },
         {
-          "full_name": "machackabook/Nexus-Coordination-System",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1391,7 +1388,7 @@
           }
         },
         {
-          "full_name": "machackabook/nexus-dependency-sentinel",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1403,7 +1400,7 @@
           }
         },
         {
-          "full_name": "machackabook/nexus-enhancement-ledger",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1415,7 +1412,7 @@
           }
         },
         {
-          "full_name": "machackabook/nexus-monorepo",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1427,7 +1424,7 @@
           }
         },
         {
-          "full_name": "machackabook/nexus-pr-orchestrator",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1451,7 +1448,7 @@
           }
         },
         {
-          "full_name": "machackabook/NEXUS-SENTINEL-LEDGER",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED-SENTINEL-LEDGER",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1515,7 +1512,7 @@
       ],
       "organization_member": [
         {
-          "full_name": "NexusCryptic/CrypticNEXUS",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1527,7 +1524,7 @@
           }
         },
         {
-          "full_name": "NexusCryptic/demo-repository",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1539,7 +1536,7 @@
           }
         },
         {
-          "full_name": "NexusCryptic/Gaia-The-Nexus-Generation",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1551,7 +1548,7 @@
           }
         },
         {
-          "full_name": "NexusCryptic/NEX",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1563,7 +1560,7 @@
           }
         },
         {
-          "full_name": "NexusCryptic/NEXUS",
+          "full_name": "PRIVATE_REPOSITORY_REDACTEDUS",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1575,7 +1572,7 @@
           }
         },
         {
-          "full_name": "NexusCryptic/NEXUS_CORE",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1587,7 +1584,7 @@
           }
         },
         {
-          "full_name": "NexusCryptic/NEXUS_Proto",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1599,7 +1596,7 @@
           }
         },
         {
-          "full_name": "NexusCryptic/NEXUS_Protocol",
+          "full_name": "PRIVATE_REPOSITORY_REDACTEDcol",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1623,7 +1620,7 @@
           }
         },
         {
-          "full_name": "NexusCryptic/TOPSecret",
+          "full_name": "PRIVATE_REPOSITORY_REDACTED",
           "private": null,
           "default_branch": "main",
           "permissions": {
@@ -1667,5 +1664,11 @@
       "organization_member": []
     }
   },
-  "discovery_policy": "Machackabook and Crypticmetaverse identities used for read-only discovery. Azazeleous identity used for the canonical target and authorized PR writes only."
+  "discovery_policy": "Machackabook and Crypticmetaverse identities used for read-only discovery. Azazeleous identity used for the canonical target and authorized PR writes only.",
+  "privacy_redaction": {
+    "applied_at": "2026-11-29T16:05:05.144Z",
+    "private_repository_names_redacted": 87,
+    "profile_ids_removed": true,
+    "policy": "Historical public inventory sanitized; private repository names and private links are redacted."
+  }
 }
