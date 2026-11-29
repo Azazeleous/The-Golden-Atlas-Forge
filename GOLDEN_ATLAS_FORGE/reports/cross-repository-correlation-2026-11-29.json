@@ -1,0 +1,511 @@
+{
+  "schema": "golden-atlas-cross-repository-correlation/v1.3.0",
+  "retrieved_at": "2026-11-29T09:14:33Z",
+  "write_target": {
+    "identity": "Azazeleous",
+    "repository": "Azazeleous/The-Golden-Atlas-Forge",
+    "default_branch": "main",
+    "base_sha": "771c383949794701cbeadfe1d6ee2c085062ff9a",
+    "review_branch": "golden-atlas-forge/initial-integration",
+    "draft_pr": 1,
+    "pr_url": "https://github.com/Azazeleous/The-Golden-Atlas-Forge/pull/1",
+    "head_at_report": "a246b26b2bda12ddcf052f26d94d848feeee94b2",
+    "other_open_draft_pr": {
+      "number": 2,
+      "url": "https://github.com/Azazeleous/The-Golden-Atlas-Forge/pull/2",
+      "status": "separate MoE core draft; not modified"
+    }
+  },
+  "identity_inventory": {
+    "file": "GOLDEN_ATLAS_FORGE/reports/github-account-inventory-2026-11-29.json",
+    "pages_checked": 18,
+    "repository_records": 133,
+    "counts": {
+      "Azazeleous": {
+        "owner": 8,
+        "collaborator": 1,
+        "organization_member": 11
+      },
+      "Machackabook": {
+        "owner": 100,
+        "collaborator": 1,
+        "organization_member": 11
+      },
+      "Crypticmetaverse": {
+        "owner": 1,
+        "collaborator": 0,
+        "organization_member": 0
+      }
+    },
+    "note": "Counts are per identity and affiliation and overlap; account ownership and access are provenance metadata only."
+  },
+  "candidates": [
+    {
+      "name": "Tree-sitter",
+      "repository": "tree-sitter/tree-sitter",
+      "branch": "master",
+      "commit_sha": "c5dcc34221b206b3028d072eacff5fd149c3d81d",
+      "commit_time": "2026-11-29T09:14:33Z",
+      "source": {
+        "path": "lib/src/parser.c",
+        "blob_sha": "4e9a587db4f8265997ead561108dd9c294823595"
+      },
+      "test": {
+        "path": "crates/cli/src/tests/parser_test.rs",
+        "blob_sha": "b30f15e56a500fc2501e7ea5fc133c2aa33f0ffb",
+        "content_inspected": true
+      },
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "blob_sha": "971b81f9a86c0c91827e225aeac9159a13bfd3c1",
+        "full_text_inspected": true
+      },
+      "dependencies": {
+        "manifest": "Cargo.toml",
+        "blob_sha": "88739c69c56473950e03a3e0a5941e343b58d104",
+        "lockfile": "Cargo.lock",
+        "blob_sha_lock": "573d786b3bd066cbef4fe6ed10b1dee042c2e264",
+        "rust_version": "1.92",
+        "workspace_version": "0.28.0"
+      },
+      "ci": {
+        "path": ".github/workflows/ci.yml",
+        "blob_sha": "894fedd13258119f16048e0be4829b8600aa4d8e",
+        "reviewed": true
+      },
+      "release": {
+        "latest_inspected": "v0.27.2",
+        "published_at": "2026-11-07",
+        "main_workspace_ahead_of_release": true
+      },
+      "security": {
+        "published_advisories": "none surfaced on repository advisory page",
+        "security_policy": "not found",
+        "issue": "https://github.com/tree-sitter/tree-sitter/issues/5888",
+        "issue_status": "closed-wontfix; generated parser sandboxing concern"
+      },
+      "portability": "Rust/C runtime with Rust, WebAssembly and language bindings; target-specific build review still required",
+      "integration_cost": "medium-high; native parser and grammar lifecycle plus worker isolation",
+      "oracle_score": 95,
+      "route": "SANDBOX",
+      "evidence_state": "VERIFIED",
+      "adoption_state": "BLOCKED_PENDING_HUMAN_APPROVAL_AND_ISOLATED_WORKER",
+      "note": "Only a snapshot adapter contract was added; no Tree-sitter source, package, binary or grammar was imported."
+    },
+    {
+      "name": "GAIA Atlas dependency planner",
+      "repository": "NexusCryptic/Gaia-The-Nexus-Generation",
+      "branch": "main",
+      "commit_sha": "8c228de2ee458df2c7f7ac83ea1cd361944613ff",
+      "source_files": [
+        {
+          "path": "macro-studio/atlas/contracts.py",
+          "blob_sha": "7595d116a85ec23be971f1e7b4661197d18986ff"
+        },
+        {
+          "path": "macro-studio/atlas/dependencies.py",
+          "blob_sha": "b4a755fda561a67d8dfe0b9e729073efcf2ede92"
+        }
+      ],
+      "tests": [
+        {
+          "path": "macro-studio/atlas/tests/test_atlas.py",
+          "blob_sha": "42acda9ef1853698598986d02a079b23dcb4ad6e"
+        },
+        {
+          "path": "macro-studio/atlas/tests/test_dependencies.py",
+          "blob_sha": "65afa6abed09351d8680809a8c82e09abea04cf3"
+        }
+      ],
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "blob_sha": "d692c1188c8925a2a50bddccead4c13f5205ccb8",
+        "full_text_inspected": true
+      },
+      "dependencies": {
+        "inspected_modules": "Python standard library imports observed",
+        "full_project_manifest": "not established in this inspection"
+      },
+      "ci": {
+        "evidence": "test files present; workflow execution not checked"
+      },
+      "security": {
+        "evidence": "fail-closed provider dependency planning inspected; independent advisory scan not completed"
+      },
+      "oracle_score": 86,
+      "route": "SANDBOX",
+      "evidence_state": "VERIFIED",
+      "adoption_state": "NOT_APPROVED",
+      "note": "Canonical envelope and fail-closed dependency patterns are useful design references. No code copied."
+    },
+    {
+      "name": "CRYPTIC seed ledger and bounded ingestion",
+      "repository": "Azazeleous/CRYPTIC",
+      "branch": "main",
+      "commit_sha": "c4708f92d8aa1489e78c2e75aebb26623de1df6c",
+      "source": {
+        "path": "scripts/cryptic-seed-ledger.py",
+        "blob_sha": "91e9810b7c27182c0c0a0b3c05d6241c26416cb7"
+      },
+      "design_docs": [
+        {
+          "path": "docs/BOUNDED_INGESTION_RUNTIME_V2_0.md",
+          "blob_sha": "0fe146779f8cd044348bad55066080da78f6a681"
+        },
+        {
+          "path": "docs/SEED_ROOT_AND_MERKLE_LEDGER.md",
+          "blob_sha": "f06eb651f39c77f86e418f55e0a1e57e844f0cfd"
+        }
+      ],
+      "tests": [
+        {
+          "path": "tests/test_gate_contracts.py",
+          "blob_sha": "a9ad2e87443eb201890179532f8bcf701326e525"
+        },
+        {
+          "path": "tests/unit/test_seed_ledger.py",
+          "blob_sha": "588032adb7b09960f40a5f164589fda64635ef7d"
+        }
+      ],
+      "dependencies": {
+        "source": "seed-ledger CLI uses Python standard library",
+        "test_manifest": "requirements-test.txt",
+        "test_manifest_blob_sha": "6cb25bd8116a2ce202718425a8faabf4ff8a00ca",
+        "ci_installs": "requirements-attestation.txt, requirements-pq.txt, requirements-test.txt, jsonschema"
+      },
+      "ci": {
+        "path": ".github/workflows/ci.yml",
+        "blob_sha": "eab4db41193dbffbed92c48f0ca5326f7283d2c2",
+        "python": "3.12",
+        "unit_tests": true,
+        "windows_and_ubuntu_process_tests": true
+      },
+      "license": {
+        "spdx": "UNKNOWN",
+        "license_file": "not found",
+        "full_text_inspected": false
+      },
+      "oracle_score": 71,
+      "route": "HUMAN_REVIEW",
+      "evidence_state": "BLOCKED",
+      "adoption_state": "BLOCKED_UNKNOWN_LICENSE",
+      "reusable_patterns": [
+        "NFC-normalized canonical JSON",
+        "BLAKE2b-256 domain-separated chain",
+        "Merkle receipts",
+        "absolute monotonic deadlines",
+        "bounded in-flight work",
+        "ordered journal writes",
+        "deterministic offline replay"
+      ],
+      "note": "Repository code was inspected as data only. Unknown license blocks source adoption."
+    },
+    {
+      "name": "NEXUS local bridge",
+      "repository": "Azazeleous/-z-m",
+      "branch": "main",
+      "commit_sha": "16517e4bf7ef7a574cbbd10ff5aa5ac15800b1e3",
+      "source": {
+        "path": "core/bridge/server.mjs",
+        "blob_sha": "8749914bcb4fa9076ba79606a173f9b84d6db760"
+      },
+      "test": {
+        "path": "core/bridge/server.test.mjs",
+        "blob_sha": "54627fb3a8de60adb0dea1d20ac4ae46cefde07d"
+      },
+      "dependencies": {
+        "manifest": "package.json",
+        "blob_sha": "45d9f49af19ad23b00b46e21b5379c0fd65189c",
+        "node": "20+",
+        "runtime_packages": "Node built-ins only"
+      },
+      "license": {
+        "spdx": "UNKNOWN",
+        "license_file": "not found",
+        "full_text_inspected": false
+      },
+      "ci": {
+        "workflow": "not independently verified in this snapshot"
+      },
+      "security": {
+        "observed": "loopback-first, 1 MiB body cap, append-only JSONL event file; route/auth boundary still requires separate review"
+      },
+      "oracle_score": 65,
+      "route": "HUMAN_REVIEW",
+      "evidence_state": "BLOCKED",
+      "adoption_state": "BLOCKED_UNKNOWN_LICENSE",
+      "note": "Cross-platform local bridge pattern; no source copied."
+    },
+    {
+      "name": "OMNI-KERNEL Singularity loop",
+      "repository": "Azazeleous/OMNI-KERNEL-The-Oracle-Singularity",
+      "branch": "main",
+      "commit_sha": "7d70b6107665056851f41208610158522ef72f8d",
+      "source": {
+        "path": "imports/2026-10-09/runtime/omni-ide-singularity-quine/singularity-builder/src/main/kotlin/SingularityLoop.kt",
+        "blob_sha": "413b036b4ea3205464c225b98d34376e9e4277c7"
+      },
+      "boundary_test": {
+        "path": "scripts/test_public_boundary_v1.cjs",
+        "blob_sha": "ce15d8d2770cec0db1ad90d1986f10f169387558"
+      },
+      "ci": {
+        "path": ".github/workflows/security-boundary.yml",
+        "blob_sha": "d77fa81aaf240f462d7fe29615d2bef301071436"
+      },
+      "license": {
+        "spdx": "UNKNOWN",
+        "license_file": "not found at repository root",
+        "full_text_inspected": false
+      },
+      "dependencies": {
+        "build": "Gradle/Kotlin imported runtime; dependency lock not inspected"
+      },
+      "security": {
+        "note": "Loop delegates to BuildDaemon interface and claims process isolation; no implementation or loop-specific test verified."
+      },
+      "oracle_score": 49,
+      "route": "HUMAN_REVIEW",
+      "evidence_state": "BLOCKED",
+      "adoption_state": "BLOCKED_UNKNOWN_LICENSE",
+      "note": "The 2444+ test threshold in the loop is a code assertion, not a verified test receipt."
+    },
+    {
+      "name": "GAIA memory fabric",
+      "repository": "machackabook/Welcome-Sentience",
+      "branch": "main",
+      "commit_sha": "bfd02c8358287551ac900797c302432fd1058650",
+      "design": {
+        "path": "docs/sparse-media-memory-fabric.md",
+        "blob_sha": "e27b8dd115fd18c71568665f0232a8e56dd85036"
+      },
+      "license": {
+        "spdx": "Unlicense",
+        "path": "LICENSE",
+        "blob_sha": "fdddb29aa445bf3d6a5d843d6dd77e10a9f99657",
+        "full_text_inspected": true
+      },
+      "dependencies": {
+        "manifest": "no runtime dependency manifest observed in 13-file tree"
+      },
+      "tests": {
+        "memory_fabric": "no dedicated test file observed"
+      },
+      "ci": {
+        "signature_workflow": ".github/workflows/verify-signature.yml",
+        "blob_sha": "8d2e91a4010690e6e8de99d23e9351b8e5329e51"
+      },
+      "oracle_score": 74,
+      "route": "WATCH",
+      "evidence_state": "VERIFIED",
+      "adoption_state": "REFERENCE_ONLY",
+      "note": "Useful architecture/data-lineage reference; no runtime code imported."
+    },
+    {
+      "name": "Nexus_Core drive federation",
+      "repository": "machackabook/Nexus_Core",
+      "branch": "main",
+      "commit_sha": "a6c793bde37bb70727504823440f093ddaee9597",
+      "source": {
+        "path": "gaia/nexus/bridge.py",
+        "blob_sha": "5199ddba2799052856ee4891c4f2619af5b5e678"
+      },
+      "test": {
+        "path": "tests/test_drive_federation_v2.py",
+        "blob_sha": "ca92a2d0733eba3acbb61951db14f37b8c6b241f"
+      },
+      "dependencies": {
+        "imports": "provider-specific Colab Gemini adapter; complete dependency manifest not observed"
+      },
+      "ci": {
+        "workflows": [
+          ".github/workflows/colab-drive-bridge-validation.yml",
+          ".github/workflows/factory-android.yml",
+          ".github/workflows/factory-apple.yml"
+        ]
+      },
+      "license": {
+        "spdx": "UNKNOWN",
+        "license_file": "not found",
+        "full_text_inspected": false
+      },
+      "oracle_score": 66,
+      "route": "HUMAN_REVIEW",
+      "evidence_state": "BLOCKED",
+      "adoption_state": "BLOCKED_UNKNOWN_LICENSE",
+      "reusable_patterns": [
+        "canonical JSON",
+        "SHA-256 hash chain",
+        "secret redaction",
+        "bounded folder walk",
+        "non-execution source risk flagging"
+      ],
+      "note": "Useful cross-platform correlation; no code copied."
+    },
+    {
+      "name": "NEXUS_CORE historical baseline",
+      "repository": "NexusCryptic/NEXUS_CORE",
+      "branch": "main",
+      "commit_sha": "7ed522bf1aa915ff873844569703fd1b8111a1c9",
+      "source": {
+        "path": "README.md",
+        "blob_sha": "ccbefa228bfd86a301a09136a9b4ae68145609f6"
+      },
+      "tests": {
+        "observed": "none in 10-file tree"
+      },
+      "license": {
+        "spdx": "UNKNOWN",
+        "license_file": "not found",
+        "full_text_inspected": false
+      },
+      "maintenance": {
+        "last_commit": "2025-07-16T08:20:21Z",
+        "status": "stale relative to active project"
+      },
+      "oracle_score": 32,
+      "route": "HUMAN_REVIEW",
+      "evidence_state": "BLOCKED",
+      "adoption_state": "BLOCKED_UNKNOWN_LICENSE"
+    },
+    {
+      "name": "Open Policy Agent",
+      "repository": "open-policy-agent/opa",
+      "branch": "main",
+      "commit_sha": "58d46831e4c419a710ae729756e84f5a0706e1a1",
+      "source": {
+        "path": "v1/ast/compile.go",
+        "blob_sha": "aa8763cf1722d5dee4de3c52b2cc7a9e2929e87a"
+      },
+      "test": {
+        "path": "ast/compile_test.go",
+        "blob_sha": "356084334203312490a92c5aa0331b5fbcfb487d"
+      },
+      "license": {
+        "spdx": "Apache-2.0",
+        "path": "LICENSE",
+        "blob_sha": "8f71f43fee3f78649d238238cbde51e6d7055c82"
+      },
+      "dependencies": {
+        "manifest": "go.mod",
+        "blob_sha": "fb975fb31649d21d9f179a47203079ea62534fbd",
+        "go": "1.26"
+      },
+      "security": {
+        "advisory": "GHSA-g2pf-6v5v-qcc8",
+        "severity": "HIGH",
+        "affected": "<=1.21.2",
+        "patched": "1.21.3",
+        "mitigation": "require explicit bundle keyid and patched release"
+      },
+      "oracle_score": 83,
+      "route": "HUMAN_REVIEW",
+      "evidence_state": "BLOCKED",
+      "adoption_state": "BLOCKED_SECURITY_REVIEW"
+    }
+  ],
+  "uploaded_correlations": [
+    {
+      "file": "gaia_adaptive_koopman_v1.py",
+      "file_id": "file_00000000f4c881f9bba425c48071d0d4",
+      "format": "text/x-python",
+      "access": "PARTIAL_OPENED",
+      "algorithm": "Extended Dynamic Mode Decomposition / Koopman operator estimation",
+      "dependencies": [
+        "numpy",
+        "scipy",
+        "threadpoolctl"
+      ],
+      "useful_patterns": [
+        "chronological train/validation/test split",
+        "finite-value checks",
+        "bounded-memory windows",
+        "input-window SHA-256",
+        "explicit BLAS thread limits"
+      ],
+      "next_review": "finish reading remaining source lines and inspect test/verification outputs"
+    },
+    {
+      "file": "living_system_preprint.tex",
+      "file_id": "file_00000000a23881f99d4394ddf62c5858",
+      "format": "text/x-tex",
+      "access": "PARTIAL_OPENED",
+      "algorithms": [
+        "six-factor spin tensor products",
+        "radical field extension degree",
+        "Hamiltonian/symplectic invariants",
+        "measured-state hash chain",
+        "HMAC domain separation"
+      ],
+      "evidence_note": "The manuscript explicitly conditions cryptographic and hardware-attestation claims on assumptions; symbolic proof does not establish physical hardware measurement or legal ownership."
+    },
+    {
+      "file": "GAIA_NEXUS_SOVEREIGN_MOBILE_AI_FACTORY_MASTER_v1(3).docx",
+      "file_id": "file_00000000523081f9a1dd202c88a82e60",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "access": "PARTIAL_OPENED",
+      "correlations": [
+        "A15 edge controller",
+        "HyperTerminal Polyglot",
+        "GAIA Memory Fabric",
+        "ZENITH ledger",
+        "DualAI factory",
+        "Golden Army Forge"
+      ],
+      "note": "Document not fully assessed."
+    },
+    {
+      "file": "GAIA Memory(1).txt",
+      "file_id": "file-inline-libfile_531d51e4d0a48191a0d74afbb3ce0c1f",
+      "format": "text/plain",
+      "access": "FULLY_OPENED",
+      "patterns": [
+        "provider sessions remain independent",
+        "owner-vault memory requires explicit sign-in",
+        "local read-back does not prove external sync",
+        "node credentials are scoped and revocable",
+        "no automatic provider harvesting"
+      ]
+    },
+    {
+      "file": "TDOC-v5-SOURCE-REGISTER.md",
+      "file_id": "file_00000000636881f9a0637438877758e6",
+      "format": "text/markdown",
+      "access": "READ_ATTEMPT_FAILED",
+      "note": "Files read returned a failure; no content inference made."
+    }
+  ],
+  "discovery_limits": {
+    "github_code_search": "Targeted code-search requests did not return indexed matches; selected repository trees and exact file reads were used instead.",
+    "uploaded_corpus": {
+      "library_items": 2164,
+      "pages": 11,
+      "broad_keyword_matches": 1197,
+      "semantic_search_hits": 90,
+      "unique_search_records": 59,
+      "previous_manifest_unique_records": 148,
+      "user_referenced_count": 89,
+      "exact_89_set_confirmed": false,
+      "content_hashes_computed": 0
+    },
+    "note": "The broad keyword match count includes path-based matches and is not a verified relevance count. Exact content fingerprints were unavailable."
+  },
+  "engineering": {
+    "added_files": [
+      "GOLDEN_ATLAS_FORGE/src/tree_sitter_adapter.py",
+      "GOLDEN_ATLAS_FORGE/tests/test_tree_sitter_adapter.py",
+      "GOLDEN_ATLAS_FORGE/docs/TREE_SITTER_ADAPTER_CONTRACT.md"
+    ],
+    "modified_files": [
+      "GOLDEN_ATLAS_FORGE/tests/test_golden_atlas.py"
+    ],
+    "behavior": "Non-executing snapshot adapter validates source digest, worker receipt binding, node/depth/byte/resource limits, and explicit truncation. Worker isolation claims remain UNKNOWN.",
+    "external_imports": 0,
+    "package_installs": 0,
+    "merge": false,
+    "deployment": false
+  },
+  "prior_external_review": "See GOLDEN_ATLAS_FORGE/reports/oracle-review-2026-11-28.md for prior LangGraph and Temporal pins/advisory notes; those candidates were not re-pinned in this cycle."
+}
