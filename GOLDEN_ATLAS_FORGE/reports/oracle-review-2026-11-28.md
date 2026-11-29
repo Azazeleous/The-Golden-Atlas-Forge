@@ -67,3 +67,8 @@ Build an original Tree-sitter adapter interface behind the existing non-executin
 ## SS footer
 The Architect / Nexus / Cryptic News LLC / Project: The Nexus Generation: GaiaSSoul
 SERIES: The Nexus of Gaia / ID: 137451921129154222|040592|433855274
+
+
+## Public-report privacy note
+
+Private repository identifiers and links have been redacted from this historical public report. Access counts and source-adoption restrictions remain; private repositories are not source-license evidence.
