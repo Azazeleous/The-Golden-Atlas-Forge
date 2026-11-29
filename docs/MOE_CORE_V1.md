@@ -27,7 +27,7 @@ The package does not claim that an expert is a running model merely because it i
     Execution authorization check <----------+
        |
        v
-    BoundedScheduler --> selected adapters --> evidence hash
+    BoundedScheduler --> selected adapters --> verifier gate
        |                                      |
        +--------------------------------------v
                                      SOV-EXECUTION-RECEIPT-1.0
@@ -37,7 +37,7 @@ Authorization is checked before routing and checked again before execution. A pr
 
 ## Contracts
 
-- `SOV-MOE-TASK-1.0`: represented by the immutable `TaskEnvelope` contract.
+- `SOV-MOE-TASK-1.0`: represented by the frozen `TaskEnvelope` contract with a read-only payload mapping.
 - `SOV-MOE-PROPOSAL-1.0`: selected expert IDs, deterministic route ID, scores, K, and optional mandatory verifier.
 - `SOV-EXECUTION-RECEIPT-1.0`: status, results/errors, evidence digest, previous receipt digest, and receipt digest.
 
@@ -49,6 +49,8 @@ The proposal contract is deliberately distinct from the execution receipt. An au
 - Experts are eligible only when enabled and when their declared capabilities cover every required task capability.
 - Ranking uses declared priority, reliability, estimated latency, and estimated cost. Equal scores break by stable expert ID.
 - Tasks requiring verification must include a registered verifier in the proposal. The verifier may be added in addition to K.
+- The scheduler runs the verifier after the other selected experts and passes it their structured outputs under `payload["expert_results"]`.
+- A verifier must return a mapping with `verified: true`. A missing, false, or failed verification produces a `rejected` receipt rather than a successful completion.
 - This is deterministic policy routing, not learned gating. The learned neural gate is a separate subsystem.
 
 ## Neural cortex
@@ -85,13 +87,14 @@ The registry can represent the planned Animus stages as capabilities and expert 
 
 The sequence and stage-specific policies belong to the orchestrator layer. In particular, CONSENSUS may summarize disagreement but must not replace formal verification or determine truth by majority vote.
 
-## Run tests
+## Run tests and example
 
 From the repository root:
 
     python -m unittest discover -s tests -v
+    python examples/moe_core_demo.py
 
-Install `requirements-moe.txt` only when using the optional PyTorch neural router.
+Install `requirements-moe.txt` only when using the optional PyTorch neural router. The CI workflow has separate standard-library and CPU-PyTorch jobs.
 
 ## Current limitations
 
