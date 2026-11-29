@@ -43,6 +43,14 @@ Potential use is dependency/environment intelligence: package metadata inventory
 
 This adapter is an original integration contract, not a claim that omnipkg currently emits this schema. A separately reviewed exporter would be required before connecting real omnipkg output.
 
+## Additional release, provenance and security evidence (2026-11-29)
+- PyPI latest inspected release is 3.4.1, published 2026-06-09. Its source distribution SHA-256 is `9b51d447078e3d547ebe340a3458dc4ed8b79b84d78fbf5a64b9320e94549245`; PyPI reports Trusted Publishing and a GitHub Actions attestation tied to publishing commit `6f80cd9febfc47aaccd59bd29ebbefad2332858a`. PyPI flags a change of provenance relative to the prior release. Current GitHub main is pinned separately at `2ec359fa5ac7e3fc0ea121e0d1abd94117417362` (2026-06-11). Do not treat the release attestation as proof that the current branch head is byte-identical to the published artifact.
+- Additional pinned files: `COMMERCIAL_LICENSE.md` blob `00ea49911a334a6e4980b1abaf81bbff29710b67`; `SECURITY.md` blob `4c329875016919d5387cf4f80a84216426795552`; `requirements.txt` blob `d2b34b4e082b0773db20f4ebcfd4a39f2789b002`; `CHANGELOG.md` blob `6e291953119c89d7829484e0d2fb16ce63eb7c34`.
+- `COMMERCIAL_LICENSE.md` confirms a separate commercial license path; no commercial terms or permission have been granted to this project. The source LICENSE, package SPDX expression and PyPI license metadata still need rights-holder clarification.
+- `SECURITY.md` itself discloses legacy dependency exposure: aiohttp 3.8.6 on Python 3.7 has 20 unpatched CVEs, aiohttp 3.10.11 on Python 3.8 has 9 unpatched CVEs, and Authlib CVE status for Python 3.7/3.8 is unknown. Current `requirements.txt` resolves newer dependencies for the current interpreter path, but the project advertises Python 3.7–3.15 support; legacy branches remain an integration risk. A separate complete advisory scan was not completed.
+- `CHANGELOG.md` describes the 3.4.1 IPC telemetry, shared-memory transport and multi-package swap changes. README documents a persistent daemon, interpreter/package switching and atomic directory swaps. These are powerful capabilities but conflict with the Forge's default no-mutation/no-execution boundary unless a separately supervised, explicitly authorized execution environment is designed.
+- Updated Oracle prioritization: 64/100, HUMAN_REVIEW. The score is not an adoption decision.
+
 ## Decision
 - External source-code adoption: BLOCKED.
 - External package installation: BLOCKED.
