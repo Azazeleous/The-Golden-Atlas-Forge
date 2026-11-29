@@ -11,7 +11,7 @@ from enum import Enum
 from hashlib import sha256
 import json
 import re
-from typing import Iterable
+from typing import Iterable, Protocol
 
 
 class Route(str, Enum):
@@ -29,10 +29,51 @@ class EvidenceState(str, Enum):
     UNKNOWN = "UNKNOWN"
 
 
+class EvidenceLevel(str, Enum):
+    L0_CONCEPT = "L0_CONCEPT"
+    L1_SOURCE = "L1_SOURCE"
+    L2_EXECUTABLE = "L2_EXECUTABLE"
+    L3_INTEGRATED = "L3_INTEGRATED"
+    L4_RELEASE = "L4_RELEASE"
+    L5_DISTRIBUTED = "L5_DISTRIBUTED"
+
+
 class ApprovalState(str, Enum):
     PENDING = "PENDING"
     APPROVED = "APPROVED"
     REJECTED = "REJECTED"
+
+
+class LedgerSink(Protocol):
+    def append(
+        self,
+        event_type: str,
+        payload: dict,
+        *,
+        evidence_state: str = "UNKNOWN",
+        evidence_level: str = "L0_CONCEPT",
+        approval_ref: str | None = None,
+        rollback_of: str | None = None,
+        rollback_note: str | None = None,
+    ) -> dict: ...
+
+
+def _record_ledger_event(
+    ledger: LedgerSink | None,
+    event_type: str,
+    payload: dict,
+    evidence_state: str,
+    evidence_level: str,
+    approval_ref: str | None = None,
+) -> None:
+    if ledger is not None:
+        ledger.append(
+            event_type,
+            payload,
+            evidence_state=evidence_state,
+            evidence_level=evidence_level,
+            approval_ref=approval_ref,
+        )
 
 
 @dataclass(frozen=True)
@@ -145,7 +186,7 @@ class OracleDecisionEngine:
 
     POLICY_VERSION = "golden-atlas-v1.1"
 
-    def decide(self, candidate: Candidate) -> Decision:
+    def decide(self, candidate: Candidate, *, ledger: LedgerSink | None = None) -> Decision:
         candidate.validate()
         score = sum((
             candidate.relevance, candidate.maintenance,
@@ -182,7 +223,21 @@ class OracleDecisionEngine:
         fingerprint = sha256(json.dumps(
             fingerprint_input, sort_keys=True, separators=(",", ":")
         ).encode("utf-8")).hexdigest()
-        return Decision(route, score, tuple(reasons), fingerprint)
+        decision = Decision(route, score, tuple(reasons), fingerprint)
+        _record_ledger_event(
+            ledger,
+            "oracle.decision",
+            {
+                "candidate": candidate.name,
+                "score": score,
+                "route": route.value,
+                "fingerprint": fingerprint,
+                "policy_version": self.POLICY_VERSION,
+            },
+            EvidenceState.INFERRED.value,
+            EvidenceLevel.L1_SOURCE.value,
+        )
+        return decision
 
 
 @dataclass
@@ -194,26 +249,52 @@ class PatchProposal:
     state: ApprovalState = ApprovalState.PENDING
     approval: HumanApproval | None = None
 
-    def approve(self, approval: HumanApproval) -> None:
+    def approve(self, approval: HumanApproval, *, ledger: LedgerSink | None = None) -> None:
         if self.state is not ApprovalState.PENDING:
             raise ValueError("proposal is no longer pending")
         if self.route is Route.REJECT:
             raise ValueError("a rejected candidate cannot be approved")
         if not approval.is_complete():
             raise ValueError("human approval requires approver, evidence reference and timestamp")
+        _record_ledger_event(
+            ledger,
+            "proposal.approved",
+            {
+                "proposal_id": self.proposal_id,
+                "decision_fingerprint": self.decision_fingerprint,
+                "approver": approval.approver,
+                "approved_at": approval.approved_at,
+            },
+            EvidenceState.VERIFIED.value,
+            EvidenceLevel.L0_CONCEPT.value,
+            approval_ref=approval.evidence_ref,
+        )
         self.approval = approval
         self.state = ApprovalState.APPROVED
 
-    def reject(self, approval: HumanApproval) -> None:
+    def reject(self, approval: HumanApproval, *, ledger: LedgerSink | None = None) -> None:
         if self.state is not ApprovalState.PENDING:
             raise ValueError("proposal is no longer pending")
         if not approval.is_complete():
             raise ValueError("human rejection requires approver, evidence reference and timestamp")
+        _record_ledger_event(
+            ledger,
+            "proposal.rejected",
+            {
+                "proposal_id": self.proposal_id,
+                "decision_fingerprint": self.decision_fingerprint,
+                "approver": approval.approver,
+                "rejected_at": approval.approved_at,
+            },
+            EvidenceState.VERIFIED.value,
+            EvidenceLevel.L0_CONCEPT.value,
+            approval_ref=approval.evidence_ref,
+        )
         self.approval = approval
         self.state = ApprovalState.REJECTED
 
 
-def create_proposal(decision: Decision, summary: str) -> PatchProposal:
+def create_proposal(decision: Decision, summary: str, *, ledger: LedgerSink | None = None) -> PatchProposal:
     """Create a review record. It is always PENDING; no route auto-approves it."""
     normalized = summary.strip()
     if not normalized:
@@ -221,12 +302,25 @@ def create_proposal(decision: Decision, summary: str) -> PatchProposal:
     proposal_id = sha256(
         (decision.fingerprint + "\0" + normalized).encode("utf-8")
     ).hexdigest()[:24]
-    return PatchProposal(
+    proposal = PatchProposal(
         proposal_id=proposal_id,
         decision_fingerprint=decision.fingerprint,
         summary=normalized,
         route=decision.route,
     )
+    _record_ledger_event(
+        ledger,
+        "proposal.created",
+        {
+            "proposal_id": proposal.proposal_id,
+            "decision_fingerprint": proposal.decision_fingerprint,
+            "route": proposal.route.value,
+            "summary": proposal.summary,
+        },
+        EvidenceState.PROPOSED.value,
+        EvidenceLevel.L0_CONCEPT.value,
+    )
+    return proposal
 
 
 @dataclass
@@ -272,12 +366,46 @@ class StrangeLoop:
     def __init__(self, state: BoundedState | None = None):
         self.state = state or BoundedState()
 
-    def run(self, observations: Iterable[str]) -> list[str]:
+    def run(self, observations: Iterable[str], *, ledger: LedgerSink | None = None) -> list[str]:
         for item in observations:
-            self.state.enqueue(item, depth=0)
+            accepted = self.state.enqueue(item, depth=0)
+            _record_ledger_event(
+                ledger,
+                "oracle.observation.queued" if accepted else "oracle.observation.rejected",
+                {
+                    "payload_sha256": sha256(item.encode("utf-8")).hexdigest(),
+                    "accepted": accepted,
+                    "queue_size": len(self.state.queue),
+                },
+                EvidenceState.INFERRED.value if accepted else EvidenceState.BLOCKED.value,
+                EvidenceLevel.L1_SOURCE.value,
+            )
         processed: list[str] = []
         while self.state.queue and self.state.next_cycle():
-            processed.append(self.state.queue.pop(0))
+            item = self.state.queue.pop(0)
+            processed.append(item)
+            _record_ledger_event(
+                ledger,
+                "oracle.observation.processed",
+                {
+                    "payload_sha256": sha256(item.encode("utf-8")).hexdigest(),
+                    "cycle": self.state.cycles,
+                },
+                EvidenceState.INFERRED.value,
+                EvidenceLevel.L2_EXECUTABLE.value,
+            )
         if self.state.queue and self.state.stop_reason is None:
             self.state.stop_reason = "queue remains after cycle budget"
+        _record_ledger_event(
+            ledger,
+            "oracle.cycle.completed",
+            {
+                "processed_count": len(processed),
+                "cycle_count": self.state.cycles,
+                "queue_remaining": len(self.state.queue),
+                "stop_reason": self.state.stop_reason,
+            },
+            EvidenceState.VERIFIED.value,
+            EvidenceLevel.L2_EXECUTABLE.value,
+        )
         return processed
