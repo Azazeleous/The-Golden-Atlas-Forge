@@ -53,7 +53,7 @@ class ProvenanceLedgerTests(unittest.TestCase):
         path = self.root / "ledger.jsonl"
         record = json.loads(path.read_text("utf-8"))
         record["payload"]["name"] = "altered"
-        path.write_text(json.dumps(record, separators=(",", ":")) + "\n", encoding="utf-8")
+        path.write_bytes(canonical_json_bytes(record) + b"\n")
         with self.assertRaisesRegex(ValueError, "record hash mismatch"):
             self.ledger.verify()
 
