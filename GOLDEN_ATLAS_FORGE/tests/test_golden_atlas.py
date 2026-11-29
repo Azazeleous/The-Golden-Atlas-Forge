@@ -75,7 +75,7 @@ class OracleTests(unittest.TestCase):
         self.assertEqual(proposal.state, ApprovalState.PENDING)
         with self.assertRaises(ValueError):
             proposal.approve(HumanApproval("", "", ""))
-        approval = HumanApproval("reviewer", "human-review-record-001", "2026-11-28T14:00:00Z")
+        approval = HumanApproval("reviewer", "human-review-record-001", "2026-11-29T09:14:33Z")
         proposal.approve(approval)
         self.assertEqual(proposal.state, ApprovalState.APPROVED)
         self.assertEqual(proposal.approval, approval)
@@ -90,15 +90,15 @@ class OracleTests(unittest.TestCase):
         source = SourceProvenance(
             repository="tree-sitter/tree-sitter",
             branch="master",
-            commit_sha="6b2178659900dc1cc9ad3368ad199c0f6653413c",
+            commit_sha="c5dcc34221b206b3028d072eacff5fd149c3d81d",
             path="lib/src/parser.c",
             blob_sha="4e9a587db4f8265997ead561108dd9c294823595",
             retrieved_at="2026-11-28T14:00:00Z",
             license_spdx="MIT",
-            license_evidence_url="https://github.com/tree-sitter/tree-sitter/blob/6b2178659900dc1cc9ad3368ad199c0f6653413c/LICENSE",
+            license_evidence_url="https://github.com/tree-sitter/tree-sitter/blob/c5dcc34221b206b3028d072eacff5fd149c3d81d/LICENSE",
             license_text_verified=True,
             license_compatible=True,
-            dependencies=("Rust 1.92 workspace dependencies",),
+            dependencies=("Rust 1.92 workspace; Cargo.lock pinned dependency set",),
             dependency_evidence=("Cargo.toml@88739c69c56473950e03a3e0a5941e343b58d104",),
             security_evidence=(
                 "https://github.com/tree-sitter/tree-sitter/security",
