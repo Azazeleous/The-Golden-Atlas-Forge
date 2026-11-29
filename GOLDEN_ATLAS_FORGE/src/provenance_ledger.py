@@ -28,10 +28,10 @@ EVIDENCE_LEVELS = {
     "L0_CONCEPT", "L1_SOURCE", "L2_EXECUTABLE",
     "L3_INTEGRATED", "L4_RELEASE", "L5_DISTRIBUTED",
 }
-DOMAIN_RECORD = b"GAIA/GOLDEN-ATLAS/LEDGER-RECORD/v1\\0"
-DOMAIN_LEAF = b"GAIA/GOLDEN-ATLAS/MERKLE-LEAF/v1\\0"
-DOMAIN_NODE = b"GAIA/GOLDEN-ATLAS/MERKLE-NODE/v1\\0"
-DOMAIN_EMPTY = b"GAIA/GOLDEN-ATLAS/MERKLE-EMPTY/v1\\0"
+DOMAIN_RECORD = b"GAIA/GOLDEN-ATLAS/LEDGER-RECORD/v1\0"
+DOMAIN_LEAF = b"GAIA/GOLDEN-ATLAS/MERKLE-LEAF/v1\0"
+DOMAIN_NODE = b"GAIA/GOLDEN-ATLAS/MERKLE-NODE/v1\0"
+DOMAIN_EMPTY = b"GAIA/GOLDEN-ATLAS/MERKLE-EMPTY/v1\0"
 
 RECORD_KEYS = {
     "sequence", "recorded_at", "event_type", "payload",
@@ -147,7 +147,7 @@ class ProvenanceLedger:
         if not self.ledger_path.exists():
             return []
         raw = self.ledger_path.read_bytes()
-        if raw and not raw.endswith(b"\\n"):
+        if raw and not raw.endswith(b"\n"):
             raise ValueError("ledger ends with an incomplete record")
         records = []
         for line_number, line in enumerate(raw.splitlines(), start=1):
@@ -276,7 +276,7 @@ class ProvenanceLedger:
                 **core,
                 "record_hash": _hash(DOMAIN_RECORD, canonical_json_bytes(core)),
             }
-            encoded = canonical_json_bytes(record) + b"\\n"
+            encoded = canonical_json_bytes(record) + b"\n"
             if len(encoded) > self.max_record_bytes:
                 raise ValueError("record exceeds configured byte limit")
             self.ledger_path.parent.mkdir(parents=True, exist_ok=True)
@@ -329,7 +329,7 @@ class ProvenanceLedger:
                 "merkle_root": summary["merkle_root"],
                 "checkpoint_status": "LOCAL_UNANCHORED",
             }
-            self._atomic_write(self.checkpoint_path, canonical_json_bytes(checkpoint) + b"\\n")
+            self._atomic_write(self.checkpoint_path, canonical_json_bytes(checkpoint) + b"\n")
             return checkpoint
 
     def verify(self) -> dict[str, Any]:
