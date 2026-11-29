@@ -99,6 +99,15 @@ Retrieval time: 2026-11-29T19:14:00Z. Azazeleous connection has pull-only access
 - The existing hourly workflow already runs `compileall` and unittest discovery before scheduled discovery; the new test is included by its existing test discovery command.
 - No human approval is recorded. Adapter status remains PROPOSED; third-party adoption remains BLOCKED.
 
+
+
+### omnipkg release provenance and security follow-up
+- Latest inspected PyPI release: 3.4.1, published 2026-06-09. PyPI Trusted Publishing attestation references GitHub Actions publishing commit `6f80cd9febfc47aaccd59bd29ebbefad2332858a` and source-distribution SHA-256 `9b51d447078e3d547ebe340a3458dc4ed8b79b84d78fbf5a64b9320e94549245`. PyPI flags a change of provenance from the previous release. Current GitHub main is separately pinned at `2ec359fa5ac7e3fc0ea121e0d1abd94117417362`; do not conflate branch-head evidence with the published artifact.
+- Additional files inspected: COMMERCIAL_LICENSE.md blob `00ea49911a334a6e4980b1abaf81bbff29710b67`; SECURITY.md blob `4c329875016919d5387cf4f80a84216426795552`; requirements.txt blob `d2b34b4e082b0773db20f4ebcfd4a39f2789b002`; CHANGELOG.md blob `6e291953119c89d7829484e0d2fb16ce63eb7c34`.
+- SECURITY.md discloses 20 unpatched aiohttp CVEs on Python 3.7 (aiohttp 3.8.6), 9 on Python 3.8 (aiohttp 3.10.11), and unknown Authlib CVE status for Python 3.7/3.8. Current lockfile versions differ by interpreter marker, but legacy support branches remain a risk. Complete advisory scan remains UNKNOWN.
+- COMMERCIAL_LICENSE.md describes a separate commercial license path; no such license is granted. README describes a daemon, concurrent workers, package/interpreter switching and atomic directory swaps. This is not safe to wire into the Forge's normal execution path without a separately authorized, isolated runner.
+- Revised Oracle score: 64/100; HUMAN_REVIEW. External package install/source import remain BLOCKED.
+
 ## SS footer
 The Architect / Nexus / Cryptic News LLC / Project: The Nexus Generation: GaiaSSoul
 SERIES: The Nexus of Gaia / ID: 137451921129154222|040592|433855274
