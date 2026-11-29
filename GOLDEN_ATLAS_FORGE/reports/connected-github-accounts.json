@@ -9,9 +9,9 @@
       "profile": {
         "id": "238898575",
         "name": null,
-        "email": "crypticmetaverse@gmail.com",
+        "email": null,
         "nickname": "crypticmetaverse",
-        "picture": "https://avatars.githubusercontent.com/u/238898575?v=4",
+        "picture": null,
         "workspace_id": null,
         "workspace_name": null,
         "workspace_picture": null
@@ -45,10 +45,10 @@
       "connected_identity": "Machackabook",
       "profile": {
         "id": "219579651",
-        "name": "machackabook yakitoshibamoto",
-        "email": "Machackabook@gmail.com",
+        "name": null,
+        "email": null,
         "nickname": "machackabook",
-        "picture": "https://avatars.githubusercontent.com/u/219579651?v=4",
+        "picture": null,
         "workspace_id": null,
         "workspace_name": null,
         "workspace_picture": null
@@ -1373,9 +1373,9 @@
       "profile": {
         "id": "263797083",
         "name": null,
-        "email": "azazelthearchitectofgaia@outlook.com",
+        "email": null,
         "nickname": "Azazeleous",
-        "picture": "https://avatars.githubusercontent.com/u/263797083?v=4",
+        "picture": null,
         "workspace_id": null,
         "workspace_name": null,
         "workspace_picture": null
@@ -1654,5 +1654,12 @@
     },
     "policy": "Only this identity is used for writes in this cycle."
   },
-  "policy_note": "Account ownership and API permissions are provenance metadata only; they do not establish source license, correctness or approval. Machackabook and Crypticmetaverse were used read-only."
+  "policy_note": "Account ownership and API permissions are provenance metadata only; they do not establish source license, correctness or approval. Machackabook and Crypticmetaverse were used read-only.",
+  "privacy_redaction": {
+    "applied_at": "2026-11-29T16:02:24.302Z",
+    "profile_email_fields_redacted": 3,
+    "private_repository_names_redacted": 0,
+    "private_repository_permission_objects_redacted": 0,
+    "policy": "Public-safe inventory: private repository identifiers and private-repository permission details are withheld; per-identity counts and visibility are retained."
+  }
 }
