@@ -56,10 +56,19 @@ class RouteProposal:
     def __post_init__(self) -> None:
         if self.contract != "SOV-MOE-PROPOSAL-1.0":
             raise ValueError("unsupported proposal contract")
-        if not self.selected_experts:
+        selected = tuple(self.selected_experts)
+        if not self.task_id.strip() or not self.route_id.strip():
+            raise ValueError("proposal task_id and route_id must be non-empty")
+        if self.k not in (1, 2, 3):
+            raise ValueError("proposal K must be 1, 2, or 3")
+        if not selected:
             raise ValueError("proposal must select at least one expert")
-        if len(set(self.selected_experts)) != len(self.selected_experts):
+        if len(set(selected)) != len(selected):
             raise ValueError("proposal contains duplicate experts")
+        if self.verifier_expert is not None and self.verifier_expert not in selected:
+            raise ValueError("proposal verifier must be selected")
+        object.__setattr__(self, "selected_experts", selected)
+        object.__setattr__(self, "scores", tuple(self.scores))
 
 
 @dataclass(frozen=True)
