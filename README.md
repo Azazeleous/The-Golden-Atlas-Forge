@@ -8,8 +8,8 @@ The first executable Mixture-of-Experts core lives in `moe_core/`.
 
 - Capability-based expert registry.
 - Deterministic system-level routing with risk-based K=1/2/3.
-- Mandatory verifier inclusion for tasks that request verification.
-- Explicit adapter boundary for local engines and model providers.
+- Mandatory verifier inclusion; the verifier runs last and checks preceding expert evidence.
+- Explicit adapter boundary for local engines and external model-provider interfaces.
 - Bounded worker scheduler with independent execution authorization.
 - SHA-256 evidence digests and a hash-chained JSONL receipt ledger.
 - Optional PyTorch sparse token router: 8 experts, top-2 by default.
@@ -19,17 +19,19 @@ The first executable Mixture-of-Experts core lives in `moe_core/`.
 
 - [MoE Core implementation guide](docs/MOE_CORE_V1.md)
 - [MoE package](moe_core/)
-- [Core tests](tests/test_moe_core.py)
+- [Core and neural tests](tests/test_moe_core.py)
+- [Runnable local integration example](examples/moe_core_demo.py)
 
-Run the standard-library test suite from the repository root:
+Run from the repository root:
 
     python -m unittest discover -s tests -v
+    python examples/moe_core_demo.py
 
 The neural router is optional. Install `requirements-moe.txt` when PyTorch functionality is required.
 
 ## Safety and execution boundaries
 
-A route proposal is not an execution permit. Authorization is checked before routing and rechecked before execution. The scheduler has bounded capacity and rejects overflow. Model outputs and consensus votes do not replace deterministic verification.
+A route proposal is not an execution permit. Authorization is checked before routing and rechecked before execution. The scheduler has bounded capacity and rejects overflow. A required verifier runs after the other selected experts and must affirm its check before the receipt can be marked completed. Model outputs and consensus votes do not replace deterministic verification.
 
 The MoE package does not autonomously update model weights, promote checkpoints, mutate memory, or execute arbitrary generated code. Provider credentials and external API calls must be configured at the deployment boundary.
 
