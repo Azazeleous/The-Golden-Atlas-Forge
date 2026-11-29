@@ -25,7 +25,15 @@ def add_independent(task: TaskEnvelope) -> dict[str, object]:
 def verify_arithmetic(task: TaskEnvelope) -> dict[str, object]:
     left, right = int(task.payload["left"]), int(task.payload["right"])
     expected = left + right
-    return {"verified_expression": f"{left}+{right}", "expected_value": expected}
+    previous = task.payload["expert_results"]
+    observed = [item["value"] for item in previous.values() if isinstance(item, dict) and "value" in item]
+    verified = bool(observed) and all(value == expected for value in observed)
+    return {
+        "verified": verified,
+        "verified_expression": f"{left}+{right}",
+        "expected_value": expected,
+        "observed_values": observed,
+    }
 
 
 def main() -> None:
@@ -52,7 +60,7 @@ def main() -> None:
 
     task = TaskEnvelope(
         task_id="demo-add-001",
-        intent="Add two integers and include an independent verification result",
+        intent="Add two integers and independently verify both expert results",
         required_capabilities=("math",),
         payload={"left": 19, "right": 23},
         risk=TaskRisk.HIGH,
