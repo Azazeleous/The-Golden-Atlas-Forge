@@ -2,8 +2,9 @@
 
 from __future__ import annotations
 
-from dataclasses import asdict, dataclass, field
+from dataclasses import asdict, dataclass
 from enum import Enum
+from types import MappingProxyType
 from typing import Any, Mapping
 
 
@@ -19,20 +20,27 @@ class TaskEnvelope:
     intent: str
     required_capabilities: tuple[str, ...]
     payload: Mapping[str, Any]
+    contract: str = "SOV-MOE-TASK-1.0"
     risk: TaskRisk = TaskRisk.LOW
     authorization_proof: str = ""
     requested_k: int | None = None
     require_verifier: bool = False
 
     def __post_init__(self) -> None:
+        if self.contract != "SOV-MOE-TASK-1.0":
+            raise ValueError("unsupported task contract")
         if not self.task_id.strip():
             raise ValueError("task_id must be non-empty")
         if not self.intent.strip():
             raise ValueError("intent must be non-empty")
         if self.requested_k is not None and self.requested_k not in (1, 2, 3):
             raise ValueError("requested_k must be 1, 2, 3, or None")
-        if not all(item.strip() for item in self.required_capabilities):
+        capabilities = tuple(self.required_capabilities)
+        if not capabilities or not all(item.strip() for item in capabilities):
             raise ValueError("capabilities must be non-empty strings")
+        object.__setattr__(self, "required_capabilities", capabilities)
+        object.__setattr__(self, "payload", MappingProxyType(dict(self.payload)))
+        object.__setattr__(self, "risk", TaskRisk(self.risk))
 
 
 @dataclass(frozen=True)
