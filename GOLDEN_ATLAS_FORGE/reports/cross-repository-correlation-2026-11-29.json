@@ -1,6 +1,6 @@
 {
   "schema": "golden-atlas-cross-repository-correlation/v1.3.0",
-  "retrieved_at": "2026-11-29T09:14:33Z",
+  "retrieved_at": "2026-11-29T16:04:11.742Z",
   "write_target": {
     "identity": "Azazeleous",
     "repository": "Azazeleous/The-Golden-Atlas-Forge",
@@ -17,27 +17,17 @@
     }
   },
   "identity_inventory": {
-    "file": "GOLDEN_ATLAS_FORGE/reports/github-account-inventory-2026-11-29.json",
-    "pages_checked": 18,
-    "repository_records": 133,
-    "counts": {
-      "Azazeleous": {
-        "owner": 8,
-        "collaborator": 1,
-        "organization_member": 11
-      },
-      "Machackabook": {
-        "owner": 100,
-        "collaborator": 1,
-        "organization_member": 11
-      },
-      "Crypticmetaverse": {
-        "owner": 1,
-        "collaborator": 0,
-        "organization_member": 0
-      }
+    "unique_repositories_across_connected_identities": 120,
+    "public_repositories": 33,
+    "private_repositories": 87,
+    "per_identity": {
+      "Azazeleous": 19,
+      "Machackabook": 111,
+      "Crypticmetaverse": 1
     },
-    "note": "Counts are per identity and affiliation and overlap; account ownership and access are provenance metadata only."
+    "overlap_count": 11,
+    "private_identifiers_redacted": true,
+    "note": "Counts are deduplicated across connected identities; private repository names and paths are withheld in this public report."
   },
   "candidates": [
     {
@@ -95,32 +85,38 @@
     },
     {
       "name": "GAIA Atlas dependency planner",
-      "repository": "NexusCryptic/Gaia-The-Nexus-Generation",
+      "repository": "PRIVATE_REPOSITORY_REDACTED",
+      "visibility": "private",
+      "repository_redacted": true,
       "branch": "main",
       "commit_sha": "8c228de2ee458df2c7f7ac83ea1cd361944613ff",
       "source_files": [
         {
-          "path": "macro-studio/atlas/contracts.py",
-          "blob_sha": "7595d116a85ec23be971f1e7b4661197d18986ff"
+          "path": "PRIVATE_PATH_REDACTED",
+          "blob_sha": "7595d116a85ec23be971f1e7b4661197d18986ff",
+          "content_inspected": null
         },
         {
-          "path": "macro-studio/atlas/dependencies.py",
-          "blob_sha": "b4a755fda561a67d8dfe0b9e729073efcf2ede92"
+          "path": "PRIVATE_PATH_REDACTED",
+          "blob_sha": "b4a755fda561a67d8dfe0b9e729073efcf2ede92",
+          "content_inspected": null
         }
       ],
       "tests": [
         {
-          "path": "macro-studio/atlas/tests/test_atlas.py",
-          "blob_sha": "42acda9ef1853698598986d02a079b23dcb4ad6e"
+          "path": "PRIVATE_PATH_REDACTED",
+          "blob_sha": "42acda9ef1853698598986d02a079b23dcb4ad6e",
+          "content_inspected": null
         },
         {
-          "path": "macro-studio/atlas/tests/test_dependencies.py",
-          "blob_sha": "65afa6abed09351d8680809a8c82e09abea04cf3"
+          "path": "PRIVATE_PATH_REDACTED",
+          "blob_sha": "65afa6abed09351d8680809a8c82e09abea04cf3",
+          "content_inspected": null
         }
       ],
       "license": {
         "spdx": "MIT",
-        "path": "LICENSE",
+        "path": "PRIVATE_PATH_REDACTED",
         "blob_sha": "d692c1188c8925a2a50bddccead4c13f5205ccb8",
         "full_text_inspected": true
       },
@@ -346,11 +342,13 @@
     },
     {
       "name": "NEXUS_CORE historical baseline",
-      "repository": "NexusCryptic/NEXUS_CORE",
+      "repository": "PRIVATE_REPOSITORY_REDACTED",
+      "visibility": "private",
+      "repository_redacted": true,
       "branch": "main",
       "commit_sha": "7ed522bf1aa915ff873844569703fd1b8111a1c9",
       "source": {
-        "path": "README.md",
+        "path": "PRIVATE_PATH_REDACTED",
         "blob_sha": "ccbefa228bfd86a301a09136a9b4ae68145609f6"
       },
       "tests": {
@@ -507,5 +505,10 @@
     "merge": false,
     "deployment": false
   },
-  "prior_external_review": "See GOLDEN_ATLAS_FORGE/reports/oracle-review-2026-11-28.md for prior LangGraph and Temporal pins/advisory notes; those candidates were not re-pinned in this cycle."
+  "prior_external_review": "See GOLDEN_ATLAS_FORGE/reports/oracle-review-2026-11-28.md for prior LangGraph and Temporal pins/advisory notes; those candidates were not re-pinned in this cycle.",
+  "privacy_redaction": {
+    "applied_at": "2026-11-29T16:04:11.742Z",
+    "private_repository_names_redacted": 87,
+    "private_source_paths_redacted": true
+  }
 }
