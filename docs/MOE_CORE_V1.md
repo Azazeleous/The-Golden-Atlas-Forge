@@ -91,6 +91,7 @@ The sequence and stage-specific policies belong to the orchestrator layer. In pa
 
 From the repository root:
 
+    python -m pip install -e .
     python -m unittest discover -s tests -v
     python examples/moe_core_demo.py
 
