@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 
 from moe_core.adapters import FunctionAdapter
-from moe_core.contracts import TaskEnvelope, TaskRisk
+from moe_core.contracts import RouteProposal, TaskEnvelope, TaskRisk
 from moe_core.registry import ExpertRegistry, ExpertSpec
 from moe_core.router import DeterministicRouter, RoutingError
 from moe_core.scheduler import BoundedScheduler, ReceiptLedger, SchedulerFull
@@ -85,6 +85,18 @@ class ContractTests(unittest.TestCase):
         with self.assertRaises(TypeError):
             task.payload["expression"] = "changed"
 
+    def test_proposal_cannot_name_an_unselected_verifier(self):
+        with self.assertRaisesRegex(ValueError, "verifier must be selected"):
+            RouteProposal(
+                contract="SOV-MOE-PROPOSAL-1.0",
+                task_id="task-x",
+                route_id="route-x",
+                selected_experts=("expert-a",),
+                scores=(),
+                k=1,
+                verifier_expert="expert-b",
+            )
+
 
 class RouterTests(unittest.TestCase):
     def test_deterministic_top_k(self):
@@ -94,6 +106,12 @@ class RouterTests(unittest.TestCase):
         self.assertEqual(first.selected_experts, second.selected_experts)
         self.assertEqual(first.route_id, second.route_id)
         self.assertEqual(first.k, 2)
+
+    def test_risk_selects_k_one_two_or_three(self):
+        router = DeterministicRouter(make_registry(), authorize=lambda _: True)
+        self.assertEqual(router.propose(make_task("low", risk=TaskRisk.LOW)).k, 1)
+        self.assertEqual(router.propose(make_task("medium", risk=TaskRisk.MEDIUM)).k, 2)
+        self.assertEqual(router.propose(make_task("high", risk=TaskRisk.HIGH)).k, 3)
 
     def test_verifier_is_mandatory_and_separate_from_k(self):
         router = DeterministicRouter(make_registry(), authorize=lambda task: True)
