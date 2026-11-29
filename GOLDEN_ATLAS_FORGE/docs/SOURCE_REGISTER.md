@@ -83,11 +83,22 @@ Full commit/path/blob/dependency/test/CI evidence, uploaded-file correlations an
 - All source imports remain pending human approval.
 - Root source corpus unchanged.
 
+
+
+### omnipkg — dependency/environment intelligence candidate (2026-11-29)
+| Candidate | Pinned source | License evidence | Dependencies / tests | Oracle route | Decision |
+|---|---|---|---|---|---|
+| 1minds3t/omnipkg | main, commit `2ec359fa5ac7e3fc0ea121e0d1abd94117417362`; README blob `15e3f867e8b205f0a2dfefb0be609b2c3184b23a`; LICENSE blob `555a8614b150b79de13837b0c4d6bef5ef75dd7d`; pyproject blob `8bad17bd23e12b76f5b962de8a8201e2f3a396bd`; setup.py blob `af86eb04ebe9fdaa9a7c61d6c0a598b2a0766924`; dispatcher test blob `2209433d6fa60af77426d7e6eaa1529dbc0b93ca`; adoption workflow blob `75250cc7b983d4b923173e9ffce55294b817c72b` | LICENSE text says AGPL-3.0-or-later; pyproject says `AGPL-3.0-only OR LicenseRef-Proprietary`; classifier says AGPLv3+. **Ambiguous; rights-holder/SPDX clarification required.** | Broad Python runtime dependencies; setup.py builds/installs a C dispatcher; workflow installs packages and adopts interpreters. Tests/workflows inspected, not executed. | HUMAN_REVIEW | External source adoption and package installation BLOCKED; original read-only adapter PROPOSED. |
+
+Retrieval time: 2026-11-29T19:14:00Z. Azazeleous connection has pull-only access to 1minds3t/omnipkg (push=false); repository was read-only. The source is a Python runtime/environment manager, not a polyglot parser. Potential value is dependency metadata, compatibility and environment diagnostics. The original `src/omnipkg_adapter.py` does not import omnipkg or execute commands; it accepts a bounded read-only snapshot contract and inventories standard-library distribution metadata. This schema is an Atlas proposal and is not represented as an existing omnipkg export format. No third-party source was copied, no package was installed, and no remote tests were run.
+
+### Review artifacts added on the existing PR #1 branch
+- `src/omnipkg_adapter.py` — original read-only metadata adapter (commit `a34330a3457ee52ba9a54f71eac416f439b38a29`).
+- `tests/test_omnipkg_adapter.py` — deterministic contract tests (commit `8a0717606da40bc1ba87264eff880b4cb1448c99`).
+- `docs/OMNIPKG_ADAPTER_REVIEW.md` — pinned evidence, risks, decision and rollback (commit `a4213fb016ee47ddc7765048c8df40d7809f532a`).
+- The existing hourly workflow already runs `compileall` and unittest discovery before scheduled discovery; the new test is included by its existing test discovery command.
+- No human approval is recorded. Adapter status remains PROPOSED; third-party adoption remains BLOCKED.
+
 ## SS footer
 The Architect / Nexus / Cryptic News LLC / Project: The Nexus Generation: GaiaSSoul
 SERIES: The Nexus of Gaia / ID: 137451921129154222|040592|433855274
-
-
-## Public-report privacy note
-
-Private repository names, private source paths, and private-repository permission details are redacted from this public source register. Their existence and visibility are retained as aggregate provenance metadata. Exact private identifiers were used only during read-only review.
