@@ -6,7 +6,9 @@ import hashlib
 import json
 import os
 import threading
+from collections.abc import Mapping
 from concurrent.futures import Future, ThreadPoolExecutor
+from dataclasses import replace
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Callable
@@ -121,6 +123,8 @@ class BoundedScheduler:
                 raise RuntimeError("scheduler is closed")
         if proposal.task_id != task.task_id:
             raise ValueError("proposal/task identity mismatch")
+        if proposal.verifier_expert and proposal.verifier_expert not in proposal.selected_experts:
+            raise ValueError("proposal verifier must be one of the selected experts")
         if not self._capacity.acquire(blocking=False):
             raise SchedulerFull("bounded scheduler capacity exhausted")
         try:
@@ -135,20 +139,50 @@ class BoundedScheduler:
         started = datetime.now(timezone.utc).isoformat()
         results: dict[str, Any] = {}
         errors: dict[str, str] = {}
+        verification_failed = False
         try:
             # A route proposal is advisory. Fresh authorization is mandatory here.
             if not self.authorize_execution(task, proposal):
                 raise PermissionError("execution authorization denied")
-            for expert_id in proposal.selected_experts:
+
+            # Verifier always runs last so it can inspect the preceding expert outputs.
+            execution_order = [
+                expert_id for expert_id in proposal.selected_experts
+                if expert_id != proposal.verifier_expert
+            ]
+            if proposal.verifier_expert:
+                execution_order.append(proposal.verifier_expert)
+
+            for expert_id in execution_order:
                 expert = self.registry.get(expert_id)
+                is_verifier = expert_id == proposal.verifier_expert
                 if not expert.enabled:
                     errors[expert_id] = "expert disabled after proposal"
+                    verification_failed = verification_failed or is_verifier
                     continue
+
+                invocation_task = task
+                if is_verifier:
+                    verifier_payload = dict(task.payload)
+                    verifier_payload["expert_results"] = dict(results)
+                    invocation_task = replace(task, payload=verifier_payload)
+
                 try:
-                    results[expert_id] = expert.adapter.execute(task)
+                    value = expert.adapter.execute(invocation_task)
+                    results[expert_id] = value
+                    if is_verifier and (
+                        not isinstance(value, Mapping) or value.get("verified") is not True
+                    ):
+                        errors[expert_id] = "verifier must return a mapping with verified=true"
+                        verification_failed = True
                 except Exception as exc:
                     errors[expert_id] = f"{type(exc).__name__}: {exc}"
-            status = "completed" if not errors else ("partial" if results else "failed")
+                    verification_failed = verification_failed or is_verifier
+
+            if verification_failed:
+                status = "rejected"
+            else:
+                status = "completed" if not errors else ("partial" if results else "failed")
         except Exception as exc:
             status = "denied" if isinstance(exc, PermissionError) else "failed"
             errors["scheduler"] = f"{type(exc).__name__}: {exc}"
