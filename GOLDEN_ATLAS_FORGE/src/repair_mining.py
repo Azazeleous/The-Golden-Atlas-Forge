@@ -173,6 +173,8 @@ class RepairMiningOrchestrator:
         if snapshot is not None or worker_receipt is not None:
             if snapshot is None or worker_receipt is None or not job.artifact:
                 raise WorkflowError("Tree-sitter snapshot and worker receipt must be supplied together")
+            if job.artifact.get("language") not in SOURCE_LANGUAGES:
+                raise WorkflowError("Tree-sitter snapshots are accepted only for recognized source languages")
             # Tree-sitter evidence must bind to the exact extracted/source bytes.
             from types import SimpleNamespace
             artifact_obj = SimpleNamespace(**{
@@ -245,7 +247,7 @@ class RepairMiningOrchestrator:
         proposal = RepairProposal(
             proposal_id=proposal_id,
             artifact_id=job_id,
-            source_path=job.source_path,
+            source_path=job.artifact["source_path"],
             base_sha256=job.artifact["sha256"],
             proposed_sha256=candidate.sha256,
             patch_bytes=patch_bytes,
@@ -308,7 +310,9 @@ class RepairMiningOrchestrator:
                 stream.write(proposal.patch_bytes)
                 stream.flush()
                 os.fsync(stream.fileno())
-            os.replace(temporary, destination)
+            # Hard-link creation is atomic and fails if the destination already exists.
+            os.link(temporary, destination)
+            os.unlink(temporary)
         except Exception:
             try:
                 os.unlink(temporary)
