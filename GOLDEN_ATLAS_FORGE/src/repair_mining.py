@@ -10,6 +10,7 @@ from dataclasses import dataclass, field
 from hashlib import sha256
 from pathlib import Path, PurePosixPath
 from typing import Any, Callable, Mapping
+import os
 import tempfile
 
 from crypto_commitments import domain_hash, canonical_json_bytes
