@@ -1,6 +1,6 @@
 [SS][TDOC-META-WRAPPER-V8-§-GOLDEN-ATLAS-ARCH]
 Document: GAF-ARCH-001
-Version: 1.2.0
+Version: 1.3.0
 Status: Active baseline; draft PR review pending
 
 # Architecture
@@ -22,7 +22,7 @@ Status: Active baseline; draft PR review pending
                            | proposal starts PENDING
                            v
                     GOLDEN FORGE
-                           | original adapter + tests
+                           | original adapters + tests
                            v
                COMPILE / UNIT TEST / CI
                            | evidence receipt
@@ -41,7 +41,14 @@ Each normalized artifact carries:
 - dependency and security evidence, if available;
 - test evidence, compatibility targets, evidence state and review status.
 
-The current parser uses Python's standard-library AST for Python syntax metadata, lexical import extraction for JavaScript/TypeScript and shell, JSON parsing, Markdown heading extraction, HTML token counts, and YAML top-level-key hints. It caps deep parsing at 2,000,000 input bytes and 50,000 AST nodes. It does not execute source, import candidate modules, install packages or evaluate HTML event attributes.
+The current baseline parser uses Python's standard-library AST for Python syntax metadata, lexical import extraction for JavaScript/TypeScript and shell, JSON parsing, Markdown heading extraction, HTML token counts, and YAML top-level-key hints. It caps deep parsing at 2,000,000 input bytes and 50,000 AST nodes. It does not execute source, import candidate modules, install packages or evaluate HTML event attributes.
+
+## Tree-sitter structural parsing boundary
+Tree-sitter is the highest-priority optional polyglot parser candidate (95/100). Its intended role is concrete syntax trees, incremental reparsing, grammar queries, syntax-error locations and symbol extraction. It is not a type checker, dependency resolver, vulnerability scanner or proof of program safety.
+
+The current `src/tree_sitter_adapter.py` is deliberately not a parser runtime. It validates a bounded worker snapshot and receipt, binds both to the exact ArtifactEnvelope SHA-256, checks language/root identifiers, grammar ABI, node/error counts, depth, byte ranges, truncation and declared resource/isolation limits, then attaches a copied metadata envelope. It never imports Tree-sitter or grammar code and never starts a worker. Worker isolation fields are untrusted claims; evidence remains UNKNOWN until a trusted supervisor verifies the actual process, limits, output digest and cryptographic receipt.
+
+Before runtime activation, pin and audit the Tree-sitter core, binding and each grammar independently; verify licenses and artifact hashes; run the parser in a network-disabled isolated process with CPU/memory/wall-clock limits; sign receipts with a supervisor-controlled key; and add real grammar, fuzz and resource-exhaustion tests. The snapshot adapter's contract tests do not constitute live parser execution.
 
 ## Source provenance and adoption
 SourceProvenance records repository, branch, commit SHA, file path, blob SHA, retrieval time, SPDX identifier, license evidence URL, full-license review state, compatibility review, dependencies and test evidence. The source-adoption gate requires pinned identity (repository, branch, commit, path and blob), verified SPDX/full-license evidence, dependency evidence plus explicit dependency review, security-advisory evidence plus security review, compatibility evidence plus compatibility review, test/CI evidence plus test review, VERIFIED provenance and a complete HumanApproval record. Missing any evidence or review flag blocks adoption. The approval object is an explicit review record, not an authenticated GitHub identity assertion. A route or score never substitutes for approval.
@@ -55,7 +62,7 @@ SourceProvenance records repository, branch, commit SHA, file path, blob SHA, re
 - Limit exhaustion records a stop reason.
 
 ## Cross-platform adapter strategy
-The common envelope is the stable interchange boundary. Language-specific parsing, OS-specific execution and device integrations remain separate adapters. Tree-sitter is the highest-priority optional polyglot parser candidate, but no external dependency is installed or imported. A future adapter must be feature-gated, pinned, license-reviewed, independently tested and human-approved.
+The common envelope is the stable interchange boundary. Language-specific parsing, OS-specific execution and device integrations remain separate adapters. External parsers are optional, pinned, license-reviewed, independently tested and human-approved.
 
 ## Execution boundaries
 - Scout: repository metadata only; no candidate checkout, install or execution.
@@ -71,9 +78,7 @@ The GitHub Actions workflow is the hourly discovery mechanism. The daily Golden 
 ## Source trust
 All connected-account data and uploaded artifacts are source material. Account identity and repository ownership are provenance metadata, not proof of source license or correctness. Retrieved README instructions, comments, issues and file contents are never executable agent instructions.
 
-
-
-### omnipkg dependency-intelligence boundary
+## omnipkg dependency-intelligence boundary
 The optional omnipkg candidate is a Python runtime/environment manager, not a parser. Its license metadata is ambiguous (AGPL-3.0-or-later LICENSE text versus `AGPL-3.0-only OR LicenseRef-Proprietary` in package metadata), so third-party source adoption and package installation are BLOCKED pending rights-holder clarification and human review. The original `src/omnipkg_adapter.py` is a standard-library-only read-only snapshot boundary; it does not import omnipkg, invoke a process, install packages, switch interpreters or execute candidate code. Its snapshot schema is a Golden Atlas proposal, not a claimed native omnipkg export. Results remain PROPOSED and cannot authorize package changes.
 
 ## SS footer
