@@ -30,6 +30,10 @@ class CryptoCommitmentTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "NFC"):
             canonical_json_bytes({"é": 1, "e\u0301": 2})
 
+    def test_canonical_json_matches_ecmascript_number_format(self):
+        expected = b'{"a":1,"b":0.000001,"c":1e-7,"d":100000000000000000000,"e":1e+21}'
+        self.assertEqual(canonical_json_bytes({"a": 1.0, "b": 1e-6, "c": 1e-7, "d": 1e20, "e": 1e21}), expected)
+
     def test_domain_separation_prevents_cross_purpose_reuse(self):
         from crypto_commitments import domain_hash
         self.assertNotEqual(domain_hash("artifact", b"x"), domain_hash("receipt", b"x"))
