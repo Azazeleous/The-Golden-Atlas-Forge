@@ -36,11 +36,18 @@ def sha256_hex(data: bytes) -> str:
 
 
 def canonical_json_bytes(value: Any) -> bytes:
-    """Canonical UTF-8 JSON with NFC keys/strings and finite numeric values."""
+    """RFC-8785-style JSON serialization with NFC strings and safe numbers."""
     def normalize(item: Any) -> Any:
         if isinstance(item, str):
-            return unicodedata.normalize("NFC", item)
-        if item is None or isinstance(item, (bool, int)):
+            result = unicodedata.normalize("NFC", item)
+            if any(0xD800 <= ord(ch) <= 0xDFFF for ch in result):
+                raise ValueError("unpaired Unicode surrogates are forbidden")
+            return result
+        if item is None or isinstance(item, bool):
+            return item
+        if isinstance(item, int):
+            if abs(item) > 9_007_199_254_740_991:
+                raise ValueError("integers must be within the JavaScript safe-integer range")
             return item
         if isinstance(item, float):
             if not math.isfinite(item):
@@ -54,16 +61,58 @@ def canonical_json_bytes(value: Any) -> bytes:
                 if not isinstance(key, str):
                     raise TypeError("JSON object keys must be strings")
                 nkey = unicodedata.normalize("NFC", key)
+                if any(0xD800 <= ord(ch) <= 0xDFFF for ch in nkey):
+                    raise ValueError("unpaired Unicode surrogates are forbidden")
                 if nkey in out:
                     raise ValueError("duplicate keys after NFC normalization")
                 out[nkey] = normalize(val)
             return out
         raise TypeError(f"unsupported canonical JSON type: {type(item).__name__}")
 
-    return json.dumps(
-        normalize(value), ensure_ascii=False, sort_keys=True,
-        separators=(",", ":"), allow_nan=False,
-    ).encode("utf-8")
+    def number_text(number: int | float) -> str:
+        if isinstance(number, int):
+            return str(number)
+        if number == 0:
+            return "0"
+        raw = repr(number).lower()
+        if "e" not in raw:
+            return raw[:-2] if raw.endswith(".0") else raw
+        mantissa, exponent_text = raw.split("e", 1)
+        exponent = int(exponent_text)
+        if -6 <= exponent < 21:
+            sign = ""
+            if mantissa.startswith("-"):
+                sign, mantissa = "-", mantissa[1:]
+            whole, dot, fraction = mantissa.partition(".")
+            digits = whole + fraction
+            point = len(whole) + exponent
+            if point <= 0:
+                return sign + "0." + ("0" * (-point)) + digits
+            if point >= len(digits):
+                return sign + digits + ("0" * (point - len(digits)))
+            return sign + digits[:point] + "." + digits[point:]
+        mantissa = mantissa[:-2] if mantissa.endswith(".0") else mantissa
+        return mantissa + "e" + (f"+{exponent}" if exponent >= 0 else str(exponent))
+
+    def emit(item: Any) -> str:
+        if item is None:
+            return "null"
+        if item is True:
+            return "true"
+        if item is False:
+            return "false"
+        if isinstance(item, (int, float)):
+            return number_text(item)
+        if isinstance(item, str):
+            return json.dumps(item, ensure_ascii=False, separators=(",", ":"))
+        if isinstance(item, list):
+            return "[" + ",".join(emit(v) for v in item) + "]"
+        return "{" + ",".join(
+            json.dumps(key, ensure_ascii=False) + ":" + emit(item[key])
+            for key in sorted(item)
+        ) + "}"
+
+    return emit(normalize(value)).encode("utf-8")
 
 
 def domain_hash(tag: str, payload: bytes) -> bytes:
