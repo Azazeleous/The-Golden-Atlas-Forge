@@ -31,8 +31,10 @@ class CryptoCommitmentTests(unittest.TestCase):
             canonical_json_bytes({"é": 1, "e\u0301": 2})
 
     def test_canonical_json_matches_ecmascript_number_format(self):
-        expected = b'{"a":1,"b":0.000001,"c":1e-7,"d":100000000000000000000,"e":1e+21}'
-        self.assertEqual(canonical_json_bytes({"a": 1.0, "b": 1e-6, "c": 1e-7, "d": 1e20, "e": 1e21}), expected)
+        expected = b'{"a":1,"b":0.000001,"c":1e-7,"d":-2.5}'
+        self.assertEqual(canonical_json_bytes({"a": 1.0, "b": 1e-6, "c": 1e-7, "d": -2.5}), expected)
+        with self.assertRaisesRegex(ValueError, "safe-integer"):
+            canonical_json_bytes({"large": 1e20})
 
     def test_domain_separation_prevents_cross_purpose_reuse(self):
         from crypto_commitments import domain_hash
