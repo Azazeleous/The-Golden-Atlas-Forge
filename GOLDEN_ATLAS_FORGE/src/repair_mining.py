@@ -27,7 +27,6 @@ SOURCE_LANGUAGES = {
     "java", "kotlin", "kotlin-script", "swift", "c", "c-header", "cpp",
     "csharp", "ruby", "php", "sql", "css", "scss",
 }
-_SAFE_ID = re.compile(r"^[a-f0-9]{24}$")
 
 
 class WorkflowError(ValueError):
