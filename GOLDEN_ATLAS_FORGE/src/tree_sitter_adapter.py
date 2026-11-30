@@ -15,6 +15,8 @@ from dataclasses import replace
 import re
 from typing import Any
 
+from crypto_commitments import canonical_json_bytes, domain_hash
+
 
 ADAPTER_ID = "golden-atlas-tree-sitter-snapshot"
 ADAPTER_VERSION = "1.0.0"
@@ -167,6 +169,8 @@ class TreeSitterSnapshotAdapter:
             "byte_range": [start_byte, end_byte],
             "truncated": truncated,
             "source_sha256": artifact.sha256,
+            "snapshot_commitment": domain_hash("tree-sitter/snapshot", canonical_json_bytes(dict(snapshot))).hex(),
+            "worker_receipt_commitment": domain_hash("tree-sitter/worker-receipt", canonical_json_bytes(dict(worker_receipt))).hex(),
             "worker": {
                 "worker_id": worker_id,
                 "receipt_id": receipt_id,
