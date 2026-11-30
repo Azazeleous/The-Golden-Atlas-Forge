@@ -7,6 +7,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "GOLDEN_ATLAS_FORGE" / "src"))
 
 from omni_parser import normalize
+from crypto_commitments import canonical_json_bytes, domain_hash
 from tree_sitter_adapter import (
     AdapterValidationError,
     TreeSitterSnapshotAdapter,
@@ -55,6 +56,8 @@ class TreeSitterSnapshotAdapterTests(unittest.TestCase):
         self.assertEqual(result["status"], "snapshot_validated")
         self.assertEqual(result["node_count"], 8)
         self.assertEqual(result["source_sha256"], self.artifact.sha256)
+        self.assertEqual(result["snapshot_commitment"], domain_hash("tree-sitter/snapshot", canonical_json_bytes(self.snapshot)).hex())
+        self.assertEqual(result["worker_receipt_commitment"], domain_hash("tree-sitter/worker-receipt", canonical_json_bytes(self.receipt)).hex())
         self.assertEqual(result["evidence_state"], "UNKNOWN")
         self.assertEqual(adapted.evidence_state, "PROPOSED")
         self.assertNotIn("tree_sitter", self.artifact.metadata)
