@@ -347,7 +347,15 @@ class RepairMiningOrchestrator:
                 ledger_status = self.ledger.verify()
             except Exception as exc:
                 ledger_status = {"status": "ERROR", "error": type(exc).__name__}
-        passed = source_match and parent_match and ledger_status != "ERROR"
+        ledger_valid = (
+            ledger_status == "NOT_CONFIGURED"
+            or (
+                isinstance(ledger_status, Mapping)
+                and ledger_status.get("valid") is True
+                and ledger_status.get("checkpoint_status") != "MISMATCH"
+            )
+        )
+        passed = source_match and parent_match and ledger_valid
         result = {
             "job_id": job_id,
             "source_sha256_expected": job.source_sha256,
