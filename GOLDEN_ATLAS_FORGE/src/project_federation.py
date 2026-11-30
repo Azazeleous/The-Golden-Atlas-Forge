@@ -25,6 +25,7 @@ MANIFEST_SCHEMA = "golden-atlas-sparsebundle-manifest/v1"
 MAX_EVENT_BYTES = 256 * 1024
 MAX_PROJECTS = 64
 MAX_CHUNKS = 1_000_000
+MAX_CORPUS_BYTES = 2 * 1024 * 1024 * 1024 * 1024
 MAX_CHUNK_BYTES = 64 * 1024 * 1024
 HEX_256 = re.compile(r"^[0-9a-f]{64}$")
 PROJECT_ID = re.compile(r"^[a-z0-9][a-z0-9._-]{1,63}$")
@@ -117,7 +118,14 @@ class ProjectFederation:
         self.ledger = ledger
         self.max_projects = max_projects
         self._projects: dict[str, ProjectEndpoint] = {}
-        self._event_ids: set[str] = set()
+        # Rehydrate idempotency keys from the durable ledger after process restart.
+        self._event_ids: set[str] = {
+            row["payload"]["event_id"]
+            for row in self.ledger.read_records()
+            if row.get("event_type") == "federation.event.accepted"
+            and isinstance(row.get("payload"), dict)
+            and isinstance(row["payload"].get("event_id"), str)
+        }
 
     def register(self, endpoint: ProjectEndpoint) -> str:
         endpoint.validate()
@@ -126,6 +134,8 @@ class ProjectFederation:
         existing = self._projects.get(endpoint.project_id)
         if existing is not None and existing != endpoint:
             raise FederationError("project_id already registered with different metadata")
+        if existing == endpoint:
+            return endpoint.project_id
         self._projects[endpoint.project_id] = endpoint
         self.ledger.append(
             "federation.project.registered",
@@ -241,6 +251,8 @@ class SparsebundleManifest:
         self.band_size_bytes = band_size
         self.chunks = tuple(parsed)
         self.total_bytes = sum(chunk.size_bytes for chunk in parsed)
+        if self.total_bytes > MAX_CORPUS_BYTES:
+            raise FederationError("manifest exceeds the 2 TiB corpus bound")
         self.manifest_sha256 = sha256(canonical_json_bytes(dict(manifest))).hexdigest()
 
     def verify_files(self, root: str | Path) -> list[dict[str, Any]]:
