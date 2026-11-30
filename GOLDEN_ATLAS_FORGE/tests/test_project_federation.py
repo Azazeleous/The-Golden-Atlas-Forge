@@ -4,7 +4,11 @@ from __future__ import annotations
 import hashlib
 import tempfile
 import unittest
+import sys
 from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "GOLDEN_ATLAS_FORGE" / "src"))
 
 from provenance_ledger import ProvenanceLedger
 from project_federation import (
