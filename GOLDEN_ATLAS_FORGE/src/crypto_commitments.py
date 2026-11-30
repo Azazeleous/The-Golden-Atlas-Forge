@@ -36,7 +36,7 @@ def sha256_hex(data: bytes) -> str:
 
 
 def canonical_json_bytes(value: Any) -> bytes:
-    """RFC-8785-style JSON serialization with NFC strings and safe numbers."""
+    """Cross-runtime canonical JSON serialization with NFC strings and safe numbers."""
     def normalize(item: Any) -> Any:
         if isinstance(item, str):
             result = unicodedata.normalize("NFC", item)
@@ -52,6 +52,8 @@ def canonical_json_bytes(value: Any) -> bytes:
         if isinstance(item, float):
             if not math.isfinite(item):
                 raise ValueError("non-finite numbers are forbidden")
+            if item.is_integer() and abs(item) > 9_007_199_254_740_991:
+                raise ValueError("integer-valued numbers must be within the JavaScript safe-integer range")
             return item
         if isinstance(item, list):
             return [normalize(v) for v in item]
