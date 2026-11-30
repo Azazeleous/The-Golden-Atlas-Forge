@@ -108,6 +108,14 @@ Retrieval time: 2026-11-29T19:14:00Z. Azazeleous connection has pull-only access
 - COMMERCIAL_LICENSE.md describes a separate commercial license path; no such license is granted. README describes a daemon, concurrent workers, package/interpreter switching and atomic directory swaps. This is not safe to wire into the Forge's normal execution path without a separately authorized, isolated runner.
 - Revised Oracle score: 64/100; HUMAN_REVIEW. External package install/source import remain BLOCKED.
 
+### Tree-sitter integration boundary (2026-11-29)
+- Existing Tree-sitter candidate remains 95/100 and SANDBOX in the candidate register. The score vector in the Oracle contract test is relevance 25/25, maintenance 15/15, license clarity 15/15, tests/CI 15/15, security/provenance 12/15, portability 9/10 and integration cost 4/5. This is a review-priority score, not a permission or safety certificate.
+- Existing adapter: `src/tree_sitter_adapter.py`, blob `420cc36a893398ea315fb3fcb5707fb5194d33b2`. It validates a bounded external worker snapshot and receipt, binds both to the exact source SHA-256, validates node/depth/byte/resource fields and attaches metadata. It does not import Tree-sitter, load a grammar, start a worker or execute source.
+- Contract tests: `tests/test_tree_sitter_adapter.py`, blob `f54b974b1863babd00fe94e02d915591c45d9d7b`. They validate snapshot/receipt structure, not live parser execution or real isolation.
+- Review: `docs/TREESITTER_INTEGRATION_REVIEW.md`; system workup: `docs/ORACLE_SYSTEM_WORKUP.md`.
+- Worker isolation, network-disabled status and resource limits are unverified claims until a trusted supervisor validates actual process evidence and a signed receipt. Evidence remains UNKNOWN.
+- No Tree-sitter package or grammar was installed or executed. Activation remains gated on exact package/artifact pinning, per-grammar license review, native build provenance, real grammar tests, fuzz/resource-exhaustion tests and human approval.
+
 ## SS footer
 The Architect / Nexus / Cryptic News LLC / Project: The Nexus Generation: GaiaSSoul
 SERIES: The Nexus of Gaia / ID: 137451921129154222|040592|433855274
