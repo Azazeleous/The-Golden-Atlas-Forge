@@ -1,6 +1,6 @@
 [SS][TDOC-META-WRAPPER-V8-§-GOLDEN-ATLAS-ARCH]
 Document: GAF-ARCH-001
-Version: 1.3.0
+Version: 1.4.0
 Status: Active baseline; draft PR review pending
 
 # Architecture
@@ -60,6 +60,11 @@ SourceProvenance records repository, branch, commit SHA, file path, blob SHA, re
 - Queue cap, duplicate detection, cycle cap and explicit depth cap.
 - No recursive execution, no arbitrary self-modification and no execution of generated payloads.
 - Limit exhaustion records a stop reason.
+
+## Append-only provenance ledger
+`src/provenance_ledger.py` implements a local single-writer JSONL ledger with canonical JSON, duplicate-key/NFC collision checks, bounded records, sequence continuity, SHA-256 hash chaining, domain-separated Merkle roots, fsync-backed appends, atomic checkpoints, verification and compensating rollback events. Oracle decision/proposal/approval and StrangeLoop events are wired through the LedgerSink protocol and covered by temporary-file integration tests.
+
+The checkpoint is explicitly `LOCAL_UNANCHORED`. This protects local integrity and detects edits relative to the chain/checkpoint, but it does not provide an external witness, remote transparency log or signed trust anchor. A persistent production ledger path and runtime receipts still need deployment/configuration evidence.
 
 ## Cross-platform adapter strategy
 The common envelope is the stable interchange boundary. Language-specific parsing, OS-specific execution and device integrations remain separate adapters. External parsers are optional, pinned, license-reviewed, independently tested and human-approved.
