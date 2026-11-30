@@ -45,6 +45,15 @@ class ProjectFederationTests(unittest.TestCase):
         self.federation.register(INITIAL_PROJECTS[0])
         self.assertEqual(len(self.ledger.read_records()), count)
 
+
+    def test_registry_rehydrates_from_ledger_after_process_restart(self):
+        self.federation.register_initial_projects()
+        count = len(self.ledger.read_records())
+        restarted = ProjectFederation(self.ledger)
+        self.assertEqual(len(restarted.list_projects()), 5)
+        restarted.register_initial_projects()
+        self.assertEqual(len(self.ledger.read_records()), count)
+
     def test_ingest_records_hash_bound_event(self):
         self.federation.register(INITIAL_PROJECTS[0])
         record = self.federation.ingest(
