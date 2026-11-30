@@ -35,6 +35,7 @@ ADAM / RECORD PROVENANCE
 - `GOLDEN_ATLAS_FORGE/docs/SOURCE_REGISTER.md` — existing repository corpus and source-handling rules.
 - `GOLDEN_ATLAS_FORGE/src/golden_atlas.py` — deterministic Oracle scoring and bounded strange-loop controller.
 - `GOLDEN_ATLAS_FORGE/src/omni_parser.py` — safe format detection and normalized artifact envelopes.
+- `GOLDEN_ATLAS_FORGE/src/crypto_commitments.py` — domain-separated SHA-256/double-SHA256, canonical commitments, Merkle proofs, miner hash chains and HMAC receipt verification.
 - `GOLDEN_ATLAS_FORGE/tools/scout.py` — scheduled GitHub research scout.
 - `GOLDEN_ATLAS_FORGE/tests/` — deterministic unit tests.
 - `.github/workflows/golden-atlas-hourly.yml` — hourly discovery workflow.
