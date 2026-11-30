@@ -50,6 +50,26 @@ The current `src/tree_sitter_adapter.py` is deliberately not a parser runtime. I
 
 Before runtime activation, pin and audit the Tree-sitter core, binding and each grammar independently; verify licenses and artifact hashes; run the parser in a network-disabled isolated process with CPU/memory/wall-clock limits; sign receipts with a supervisor-controlled key; and add real grammar, fuzz and resource-exhaustion tests. The snapshot adapter's contract tests do not constitute live parser execution.
 
+## Governed archive mining and repair orchestration
+
+`src/repair_mining.py` composes the existing Omni-Parser, Tree-sitter snapshot
+adapter and cryptographic commitment layer into one bounded workflow. It registers
+exact-byte source identities, requires injected extractors for image/PDF/archive
+artifacts, binds extracted artifacts to their parent digest, accepts only externally
+produced Tree-sitter snapshots/receipts through the existing adapter, and exposes an
+integrity-check stub against original bytes and the provenance ledger.
+
+Repair is proposal-first. A patch is bound to its base artifact digest and remains
+PENDING_REVIEW until an explicit approval reference is supplied. Applying it requires
+a validator that returns PASS/PASSED/VERIFIED and writes only to a separate workspace;
+original archive bytes are never overwritten. Symlink and path-traversal destinations
+are rejected. The orchestrator does not execute candidate code.
+
+OCR, PDF/archive extraction, native Tree-sitter execution, static analyzers and test
+runners are injected services, not bundled runtimes. Missing services remain visible
+as AWAITING_EXTRACTOR or EXTERNAL_SUPERVISOR_REQUIRED rather than being represented
+as successful processing. See `docs/REPAIR_MINING_ORCHESTRATION.md`.
+
 ## Cryptographic commitments for miners and Pages
 
 `src/crypto_commitments.py` is the shared standard-library integrity layer for Tree-sitter snapshots, miner receipts and static-site verification data. It provides exact-byte SHA-256 artifact digests, Bitcoin-compatible double-SHA256 as a named primitive, canonical NFC JSON, length-framed domain-separated commitments, Merkle roots and inclusion proofs, hash-chain event receipts, HMAC-SHA256 receipt authentication with externally managed keys, and bounded leading-zero proof verification.
