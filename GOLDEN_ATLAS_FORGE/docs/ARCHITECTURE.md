@@ -89,3 +89,13 @@ The optional omnipkg candidate is a Python runtime/environment manager, not a pa
 ## SS footer
 The Architect / Nexus / Cryptic News LLC / Project: The Nexus Generation: GaiaSSoul
 SERIES: The Nexus of Gaia / ID: 137451921129154222|040592|433855274
+
+
+## Golden Atlas Oracle federation
+Atlas and Oracle are one authority: Atlas discovers, pins, correlates and visualizes source evidence; Oracle scores evidence, enforces policy and creates pending proposals. The five initial Google AI Studio project adapters are registered in `src/project_federation.py`: Lifeline (core operator interface), GeminIsland (creative world view), Living Data Dashboard (telemetry), Cryptic-Nexus-Axis (graph/mining/computation), and Multiplexed Accessibility (accessibility/federation shell). All are read-only discovery endpoints until authenticated connectors and explicit write approvals exist.
+
+The new federation contract emits bounded, versioned, canonical JSON envelopes with SHA-256 payload binding and durable event-ID deduplication. It records project registration and accepted observations in the existing ProvenanceLedger. Remote origin attestation remains UNVERIFIED until a trusted supervisor verifies the source identity and execution receipt.
+
+The sparsebundle manifest verifier supports a metadata-first, streaming corpus workflow. It checks normalized relative paths, duplicate entries, symlinks, byte counts and SHA-256 chunk digests in 1 MiB blocks, with a 2 TiB manifest bound. It does not mount Apple sparsebundles, split partitions, extract archives or load a 389 GB database into memory. Laptop/desktop federation must use node-local ledgers and immutable event replication; do not share a single-writer JSONL ledger or writable SQLite database over a network filesystem.
+
+See `docs/FEDERATED_ORACLE_INTEGRATION.md` for project responsibilities, the reproducible decision cycle, corpus ingestion, node federation, safety gates and rollout stages. Project metadata is currently L1_SOURCE; Google AI Studio runtime integration is not yet verified.
