@@ -118,10 +118,31 @@ class ProjectFederation:
         self.ledger = ledger
         self.max_projects = max_projects
         self._projects: dict[str, ProjectEndpoint] = {}
-        # Rehydrate idempotency keys from the durable ledger after process restart.
+        rows = self.ledger.read_records()
+        # Rehydrate registry and idempotency state after process restart.
+        for row in rows:
+            payload = row.get("payload", {})
+            if row.get("event_type") == "federation.project.registered" and isinstance(payload, dict):
+                try:
+                    endpoint = ProjectEndpoint(
+                        project_id=payload["project_id"],
+                        title=payload.get("title", payload["project_id"]),
+                        provider=payload["provider"],
+                        role=payload["role"],
+                        url=payload["url"],
+                        access_mode=payload["access_mode"],
+                        capabilities=tuple(payload.get("capabilities", ())),
+                        status=payload.get("status", "DISCOVERED"),
+                    )
+                    endpoint.validate()
+                    self._projects[endpoint.project_id] = endpoint
+                except (KeyError, TypeError, ValueError):
+                    # Legacy or malformed registration rows remain in the ledger
+                    # but are not promoted into the active in-memory registry.
+                    continue
         self._event_ids: set[str] = {
             row["payload"]["event_id"]
-            for row in self.ledger.read_records()
+            for row in rows
             if row.get("event_type") == "federation.event.accepted"
             and isinstance(row.get("payload"), dict)
             and isinstance(row["payload"].get("event_id"), str)
@@ -139,9 +160,10 @@ class ProjectFederation:
         self._projects[endpoint.project_id] = endpoint
         self.ledger.append(
             "federation.project.registered",
-            {"project_id": endpoint.project_id, "provider": endpoint.provider,
-             "role": endpoint.role, "url": endpoint.url, "access_mode": endpoint.access_mode,
-             "capabilities": list(endpoint.capabilities)},
+            {"project_id": endpoint.project_id, "title": endpoint.title,
+             "provider": endpoint.provider, "role": endpoint.role, "url": endpoint.url,
+             "access_mode": endpoint.access_mode, "capabilities": list(endpoint.capabilities),
+             "status": endpoint.status},
             evidence_state="PROPOSED", evidence_level="L1_SOURCE",
         )
         return endpoint.project_id
@@ -261,8 +283,11 @@ class SparsebundleManifest:
         results = []
         for chunk in self.chunks:
             candidate = base.joinpath(*PurePosixPath(chunk.path).parts)
-            if candidate.is_symlink():
-                raise FederationError(f"symlink chunk rejected: {chunk.path}")
+            current = base
+            for part in PurePosixPath(chunk.path).parts:
+                current = current / part
+                if current.is_symlink():
+                    raise FederationError(f"symlink chunk rejected: {chunk.path}")
             resolved = candidate.resolve(strict=True)
             if os.path.commonpath((str(base), str(resolved))) != str(base):
                 raise FederationError(f"chunk escapes corpus root: {chunk.path}")
