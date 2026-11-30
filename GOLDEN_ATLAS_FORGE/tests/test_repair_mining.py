@@ -57,6 +57,23 @@ class RepairMiningTests(unittest.TestCase):
             self.assertTrue(result["original_preserved"])
             self.assertEqual((Path(directory) / "src/a.py").read_bytes(), b"print(2)\n")
 
+    def test_integrity_check_detects_original_mutation(self):
+        engine = RepairMiningOrchestrator()
+        job = engine.intake("src/a.py", b"print(1)\\n")
+        result = engine.integrity_check(job.job_id, b"tampered")
+        self.assertEqual(result["status"], "FAIL")
+        self.assertFalse(result["source_digest_match"])
+
+    def test_apply_requires_a_validation_runner(self):
+        engine = RepairMiningOrchestrator()
+        job = engine.intake("src/a.py", b"print(1)\\n")
+        proposal = engine.propose_repair(job.job_id, b"print(2)\\n", rationale="Fix")
+        with tempfile.TemporaryDirectory() as directory:
+            with self.assertRaisesRegex(WorkflowError, "validation runner"):
+                engine.apply_approved_repair(
+                    proposal.proposal_id, approval_ref="review-1", workspace_root=directory
+                )
+
     def test_rejects_path_traversal(self):
         engine = RepairMiningOrchestrator()
         with self.assertRaisesRegex(WorkflowError, "traversal"):
