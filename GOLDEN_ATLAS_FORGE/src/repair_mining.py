@@ -6,17 +6,15 @@ repairs are proposals until explicitly approved and written to a separate worksp
 """
 from __future__ import annotations
 
-from dataclasses import asdict, dataclass, field
+from dataclasses import dataclass, field
 from hashlib import sha256
 from pathlib import Path, PurePosixPath
 from typing import Any, Callable, Mapping
-import os
-import re
 import tempfile
 
 from crypto_commitments import domain_hash, canonical_json_bytes
 from omni_parser import normalize, to_dict
-from tree_sitter_adapter import TreeSitterSnapshotAdapter, AdapterValidationError
+from tree_sitter_adapter import TreeSitterSnapshotAdapter
 
 ENGINE_ID = "gaia-repair-mining-orchestrator"
 ENGINE_VERSION = "1.0.0"
@@ -281,21 +279,26 @@ class RepairMiningOrchestrator:
         if not isinstance(approval_ref, str) or not approval_ref.strip():
             raise WorkflowError("explicit approval_ref is required")
         root = Path(workspace_root).resolve()
-        destination = (root / proposal.source_path).resolve()
+        relative = PurePosixPath(proposal.source_path)
+        lexical_destination = root.joinpath(*relative.parts)
+        cursor = root
+        for part in relative.parts:
+            cursor = cursor / part
+            if cursor.is_symlink():
+                raise WorkflowError("symlink paths are forbidden in repair workspace")
+        destination = lexical_destination.resolve()
         if destination == root or root not in destination.parents:
             raise WorkflowError("repair destination escapes workspace root")
-        if destination.exists() and destination.is_symlink():
-            raise WorkflowError("symlink destinations are forbidden")
         job = self.jobs[proposal.artifact_id]
         if job.artifact is None or job.artifact["sha256"] != proposal.base_sha256:
             raise WorkflowError("base artifact changed; proposal is stale")
-        validation: Mapping[str, Any] = {"status": "NOT_RUN"}
-        if validator is not None:
-            validation = validator(proposal.source_path, proposal.patch_bytes)
-            if not isinstance(validation, Mapping):
-                raise WorkflowError("validator must return a mapping")
-            if validation.get("status") not in {"PASS", "PASSED", "VERIFIED"}:
-                raise WorkflowError("validator did not explicitly pass; refusing write")
+        if validator is None:
+            raise WorkflowError("a validation runner is required before applying a repair")
+        validation = validator(proposal.source_path, proposal.patch_bytes)
+        if not isinstance(validation, Mapping):
+            raise WorkflowError("validator must return a mapping")
+        if validation.get("status") not in {"PASS", "PASSED", "VERIFIED"}:
+            raise WorkflowError("validator did not explicitly pass; refusing write")
         destination.parent.mkdir(parents=True, exist_ok=True)
         if destination.exists():
             raise WorkflowError("refusing to overwrite an existing workspace file")
@@ -322,6 +325,43 @@ class RepairMiningOrchestrator:
             "original_preserved": True,
         }
         self._record("repair.approved.applied", result, state="PROPOSED")
+        return result
+
+    def integrity_check(self, job_id: str, original_bytes: bytes) -> dict[str, Any]:
+        """Check exact original bytes, extraction parent binding and optional ledger chain."""
+        job = self.jobs.get(job_id)
+        if job is None:
+            raise WorkflowError("unknown mining job")
+        if not isinstance(original_bytes, bytes):
+            raise TypeError("original_bytes must be bytes")
+        observed = sha256(original_bytes).hexdigest()
+        source_match = observed == job.source_sha256
+        artifact_digest = job.artifact.get("sha256") if job.artifact else None
+        parent_match = (
+            job.extracted_from_sha256 is None
+            or job.extracted_from_sha256 == job.source_sha256
+        )
+        ledger_status: Any = "NOT_CONFIGURED"
+        if self.ledger is not None:
+            try:
+                ledger_status = self.ledger.verify()
+            except Exception as exc:
+                ledger_status = {"status": "ERROR", "error": type(exc).__name__}
+        passed = source_match and parent_match and ledger_status != "ERROR"
+        result = {
+            "job_id": job_id,
+            "source_sha256_expected": job.source_sha256,
+            "source_sha256_observed": observed,
+            "source_digest_match": source_match,
+            "extracted_artifact_sha256": artifact_digest,
+            "extracted_parent_match": parent_match,
+            "tree_sitter_snapshot_commitment": (
+                job.tree_sitter.get("snapshot_commitment") if job.tree_sitter else None
+            ),
+            "ledger_verification": ledger_status,
+            "status": "PASS" if passed else "FAIL",
+        }
+        self._record("integrity.check.completed", result, state="PROPOSED" if passed else "BLOCKED")
         return result
 
     def status(self) -> dict[str, Any]:
