@@ -74,3 +74,23 @@ Current maturity: working repository-owned deterministic decision and parser com
 ## TDOC footer
 The Architect / Nexus / Cryptic News LLC / Project: The Nexus Generation: GaiaSSoul
 SERIES: The Nexus of Gaia / ID: 137451921129154222|040592|433855274
+
+
+## Golden Atlas Oracle: unified project federation (2026-11-30)
+
+Atlas is now defined as the Oracle's discovery, graph and orchestration surface rather than a separate peer decision engine. Oracle remains the policy and deterministic decision core. The combined product identity is Golden Atlas Oracle.
+
+A new standard-library-only module, `src/project_federation.py`, registers five initial Google AI Studio applications:
+- Lifeline: core operator and visual terminal.
+- GeminIsland: creative world and spatial view.
+- Living Data Dashboard: telemetry and data presentation.
+- Cryptic-Nexus-Axis: graph, mining and computational substrate.
+- Multiplexed Accessibility: screen-reader, keyboard and federation shell.
+
+The registry is metadata-only and read-only. It normalizes observations into versioned event envelopes, hashes canonical payloads, rejects duplicate event IDs across process restarts, bounds event size, and writes accepted observations into ProvenanceLedger. It explicitly labels remote origin attestation UNVERIFIED. The browser tabs were inspected for project history and visible file inventories; no authenticated Google AI Studio source export or runtime API integration has been performed.
+
+The new SparsebundleManifest contract validates a prepared chunk manifest and streams SHA-256 verification in 1 MiB blocks. It rejects path traversal, duplicate paths, symlinks, mismatched sizes and mismatched digests. It supports manifests up to 2 TiB, but it does not mount Apple sparsebundles, split source partitions or decode the incoming 389 GB database. The first corpus pass must be metadata inventory, manifest generation, chunk verification, file classification and content-hash deduplication while preserving source bytes.
+
+Laptop/desktop federation is designed around one local ledger per node and immutable, hash-bound event replication. A shared writable JSONL ledger or SQLite file on a network mount is not the chosen architecture. Conflict resolution preserves competing observations rather than overwriting source evidence.
+
+The current project registry is L1_SOURCE. The local adapter becomes L2_EXECUTABLE only after CI validates its contract tests. The Google AI Studio apps are not L3_INTEGRATED until authenticated adapters exchange verified events. No production federation, disk mount, shared live database, remote trust anchor or bootable sovereign OS is claimed.
