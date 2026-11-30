@@ -119,3 +119,17 @@ Retrieval time: 2026-11-29T19:14:00Z. Azazeleous connection has pull-only access
 ## SS footer
 The Architect / Nexus / Cryptic News LLC / Project: The Nexus Generation: GaiaSSoul
 SERIES: The Nexus of Gaia / ID: 137451921129154222|040592|433855274
+
+
+## Project federation — Google AI Studio application metadata
+Observed through the connected browser session on 2026-11-30 UTC. These are project-level discovery references, not source-code provenance records and not authenticated app API integrations.
+
+| Project | Application ID | Assigned role | Evidence state |
+|---|---|---|---|
+| lifeline | 18e67d98-3096-4f81-a634-b5f0942f63e9 | Core operator interface | L1_SOURCE |
+| Remix GeminIsland | 94e27435-a47c-4e0a-8001-00e07816e5f9 | Creative world / spatial view | L1_SOURCE |
+| The Living Data Dashboard | b3d64cc7-96d2-4856-aa90-0923eb40cea3 | Telemetry and data presentation | L1_SOURCE |
+| Cryptic-Nexus-Axis | b7da95cb-d093-48f1-b8cb-ac8eaa16f311 | Graph, mining and computation | L1_SOURCE |
+| Multiplexed Accessibility Term | 27b46e99-dd93-405e-93b2-62c316e5a61a | Accessibility and federation shell | L1_SOURCE |
+
+The registry is implemented in src/project_federation.py. Browser-visible action histories and file inventories were inspected, but source files were not exported from Google AI Studio and no remote runtime connector has been authenticated. Capability labels are discovery metadata, not independently verified runtime claims. See docs/FEDERATED_ORACLE_INTEGRATION.md.
