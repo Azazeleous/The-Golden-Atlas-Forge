@@ -66,14 +66,14 @@ SourceProvenance.can_adopt_source() enforces the evidence and approval contract.
 3. Unknown license or provenance blocks source-code adoption.
 4. Never merge, deploy, install on a user device, change credentials or perform privileged actions without explicit human approval.
 5. Generated patches are proposals until independent tests and review pass.
-6. Keep the loop bounded by time, queue size, cycle count, depth and duplicate detection.
+6. Keep the loop bounded by time, queue size, cycle count, depth, total observation count and duplicate detection.
 7. Record failures and uncertainty; do not fabricate test results or telemetry.
 8. Preserve the root source corpus; new engine material remains under GOLDEN_ATLAS_FORGE/.
 
 ## Strange-loop invariant
 DISCOVER → PARSE → SCORE → CHALLENGE → ROUTE → BUILD → VERIFY → RECORD → UPDATE ROUTING → DISCOVER
 
-Every cycle has a finite budget and a defined stop state. The loop schedules observations; it never evaluates or executes candidate payloads.
+Every cycle has a finite budget and a defined stop state. The controller also caps lifetime ingress at 100 observations by default and stops consuming an iterable at the cap without probing an extra item. The loop schedules observations; it never evaluates or executes candidate payloads.
 
 ## SS footer
 The Architect / Nexus / Cryptic News LLC / Project: The Nexus Generation: GaiaSSoul
