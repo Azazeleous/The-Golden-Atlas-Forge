@@ -50,7 +50,7 @@ The current HumanApproval object is a structured review record. It is not crypto
 The Oracle can create a deterministic proposal record, but it starts PENDING. A route or score never auto-approves it. Explicit approval/rejection requires approver, evidence reference and timestamp. Rejected routes cannot be approved.
 
 ### 6. Bounded feedback loop
-The StrangeLoop processes observations only. Current defaults are maximum 8 cycles, 20 queued observations and depth 8. Duplicate payloads are rejected by SHA-256 fingerprint. Queue/cycle/depth limits stop work and record a reason. It does not recursively execute generated code or autonomously rewrite itself.
+The StrangeLoop processes observations only. Current defaults are maximum 8 cycles, 20 queued observations, depth 8 and 100 lifetime ingress observations. The ingress budget counts accepted, duplicate, depth-rejected and queue-rejected observations; the iterator is not advanced beyond the configured cap. Duplicate payloads are rejected by SHA-256 fingerprint. Queue/cycle/depth/observation limits stop work and record a reason. It does not recursively execute generated code or autonomously rewrite itself.
 
 ### 7. Append-only provenance ledger
 The repository includes a concrete local JSONL `ProvenanceLedger`, not merely an interface. It provides canonical JSON normalization, duplicate-key and non-finite-number rejection, sequence numbers, a SHA-256 hash chain, domain-separated Merkle roots, `fsync` appends, atomic local checkpoints, verification, tamper detection and compensating rollback events. Oracle decisions, proposal creation/approval and StrangeLoop observations are covered by integration tests when a ledger instance is supplied.
