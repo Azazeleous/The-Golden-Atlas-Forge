@@ -332,12 +332,27 @@ class BoundedState:
     queue: list[str] = field(default_factory=list)
     seen: set[str] = field(default_factory=set)
     stop_reason: str | None = None
+    # Lifetime ingress budget: counts accepted, duplicate, depth-rejected and
+    # queue-rejected observations so an unbounded iterable cannot spin forever.
+    max_observations: int = 100
+    observations_seen: int = 0
 
     def __post_init__(self) -> None:
-        if self.max_cycles < 1 or self.max_queue < 1 or self.max_depth < 1:
-            raise ValueError("cycle, queue and depth limits must be positive")
+        if (
+            self.max_cycles < 1
+            or self.max_queue < 1
+            or self.max_depth < 1
+            or self.max_observations < 1
+        ):
+            raise ValueError("cycle, queue, depth and observation limits must be positive")
 
     def enqueue(self, payload: str, depth: int = 0) -> bool:
+        if self.stop_reason is not None:
+            return False
+        if self.observations_seen >= self.max_observations:
+            self.stop_reason = "observation budget exhausted"
+            return False
+        self.observations_seen += 1
         if depth < 0 or depth >= self.max_depth:
             return False
         fingerprint = sha256(payload.encode("utf-8")).hexdigest()
@@ -367,20 +382,33 @@ class StrangeLoop:
         self.state = state or BoundedState()
 
     def run(self, observations: Iterable[str], *, ledger: LedgerSink | None = None) -> list[str]:
-        for item in observations:
-            accepted = self.state.enqueue(item, depth=0)
-            _record_ledger_event(
-                ledger,
-                "oracle.observation.queued" if accepted else "oracle.observation.rejected",
-                {
-                    "payload_sha256": sha256(item.encode("utf-8")).hexdigest(),
-                    "accepted": accepted,
-                    "queue_size": len(self.state.queue),
-                },
-                EvidenceState.INFERRED.value if accepted else EvidenceState.BLOCKED.value,
-                EvidenceLevel.L1_SOURCE.value,
-            )
         processed: list[str] = []
+        observation_budget_reached = False
+        if self.state.stop_reason is None:
+            iterator = iter(observations)
+            # Pull at most the remaining lifetime budget. Do not probe one
+            # extra iterator item merely to discover whether more input exists.
+            while self.state.observations_seen < self.state.max_observations:
+                try:
+                    item = next(iterator)
+                except StopIteration:
+                    break
+                accepted = self.state.enqueue(item, depth=0)
+                _record_ledger_event(
+                    ledger,
+                    "oracle.observation.queued" if accepted else "oracle.observation.rejected",
+                    {
+                        "payload_sha256": sha256(item.encode("utf-8")).hexdigest(),
+                        "accepted": accepted,
+                        "queue_size": len(self.state.queue),
+                        "observations_seen": self.state.observations_seen,
+                    },
+                    EvidenceState.INFERRED.value if accepted else EvidenceState.BLOCKED.value,
+                    EvidenceLevel.L1_SOURCE.value,
+                )
+            observation_budget_reached = (
+                self.state.observations_seen >= self.state.max_observations
+            )
         while self.state.queue and self.state.next_cycle():
             item = self.state.queue.pop(0)
             processed.append(item)
@@ -396,6 +424,8 @@ class StrangeLoop:
             )
         if self.state.queue and self.state.stop_reason is None:
             self.state.stop_reason = "queue remains after cycle budget"
+        elif observation_budget_reached and self.state.stop_reason is None:
+            self.state.stop_reason = "observation budget exhausted"
         _record_ledger_event(
             ledger,
             "oracle.cycle.completed",
@@ -403,6 +433,11 @@ class StrangeLoop:
                 "processed_count": len(processed),
                 "cycle_count": self.state.cycles,
                 "queue_remaining": len(self.state.queue),
+                "observations_seen": self.state.observations_seen,
+                "max_observations": self.state.max_observations,
+                "max_queue": self.state.max_queue,
+                "max_cycles": self.state.max_cycles,
+                "max_depth": self.state.max_depth,
                 "stop_reason": self.state.stop_reason,
             },
             EvidenceState.VERIFIED.value,
