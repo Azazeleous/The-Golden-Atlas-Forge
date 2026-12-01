@@ -1,7 +1,7 @@
 [SS][TDOC-META-WRAPPER-V8-§-GOLDEN-ATLAS-SOURCES]
 Document: GAF-SOURCES-001
-Version: 1.2.0
-Status: Cross-account snapshot 2026-11-28; inventory remains open
+Version: 1.3.0
+Status: Cross-account snapshot 2026-12-01; inventory remains open
 
 # Source Register
 
@@ -185,3 +185,19 @@ Observed through the connected browser session on 2026-11-30 UTC. These are proj
 | Multiplexed Accessibility Term | 27b46e99-dd93-405e-93b2-62c316e5a61a | Accessibility and federation shell | L1_SOURCE |
 
 The registry is implemented in src/project_federation.py. Browser-visible action histories and file inventories were inspected, but source files were not exported from Google AI Studio and no remote runtime connector has been authenticated. Capability labels are discovery metadata, not independently verified runtime claims. See docs/FEDERATED_ORACLE_INTEGRATION.md.
+
+## Daily cycle — 2026-12-01
+
+- Canonical write target: `Azazeleous/The-Golden-Atlas-Forge`; connected identity `Azazeleous` (profile ID 263797083); target repository permission observed as administrator.
+- Read-only discovery identities: `Machackabook` (219579651) and `Crypticmetaverse` (238898575).
+- Existing draft PR #1 remains the only Golden Atlas Forge write surface: `golden-atlas-forge/initial-integration`; reviewed pre-report head `9cd6416c1e6c90686bb59443413cab8faeec6b40`; no merge. PR #2 is a separate MoE draft and was not modified.
+- Default branch `main` remains at `6e20e873180bfdc1e39e78cc6b888d9b5cccbdd0`; `GOLDEN_ATLAS_FORGE` and `golden-atlas-hourly.yml` remain PR-only.
+- Uploaded-file manifest: `GOLDEN_ATLAS_FORGE/reports/uploaded-file-manifest-2026-12-01.json`; commit `9cd6416c1e6c90686bb59443413cab8faeec6b40`; 515 candidate records, based on 1,312 Library files / 50 folders / 14 pages plus 92 targeted-search hits / 53 unique search file IDs. The expected 89-file corpus was not isolated. No Files content SHA-256 values were available; distinct file IDs were preserved.
+- Daily report: `GOLDEN_ATLAS_FORGE/reports/daily-cycle-2026-12-01.md`; commit `20f1e8b7668571423db44452a810ab877443a8f4`.
+- Existing PR validation receipt: run `46669017431`, compileall success, 78 tests passed; discovery skipped on pull_request. Scheduled-run query returned 0 receipts because the workflow is not on default branch. No hourly discovery run is claimed.
+- Strange-loop invariants are covered by tests for queue cap, duplicate/cycle suppression, depth cap, deterministic scoring/fingerprints and proposal/approval separation. The current runner does not yet exercise recursive child expansion.
+- Cross-repository pins and blob SHAs, license evidence, dependency notes, CI receipts, blocked candidates and the next candidate are recorded in the daily report. Unknown licenses and unavailable security-advisory evidence remain explicit blockers.
+- No source code was imported or modified; no third-party code was executed; no merge, deployment, credential change, permission change or device install occurred.
+- Rollback is by reverting these additive report/manifest commits on the draft branch; preserve prior append-only snapshots and the root source corpus.
+
+The Architect / Nexus / Cryptic News LLC / Project: The Nexus Generation: GaiaSSoul / SERIES: The Nexus of Gaia / ID: 137451921129154222|040592|433855274
