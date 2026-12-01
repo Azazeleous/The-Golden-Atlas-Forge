@@ -61,6 +61,23 @@ class OracleTests(unittest.TestCase):
         self.assertFalse(state.enqueue("at-bound", depth=3))
         self.assertFalse(state.enqueue("negative", depth=-1))
 
+    def test_observation_budget_bounds_iterator_consumption(self):
+        consumed = []
+
+        def observations():
+            for index in range(10):
+                consumed.append(index)
+                yield f"item-{index}"
+
+        state = BoundedState(max_cycles=10, max_queue=10, max_observations=3)
+        self.assertEqual(
+            StrangeLoop(state).run(observations()),
+            ["item-0", "item-1", "item-2"],
+        )
+        self.assertEqual(consumed, [0, 1, 2])
+        self.assertEqual(state.observations_seen, 3)
+        self.assertEqual(state.stop_reason, "observation budget exhausted")
+
     def test_strange_loop_is_bounded_and_deduplicates(self):
         state = BoundedState(max_cycles=2, max_queue=4)
         loop = StrangeLoop(state)
@@ -90,33 +107,40 @@ class OracleTests(unittest.TestCase):
         source = SourceProvenance(
             repository="tree-sitter/tree-sitter",
             branch="master",
-            commit_sha="c5dcc34221b206b3028d072eacff5fd149c3d81d",
+            commit_sha="7f8930203e9ae88da94d33b53cb4946d0fa1181a",
             path="lib/src/parser.c",
             blob_sha="4e9a587db4f8265997ead561108dd9c294823595",
-            retrieved_at="2026-11-28T14:00:00Z",
+            retrieved_at="2026-12-01T14:09:54Z",
             license_spdx="MIT",
-            license_evidence_url="https://github.com/tree-sitter/tree-sitter/blob/c5dcc34221b206b3028d072eacff5fd149c3d81d/LICENSE",
+            license_evidence_url="https://github.com/tree-sitter/tree-sitter/blob/7f8930203e9ae88da94d33b53cb4946d0fa1181a/LICENSE",
             license_text_verified=True,
             license_compatible=True,
-            dependencies=("Rust 1.92 workspace; Cargo.lock pinned dependency set",),
+            dependencies=("Tree-sitter 0.28.0; Rust 1.92 workspace; Cargo.toml and Cargo.lock pins require separate dependency audit",),
             dependency_evidence=("Cargo.toml@88739c69c56473950e03a3e0a5941e343b58d104",),
             security_evidence=(
-                "https://github.com/tree-sitter/tree-sitter/security",
-                "https://github.com/tree-sitter/tree-sitter/issues/5888",
+                "https://github.com/tree-sitter/tree-sitter/security (no published advisories observed; no SECURITY.md detected)",
             ),
             compatibility_evidence=("Rust 1.92 toolchain; cross-platform target review",),
             test_evidence=("crates/cli/src/tests/parser_test.rs@b30f15e56a500fc2501e7ea5fc133c2aa33f0ffb",),
-            dependencies_reviewed=True,
-            security_reviewed=True,
-            compatibility_reviewed=True,
-            tests_reviewed=True,
+            dependencies_reviewed=False,
+            security_reviewed=False,
+            compatibility_reviewed=False,
+            tests_reviewed=False,
             provenance_state=EvidenceState.VERIFIED,
         )
         self.assertFalse(source.can_adopt_source())
         approval = HumanApproval("reviewer", "human-review-record-003", "2026-11-28T14:00:00Z")
-        self.assertTrue(source.can_adopt_source(approval))
-        self.assertFalse(replace(source, security_reviewed=False).can_adopt_source(approval))
-        self.assertFalse(replace(source, test_evidence=()).can_adopt_source(approval))
+        self.assertFalse(source.can_adopt_source(approval))
+        fully_reviewed = replace(
+            source,
+            dependencies_reviewed=True,
+            security_reviewed=True,
+            compatibility_reviewed=True,
+            tests_reviewed=True,
+        )
+        self.assertTrue(fully_reviewed.can_adopt_source(approval))
+        self.assertFalse(replace(fully_reviewed, security_reviewed=False).can_adopt_source(approval))
+        self.assertFalse(replace(fully_reviewed, test_evidence=()).can_adopt_source(approval))
 
         unknown = SourceProvenance(
             repository="example/unknown",
