@@ -1,0 +1,46 @@
+name: MoE Core Tests
+
+on:
+  push:
+    paths:
+      - "moe_core/**"
+      - "tests/test_moe_core.py"
+      - "examples/**"
+      - "pyproject.toml"
+      - ".github/workflows/moe-core.yml"
+  pull_request:
+    paths:
+      - "moe_core/**"
+      - "tests/test_moe_core.py"
+      - "examples/**"
+      - "pyproject.toml"
+      - ".github/workflows/moe-core.yml"
+
+jobs:
+  core-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install package
+        run: python -m pip install -e .
+      - name: Run standard-library test suite
+        run: python -m unittest discover -s tests -v
+      - name: Run local integration example
+        run: python examples/moe_core_demo.py
+
+  neural-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install package and CPU PyTorch
+        run: |
+          python -m pip install -e .
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu "torch>=2.2"
+      - name: Run neural and core tests
+        run: python -m unittest discover -s tests -v

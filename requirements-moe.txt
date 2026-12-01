@@ -1,0 +1,3 @@
+# Core routing/scheduler/tests use only the Python standard library.
+# Install this optional dependency for token-level neural MoE:
+torch>=2.2
