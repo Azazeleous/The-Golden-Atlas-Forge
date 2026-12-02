@@ -100,6 +100,8 @@ The four evidence commits created in this cycle are:
 
 No third-party code was imported or executed; no packages were installed; no device, credential, permission, deployment or merge action occurred. Existing root source-corpus files remain unchanged.
 
+The final evidence/report commits after the successful run #46920436899 are documentation-only: daily report receipt update `ce1591ef0262f35bb9478d69e68142f27a6e795c` and source-register receipt update `04dd1cdaf430c5001fdb0d8732d4bddac9cb0b2b`. Their final PR validation receipt is recorded in the conversation after completion.
+
 ## Next highest-value candidate
 
 Advance the existing original Tree-sitter snapshot adapter toward an optional isolated parser worker using the current MIT-pinned 0.28.0 evidence. Before runtime integration, add per-grammar license checks, resource limits, no-network execution receipts and explicit human approval. Keep OPA as the next policy-as-code research candidate, with signed-bundle `keyid` enforcement and dependency/security review.
