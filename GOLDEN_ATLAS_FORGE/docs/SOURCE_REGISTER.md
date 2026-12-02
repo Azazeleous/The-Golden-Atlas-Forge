@@ -254,7 +254,7 @@ The Architect / Nexus / Cryptic News LLC / Project: The Nexus Generation: GaiaSS
 - No third-party code imported/executed, no packages installed, no devices/credentials/permissions/deployments changed, no merge performed.
 
 ### Rollback note
-The four evidence commits are additive and isolated to `GOLDEN_ATLAS_FORGE/reports/` plus this register. If rollback is required, revert in reverse order: the source-register refresh commit (recorded below), `2bf5bc79337c21e401acdd6a30ab156ce6419961`, `cf20a6dbbe5061e040fe6413a68970bf1cc8a8d8`, `3e54fb335214545c085c2828d8320b775d236f5b`, `0eb48045cc4d145685fe6fa0a9cbb564281a4a36`. Preserve the original source corpus and retain this provenance record.
+The four evidence commits are additive and isolated to `GOLDEN_ATLAS_FORGE/reports/` plus this register. If rollback is required, revert in reverse order: latest source-register update (see branch history), daily-report receipt update `ce1591ef0262f35bb9478d69e68142f27a6e795c`, source-register refresh `176fa5f8e6bea0ce0f4a96b58ea217cac9b50b70`, daily report `2bf5bc79337c21e401acdd6a30ab156ce6419961`, cross-repository matrix `cf20a6dbbe5061e040fe6413a68970bf1cc8a8d8`, account inventory `3e54fb335214545c085c2828d8320b775d236f5b`, uploaded manifest `0eb48045cc4d145685fe6fa0a9cbb564281a4a36`. Preserve the original source corpus and retain this provenance record.
 
 
 ### Final validation receipt update — 2026-12-02
@@ -262,3 +262,9 @@ The four evidence commits are additive and isolated to `GOLDEN_ATLAS_FORGE/repor
 - Run #46920436899 validated the prior evidence head `176fa5f8e6bea0ce0f4a96b58ea217cac9b50b70`: compileall succeeded, 81 unit tests passed, discovery skipped.
 - Main has no workflow files; the unrelated CodeQL run #46761354958 is not an hourly Golden Atlas discovery receipt.
 - Final report/source-register edits are documentation-only and will be validated by their own PR run.
+
+
+### Evidence-tail commit
+- Daily report clarification commit: `57568bb8d23d0f82b6f4c69c075504ce04395a8d`.
+- Source-register receipt commit before this tail: `04dd1cdaf430c5001fdb0d8732d4bddac9cb0b2b`.
+- The latest source-register commit is the branch HEAD after this update; use the GitHub branch history as the final rollback anchor.
