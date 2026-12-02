@@ -79,10 +79,9 @@ The bounded controller uses max cycles 8, max queue 20, max depth 8 and max obse
 
 ## CI and hourly workflow receipts
 
-- Pre-refresh PR validation: [run #46915675619](https://github.com/Azazeleous/The-Golden-Atlas-Forge/actions/runs/46915675619).
-- `validate` job: **success**; compileall completed; **81 unit tests passed**.
-- `discover` job: **skipped** for the pull-request event.
-- No schedule-triggered run was observed for the PR head or default-branch HEAD.
+- Earlier PR validation: [run #46915675619](https://github.com/Azazeleous/The-Golden-Atlas-Forge/actions/runs/46915675619) succeeded.
+- Final evidence-branch validation before this report refresh: [run #46920436899](https://github.com/Azazeleous/The-Golden-Atlas-Forge/actions/runs/46920436899) on HEAD `176fa5f8e6bea0ce0f4a96b58ea217cac9b50b70`; `validate` succeeded, `python -m compileall -q GOLDEN_ATLAS_FORGE` succeeded, and **81 unit tests passed** in 0.086s. `discover` was skipped for the pull-request event.
+- No Golden Atlas schedule-triggered receipt was observed for the PR head or default-branch HEAD. The default branch tree contains no `.github/workflows/` files. A separate run named `Scheduled` (#46761354958) was CodeQL (`Analyze (python)`), not Golden Atlas hourly discovery.
 - The hourly workflow file currently exists on the draft PR branch, not on `main`. Scheduled workflows run from the default branch, so hourly scouting is implemented but **not operational** until the workflow is reviewed and merged. This cycle did not merge it.
 
 The four evidence commits created in this cycle are:
@@ -97,7 +96,7 @@ The four evidence commits created in this cycle are:
 - **INFERRED:** candidate relevance and integration fit.
 - **PROPOSED:** optional Tree-sitter and OPA adapter directions.
 - **BLOCKED:** source adoption from repositories without explicit license evidence.
-- **UNKNOWN:** complete dependency/SBOM scans, full advisory scans for every candidate, several failed CI causes, final post-documentation CI receipt, and the 89-file corpus boundary.
+- **UNKNOWN:** complete dependency/SBOM scans, full advisory scans for every candidate, several failed CI causes, complete post-report-refresh CI receipt, and the 89-file corpus boundary.
 
 No third-party code was imported or executed; no packages were installed; no device, credential, permission, deployment or merge action occurred. Existing root source-corpus files remain unchanged.
 
