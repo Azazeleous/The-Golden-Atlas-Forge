@@ -249,9 +249,16 @@ The Architect / Nexus / Cryptic News LLC / Project: The Nexus Generation: GaiaSS
 ### Forge invariants and CI
 - Existing original adapters remain: Tree-sitter snapshot metadata, omnipkg read-only metadata, project federation, cryptographic commitments and repair mining.
 - Bounded controller caps: cycles 8, queue 20, depth 8, observations 100. Existing tests cover queue cap, cycle detection, recursion-depth rejection, deterministic scoring and proposal/approval separation.
-- Pre-refresh PR validation run #46915675619 succeeded: compileall and 81 unit tests passed; discovery job skipped.
-- No schedule-triggered receipt was found on the PR head or main. Hourly workflow exists only on the PR branch; it is not operational until reviewed and merged to default branch.
+- Earlier PR validation #46915675619 succeeded. Final evidence-branch validation #46920436899 on HEAD `176fa5f8e6bea0ce0f4a96b58ea217cac9b50b70` also succeeded: compileall and 81 unit tests passed in 0.086s; discovery job skipped.
+- No Golden Atlas schedule-triggered receipt was found on the PR head or main. The default-branch tree has no `.github/workflows/` entries. Run #46761354958 named `Scheduled` was a CodeQL `Analyze (python)` job, not the Golden Atlas hourly workflow. The hourly workflow is present on the PR branch and is not operational from main until reviewed and merged.
 - No third-party code imported/executed, no packages installed, no devices/credentials/permissions/deployments changed, no merge performed.
 
 ### Rollback note
-The four evidence commits are additive and isolated to `GOLDEN_ATLAS_FORGE/reports/` plus this register. If rollback is required, revert in reverse order: `2bf5bc79337c21e401acdd6a30ab156ce6419961`, `cf20a6dbbe5061e040fe6413a68970bf1cc8a8d8`, `3e54fb335214545c085c2828d8320b775d236f5b`, `0eb48045cc4d145685fe6fa0a9cbb564281a4a36`. Preserve the original source corpus and retain this provenance record.
+The four evidence commits are additive and isolated to `GOLDEN_ATLAS_FORGE/reports/` plus this register. If rollback is required, revert in reverse order: the source-register refresh commit (recorded below), `2bf5bc79337c21e401acdd6a30ab156ce6419961`, `cf20a6dbbe5061e040fe6413a68970bf1cc8a8d8`, `3e54fb335214545c085c2828d8320b775d236f5b`, `0eb48045cc4d145685fe6fa0a9cbb564281a4a36`. Preserve the original source corpus and retain this provenance record.
+
+
+### Final validation receipt update — 2026-12-02
+- Daily report receipt update commit: `ce1591ef0262f35bb9478d69e68142f27a6e795c`.
+- Run #46920436899 validated the prior evidence head `176fa5f8e6bea0ce0f4a96b58ea217cac9b50b70`: compileall succeeded, 81 unit tests passed, discovery skipped.
+- Main has no workflow files; the unrelated CodeQL run #46761354958 is not an hourly Golden Atlas discovery receipt.
+- Final report/source-register edits are documentation-only and will be validated by their own PR run.
