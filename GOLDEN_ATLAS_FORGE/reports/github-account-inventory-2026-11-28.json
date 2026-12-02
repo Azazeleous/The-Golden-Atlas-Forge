@@ -65,1599 +65,1203 @@
   "repositories": {
     "Azazeleous": [
       {
-        "full_name": "Azazeleous/-z-m",
+        "full_name": null,
         "private": null,
         "default_branch": "main",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       },
       {
-        "full_name": "Azazeleous/OMNI-KERNEL-The-Oracle-Singularity",
+        "full_name": null,
         "private": null,
         "default_branch": "main",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       },
       {
-        "full_name": "Azazeleous/next.js",
+        "full_name": null,
         "private": null,
         "default_branch": "canary",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       },
       {
-        "full_name": "Azazeleous/Geocore-Shepopalopadousard-Tone-Engine",
+        "full_name": null,
         "private": null,
         "default_branch": "main",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       },
       {
-        "full_name": "Azazeleous/CRYPTIC",
+        "full_name": null,
         "private": null,
         "default_branch": "main",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       },
       {
-        "full_name": "Azazeleous/Defi-",
+        "full_name": null,
         "private": null,
         "default_branch": "main",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       },
       {
-        "full_name": "Azazeleous/Graphing",
+        "full_name": null,
         "private": null,
         "default_branch": "main",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       },
       {
-        "full_name": "Azazeleous/The-Golden-Atlas-Forge",
+        "full_name": null,
         "private": null,
         "default_branch": "main",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       },
       {
-        "full_name": "PRIVATE_REPOSITORY_REDACTED",
+        "full_name": null,
         "private": null,
         "default_branch": "main",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       },
       {
-        "full_name": "PRIVATE_REPOSITORY_REDACTED",
+        "full_name": null,
         "private": null,
         "default_branch": "main",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       },
       {
-        "full_name": "PRIVATE_REPOSITORY_REDACTED",
+        "full_name": null,
         "private": null,
         "default_branch": "main",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       },
       {
-        "full_name": "PRIVATE_REPOSITORY_REDACTED",
+        "full_name": null,
         "private": null,
         "default_branch": "main",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       },
       {
-        "full_name": "PRIVATE_REPOSITORY_REDACTED",
+        "full_name": null,
         "private": null,
         "default_branch": "main",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       },
       {
-        "full_name": "PRIVATE_REPOSITORY_REDACTED",
+        "full_name": null,
         "private": null,
         "default_branch": "main",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       },
       {
-        "full_name": "PRIVATE_REPOSITORY_REDACTEDcol",
+        "full_name": null,
         "private": null,
         "default_branch": "main",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       },
       {
-        "full_name": "PRIVATE_REPOSITORY_REDACTEDUS",
+        "full_name": null,
         "private": null,
         "default_branch": "main",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       },
       {
-        "full_name": "NexusCryptic/Welcome-Sentience",
+        "full_name": null,
         "private": null,
         "default_branch": "main",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       },
       {
-        "full_name": "PRIVATE_REPOSITORY_REDACTED",
+        "full_name": null,
         "private": null,
         "default_branch": "main",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       },
       {
-        "full_name": "NexusCryptic/The-Ledger",
+        "full_name": null,
         "private": null,
         "default_branch": "main",
-        "permissions": {
-          "admin": true,
-          "maintain": true,
-          "pull": true,
-          "push": true,
-          "triage": true
-        }
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
       }
     ],
     "Machackabook": {
       "owner": [
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "anthropic-0.5.32",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/Azazeleous",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTEDs",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "hovudstraum",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/Crypt",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/Cryptic",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/Cryptic-Nexus-Axis",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/Cryptics-Hyper-Terminal-OS",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "release",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/discovery-candidates",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/G.O.D.",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/GAIA-CORE-",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/Gaia-The-Nexus-Generation",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/gaia-visualizer",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/GAIASiris",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED-private",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/golfgemini",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/hamiltonian-incursion",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/HyperPolyGlot-SOS-",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/ideal-enigma",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "foundation",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/living-bibliography-continuity-engine",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/nexus-repo-sync",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED-SENTINEL-LEDGER",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/Nexus_Core",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/ninechat-tails",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "machackabook/Objectron",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         }
       ],
       "collaborator": [
         {
-          "full_name": "NexusCryptic/Welcome-Sentience",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         }
       ],
       "organization_member": [
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTEDUS",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTEDcol",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "NexusCryptic/The-Ledger",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "PRIVATE_REPOSITORY_REDACTED",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         },
         {
-          "full_name": "NexusCryptic/Welcome-Sentience",
+          "full_name": null,
           "private": null,
           "default_branch": "main",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         }
       ]
     },
     "Crypticmetaverse": {
       "owner": [
         {
-          "full_name": "crypticmetaverse/curriculum",
+          "full_name": null,
           "private": null,
           "default_branch": "master",
-          "permissions": {
-            "admin": true,
-            "maintain": true,
-            "pull": true,
-            "push": true,
-            "triage": true
-          }
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
         }
       ],
       "collaborator": [],
@@ -1666,9 +1270,11 @@
   },
   "discovery_policy": "Machackabook and Crypticmetaverse identities used for read-only discovery. Azazeleous identity used for the canonical target and authorized PR writes only.",
   "privacy_redaction": {
-    "applied_at": "2026-11-29T16:05:05.144Z",
-    "private_repository_names_redacted": 87,
-    "profile_ids_removed": true,
-    "policy": "Historical public inventory sanitized; private repository names and private links are redacted."
+    "applied_at": "2026-12-02T15:10:26Z",
+    "repository_identifiers_redacted": 132,
+    "repository_permission_objects_redacted": 132,
+    "visibility_classification": "UNKNOWN_FOR_HISTORICAL_2026-11-28_SNAPSHOT",
+    "prior_redaction_metadata_corrected": true,
+    "policy": "The historical snapshot retained null visibility for all repository records, so all repository identifiers and permission objects are withheld. Public repository names are preserved in later inventories where visibility was observed."
   }
 }
