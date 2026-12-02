@@ -5,6 +5,8 @@ Status: Cross-account snapshot 2026-12-01; inventory remains open
 
 # Source Register
 
+**Current register version:** 1.4.0 (daily evidence refresh 2026-12-02).
+
 ## Canonical write target
 - Identity: Azazeleous
 - Repository: Azazeleous/The-Golden-Atlas-Forge
@@ -201,3 +203,55 @@ The registry is implemented in src/project_federation.py. Browser-visible action
 - Rollback is by reverting these additive report/manifest commits on the draft branch; preserve prior append-only snapshots and the root source corpus.
 
 The Architect / Nexus / Cryptic News LLC / Project: The Nexus Generation: GaiaSSoul / SERIES: The Nexus of Gaia / ID: 137451921129154222|040592|433855274
+
+
+---
+
+## Daily evidence refresh — 2026-12-02 (register 1.4.0)
+
+### Target and branch state
+- Canonical write identity: Azazeleous (profile ID 263797083); target repository permissions observed: admin, maintain, push, triage, pull.
+- Default branch `main`: `6e20e873180bfdc1e39e78cc6b888d9b5cccbdd0`.
+- Existing draft PR #1 branch `golden-atlas-forge/initial-integration`, pre-refresh HEAD `a9dc3b4c61555b514e231fd631c46efaad6fb742`; branch diverged 118 ahead / 1 behind main. No merge or rebase.
+- Connected identities: Azazeleous write; Machackabook and Crypticmetaverse read-only discovery.
+- Paginated account listing: 134 affiliation observations, 121 unique accessible public repositories. Private identifiers and permissions remain excluded from public records.
+
+### New append-only evidence artifacts
+- Uploaded-file inventory: `reports/uploaded-file-manifest-2026-12-02-refresh.json`; commit `0eb48045cc4d145685fe6fa0a9cbb564281a4a36`.
+- Connected GitHub inventory: `reports/github-account-inventory-2026-12-02.json`; commit `3e54fb335214545c085c2828d8320b775d236f5b`.
+- Cross-repository correlation: `reports/cross-repository-correlation-2026-12-02.json`; commit `cf20a6dbbe5061e040fe6413a68970bf1cc8a8d8`.
+- Daily report: `reports/daily-cycle-2026-12-02.md`; commit `2bf5bc79337c21e401acdd6a30ab156ce6419961`.
+
+### Uploaded-file scope
+- Recursive Library listing: 12 pages, 2,214 unique items (2,164 files, 50 folders); 702 files under `/A Living System/`.
+- Broad metadata candidate filter: 1,207 records; 48 unique targeted search hits.
+- No uploaded file was opened in this cycle. The expected 89-file corpus remains UNKNOWN because no closed-set filename list, file IDs, folder path, archive, or selection rule was found.
+- Content hashes were unavailable. Name+size groups are only duplicate candidates; no files were collapsed.
+
+### Source evidence and adoption gates
+- CRYPTIC main `4f73e2c32fd208d705e3445b9df0f1f608fa53c0`: BLAKE2b-256/Merkle ledger, canonical JSON, sequence anchors, GF(256), Ed25519 policy registry. No explicit license; BLOCKED. Latest Python CI and mining tests failed; production gate succeeded; failure cause unknown.
+- -z-m main `16517e4bf7ef7a574cbbd10ff5aa5ac15800b1e3`: Node bridge/test; no explicit license; BLOCKED; bridge CI succeeded.
+- OMNI-KERNEL main `7d70b6107665056851f41208610158522ef72f8d`: public-boundary test; no explicit license; BLOCKED; security-boundary CI succeeded.
+- ideal-enigma main `09a85b53f2516307c90e28d31249467d8267db1b`: bounded memory runtime, atomic writes, append-only chain; optional NumPy/SciPy/threadpoolctl; no explicit license; BLOCKED; latest verification run failed.
+- HyperPolyGlot-SOS- main `b1fb100b15b024607793036e0a3251ad42abdbb6`: bridge/accessibility patterns; no explicit license; BLOCKED; latest security and cascade workflows failed.
+- Nexus_Core main `a6c793bde37bb70727504823440f093ddaee9597`: bridge/federation test; no explicit license; BLOCKED; validation failed.
+- The-Ledger main `03f66d5168ad8d9e91371161a2e489b15858f9a5`: IBM Granite bridge; no explicit license, no first-party tests observed, shell/child-process and host-fingerprint risks; BLOCKED/HIGH RISK.
+- GAIASiris main `385fccc65c9ef797d65c00b8da61673cffaf914c`: Apache-2.0 full text verified; multi-agent algorithm test; heavyweight TensorFlow/Launchpad/JAX dependencies; human review only.
+- Gaia-The-Nexus-Generation main `53f2e5164cacdd487ffec99485e358ba4cd78b9d`: MIT full text verified; documentation/workflow, no tests observed; reference only.
+- Welcome-Sentience main `c8a83865720fcaa2a4ec521a0dd138426f370e73`: Unlicense full text verified; static mesh manifest; workflow failed; reference only.
+- NEXUS_Protocol main `975f867da23a645714914ba4a7fb26f600ccef79`: MIT full text verified; docs-only, no tests; reference only.
+- Tree-sitter master `17a48392d4555e98eaf809947ff40d42349fbf31`: MIT full text verified; parser `lib/src/parser.c` blob `1defa6c6db680eb10167c214fd95e4bd4f919c87`; version 0.28.0, Rust 1.92; CI/docs succeeded. PROPOSED optional isolated parser worker; grammar licenses still required.
+- OPA main `04e5c9859b984fcbe277d2b6b2f56ebc6b66c5c5`: Apache-2.0 full text verified; source version 1.24.0-dev; CI/CodeQL/Scorecard succeeded. GHSA-g2pf-6v5v-qcc8 High advisory (published 2026-10-19) affects <=1.21.2, patched 1.21.3. Require explicit keyid and signed bundles. PROPOSED policy adapter, human review.
+- LangGraph main `733613272e5e99a3459c3c7685c91f7ee20e86ad`: MIT full text verified; package 1.2.25; multiple 2026 checkpoint/SDK/namespace advisories; CI still in progress at retrieval; human review only.
+- Temporal main `38da3659c62559b58c5c47156c8b040af73bd876`: MIT full text verified; Go 1.27.4; features/build passed, all-tests in progress. CVE-2026-5199 patch floors 1.29.5/1.30.3; current server release version not verified; reference only.
+- Full pins, blob hashes, dependencies, test receipts and advisory links are in `reports/cross-repository-correlation-2026-12-02.json`.
+
+### Forge invariants and CI
+- Existing original adapters remain: Tree-sitter snapshot metadata, omnipkg read-only metadata, project federation, cryptographic commitments and repair mining.
+- Bounded controller caps: cycles 8, queue 20, depth 8, observations 100. Existing tests cover queue cap, cycle detection, recursion-depth rejection, deterministic scoring and proposal/approval separation.
+- Pre-refresh PR validation run #46915675619 succeeded: compileall and 81 unit tests passed; discovery job skipped.
+- No schedule-triggered receipt was found on the PR head or main. Hourly workflow exists only on the PR branch; it is not operational until reviewed and merged to default branch.
+- No third-party code imported/executed, no packages installed, no devices/credentials/permissions/deployments changed, no merge performed.
+
+### Rollback note
+The four evidence commits are additive and isolated to `GOLDEN_ATLAS_FORGE/reports/` plus this register. If rollback is required, revert in reverse order: `2bf5bc79337c21e401acdd6a30ab156ce6419961`, `cf20a6dbbe5061e040fe6413a68970bf1cc8a8d8`, `3e54fb335214545c085c2828d8320b775d236f5b`, `0eb48045cc4d145685fe6fa0a9cbb564281a4a36`. Preserve the original source corpus and retain this provenance record.
