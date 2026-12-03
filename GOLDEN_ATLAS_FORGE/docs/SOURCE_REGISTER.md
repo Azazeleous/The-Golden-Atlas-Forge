@@ -1,11 +1,11 @@
 [SS][TDOC-META-WRAPPER-V8-§-GOLDEN-ATLAS-SOURCES]
 Document: GAF-SOURCES-001
-Version: 1.3.0
-Status: Cross-account snapshot 2026-12-01; inventory remains open
+Version: 1.5.0
+Status: Cross-account snapshot 2026-12-03; inventory remains open
 
 # Source Register
 
-**Current register version:** 1.4.0 (daily evidence refresh 2026-12-02).
+**Current register version:** 1.5.0 (daily evidence refresh 2026-12-03).
 
 ## Canonical write target
 - Identity: Azazeleous
@@ -268,3 +268,20 @@ The four evidence commits are additive and isolated to `GOLDEN_ATLAS_FORGE/repor
 - Daily report clarification commit: `57568bb8d23d0f82b6f4c69c075504ce04395a8d`.
 - Source-register receipt commit before this tail: `04dd1cdaf430c5001fdb0d8732d4bddac9cb0b2b`.
 - The latest source-register commit is the branch HEAD after this update; use the GitHub branch history as the final rollback anchor.
+
+
+## Cross-account Oracle review — 2026-12-03
+
+Retrieval timestamp: 2026-12-03T14:40:50Z. This is an append-only daily evidence entry; earlier source pins and decisions remain historical.
+
+- Re-resolved identities: Azazeleous (263797083) is the canonical write target; Machackabook (219579651) and Crypticmetaverse (238898575) were read-only. Azazeleous repository metadata confirms admin/maintain/pull/push on `Azazeleous/The-Golden-Atlas-Forge`.
+- PR #1 remains open, draft, unmerged; branch `golden-atlas-forge/initial-integration`, head `8564bb420fdac0e51e7ad0856561b0aeec9ff62a`; 48 changed files. PR #2 remains open, draft, unmerged and untouched.
+- The main-branch workflow path `.github/workflows/golden-atlas-hourly.yml` and main-branch source-register path both returned 404. The hourly workflow is present on the PR branch only. Exact-head schedule query returned zero runs. PR validation run #46920806142 (run number 93) succeeded in the validate job; discover was skipped. Do not describe this as an hourly discovery execution.
+- Inspected current branch source/test files and blob SHAs are recorded in `reports/daily-cycle-2026-12-03.md`. The Tree-sitter adapter remains snapshot-only; it does not load parser code or launch a worker. Its receipt claims remain UNKNOWN until a trusted supervisor independently verifies them.
+- Four Library uploads were opened and assessed; exact filenames, file IDs, refs, source type, format, relevance and status are recorded in `reports/uploaded-file-review-2026-12-03.json`. The 89-file reference corpus remains unbounded/unidentified. No content hashes were available; no deduplication by filename/size was promoted to a content-hash claim.
+- The Scout is metadata-only and records repository search metadata; it does not pin source commits or verify full license text. No external code was imported or executed, no packages installed, and no device/credential/permission/deployment changes made.
+- Evidence gaps: exhaustive Library pagination, exact 89-file selection, full private repository inventory regeneration, complete dependency/SBOM and advisory coverage, parser supervisor evidence, and scheduled-run activation on default branch.
+- Next candidate: implement original supervisor receipt-verification contracts and tests before enabling any native parser or grammar.
+
+### Rollback note — 2026-12-03
+The new report and four-file review supplement are additive. Revert the source-register update first, then `reports/uploaded-file-review-2026-12-03.json`, then `reports/daily-cycle-2026-12-03.md`. Root source corpus and earlier append-only evidence remain unchanged.
