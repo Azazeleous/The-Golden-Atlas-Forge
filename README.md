@@ -60,3 +60,7 @@ The scout uses Python's standard library. Set `GITHUB_TOKEN` to improve GitHub A
 
 The Architect / Nexus / Cryptic News LLC / Project: The Nexus Generation: GaiaSSoul  
 SERIES: The Nexus of Gaia / ID: 137451921129154222|040592|433855274
+
+## CRYPTIC Universal Discovery Atlas
+
+This repository now carries the additive six-domain Atlas contract for source-backed knowledge, repository, data, digital-asset, computational, and infrastructure discoveries. Duplicate observations and divergent sources remain independently addressable. See `docs/CRYPTIC_UNIVERSAL_MINING_ATLAS.md` and `atlas/cryptic-universal-mining-v1.json`.
