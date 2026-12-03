@@ -1,0 +1,45 @@
+{
+  "schema": "cryptic.golden-atlas.universal-mining.v1",
+  "title": "CRYPTIC",
+  "version": "1.0.0",
+  "status": "index_contract",
+  "domains": [
+    "knowledge",
+    "repository",
+    "data",
+    "digital_asset",
+    "computational",
+    "infrastructure"
+  ],
+  "record_fields": [
+    "source_ref",
+    "observed_at",
+    "schema",
+    "payload_sha256",
+    "artifact_id",
+    "observation_id",
+    "evidence_state",
+    "parent_ids",
+    "related_ids"
+  ],
+  "evidence_states": [
+    "observed",
+    "correlated",
+    "verified",
+    "rejected"
+  ],
+  "preservation": {
+    "delete_existing": false,
+    "overwrite_existing": false,
+    "preserve_duplicate_observations": true,
+    "branch_coexistence": true
+  },
+  "digital_asset_policy": {
+    "public_read_only": true,
+    "private_key_ingestion": false,
+    "seed_phrase_ingestion": false,
+    "unauthorized_unlock": false,
+    "signing": false,
+    "transfer": false
+  }
+}
