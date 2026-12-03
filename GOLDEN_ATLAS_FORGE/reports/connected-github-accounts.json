@@ -1,0 +1,1170 @@
+{
+  "schema": "golden-atlas-connected-github-accounts/v1",
+  "retrieved_at": "2026-11-28T15:13:35.212Z",
+  "write_target": "Azazeleous/The-Golden-Atlas-Forge",
+  "note": "Connector-visible repository inventory only. Zero returned repositories does not prove that an account owns no repositories; it records what this connection exposed at retrieval time.",
+  "accounts": [
+    {
+      "connected_identity": "Crypticmetaverse",
+      "profile": {
+        "id": "238898575",
+        "name": null,
+        "email": null,
+        "nickname": "crypticmetaverse",
+        "picture": null,
+        "workspace_id": null,
+        "workspace_name": null,
+        "workspace_picture": null
+      },
+      "repository_count_returned": 0,
+      "repositories": [],
+      "affiliation_scoped_listing": {
+        "owner_count": 1,
+        "collaborator_count": 0,
+        "organization_member_count": 0,
+        "repositories": [
+          {
+            "full_name": "crypticmetaverse/curriculum",
+            "default_branch": "master",
+            "visibility": "public",
+            "permissions": {
+              "admin": true,
+              "maintain": true,
+              "pull": true,
+              "push": true,
+              "triage": true
+            },
+            "oracle_use": "READ_ONLY"
+          }
+        ],
+        "note": "Generic list returned 0; affiliation-scoped listing and get_repo confirmed one owned repository. This identity was used read-only."
+      },
+      "connected_installations_observed": []
+    },
+    {
+      "connected_identity": "Machackabook",
+      "profile": {
+        "id": "219579651",
+        "name": null,
+        "email": null,
+        "nickname": "machackabook",
+        "picture": null,
+        "workspace_id": null,
+        "workspace_name": null,
+        "workspace_picture": null
+      },
+      "repository_count_returned": 100,
+      "repositories": [
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": "machackabook/Nexus_Core",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": "machackabook/The-Nexus-Generation",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Gaia-The-Nexus-Generation",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": "machackabook/The-NexusGemini-V1",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/Welcome-Sentience",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "hovudstraum",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "odin",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": "machackabook/GAIASiris",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": null,
+          "default_branch": "release",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "anthropic-0.5.32",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "master",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": "machackabook/golfgemini",
+          "default_branch": "master",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "machackabook/nexus-repo-sync",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        }
+      ],
+      "affiliation_scoped_listing": {
+        "owner_count": 100,
+        "collaborator_count": 1,
+        "organization_member_count": 11,
+        "owner_page_offsets_checked": [
+          0,
+          100
+        ],
+        "note": "Owner page at offset 100 returned 0; collaborator and organization-member lists were each paginated. Used read-only for discovery."
+      },
+      "oracle_use": "READ_ONLY"
+    },
+    {
+      "connected_identity": "Azazeleous",
+      "profile": {
+        "id": "263797083",
+        "name": null,
+        "email": null,
+        "nickname": "Azazeleous",
+        "picture": null,
+        "workspace_id": null,
+        "workspace_name": null,
+        "workspace_picture": null
+      },
+      "repository_count_returned": 19,
+      "repositories": [
+        {
+          "full_name": "Azazeleous/-z-m",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "Azazeleous/OMNI-KERNEL-The-Oracle-Singularity",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "Azazeleous/next.js",
+          "default_branch": "canary",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "Azazeleous/Geocore-Shepopalopadousard-Tone-Engine",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "Azazeleous/CRYPTIC",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "Azazeleous/Defi-",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "Azazeleous/Graphing",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "Azazeleous/The-Golden-Atlas-Forge",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": "NexusCryptic/NEXUS_Protocol",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/NEXUS",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": "NexusCryptic/Welcome-Sentience",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        },
+        {
+          "full_name": null,
+          "default_branch": "main",
+          "visibility": "private",
+          "archived": false,
+          "permissions": null,
+          "redacted": true
+        },
+        {
+          "full_name": "NexusCryptic/The-Ledger",
+          "default_branch": "main",
+          "visibility": "public",
+          "archived": false,
+          "permissions": {
+            "admin": true,
+            "maintain": true,
+            "pull": true,
+            "push": true,
+            "triage": true
+          }
+        }
+      ],
+      "affiliation_scoped_listing": {
+        "owner_count": 8,
+        "collaborator_count": 1,
+        "organization_member_count": 11,
+        "unique_repository_count": 19,
+        "note": "One repository appears in more than one affiliation/organization view; unique count is not the sum of role counts."
+      },
+      "oracle_use": "CANONICAL_WRITE_TARGET"
+    }
+  ],
+  "write_target_details": {
+    "connected_identity": "Azazeleous",
+    "repository": "Azazeleous/The-Golden-Atlas-Forge",
+    "default_branch": "main",
+    "visibility": "public",
+    "permissions": {
+      "admin": true,
+      "maintain": true,
+      "pull": true,
+      "push": true,
+      "triage": true
+    },
+    "policy": "Only this identity is used for writes in this cycle."
+  },
+  "policy_note": "Account ownership and API permissions are provenance metadata only; they do not establish source license, correctness or approval. Machackabook and Crypticmetaverse were used read-only.",
+  "privacy_redaction": {
+    "applied_at": "2026-11-29T16:02:37.107Z",
+    "profile_email_fields_redacted": 3,
+    "private_repository_names_redacted": 99,
+    "private_repository_permission_objects_redacted": 99,
+    "policy": "Public-safe inventory: private repository identifiers and private-repository permission details are withheld; per-identity counts and visibility are retained."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "golden-atlas-uploaded-file-review/v1",
+  "retrieved_at": "2026-12-03T14:40:50Z",
+  "scope": "Focused follow-up assessment of four Library search results; not the referenced closed 89-file corpus.",
+  "records": [
+    {
+      "filename": "ADAM_PENDING_VERIFICATION_2026-10-24.md",
+      "file_id": "file_00000000ed3081f98a4db78af6ad9176",
+      "ref_id": "turn17file1",
+      "source_type": "ChatGPT Library upload",
+      "format": "text/markdown",
+      "relevance": "high",
+      "access_status": "opened_full_and_assessed",
+      "assessment": "Evidence-first GAIA/NEXUS integration matrix; distinguishes local core verification from unverified cloud/device deployment."
+    },
+    {
+      "filename": "Create Integration Roadmap.txt",
+      "file_id": "file_0000000013d081fd854217a83021f517",
+      "ref_id": "turn17file2",
+      "source_type": "ChatGPT Library upload",
+      "format": "text/plain",
+      "relevance": "high",
+      "access_status": "opened_full_and_assessed",
+      "assessment": "Historical search roadmap and source-location uncertainty; useful for corpus discovery provenance."
+    },
+    {
+      "filename": "GAIA_NEXUS_IP_PROVENANCE_REGISTRY_v1.md",
+      "file_id": "file_000000001ce881f98e8c715b4d7b47b9",
+      "ref_id": "turn17file9",
+      "source_type": "ChatGPT Library upload",
+      "format": "text/markdown",
+      "relevance": "high",
+      "access_status": "opened_full_and_assessed",
+      "assessment": "Registry identity, artifact lineage, proof-of-work levels and explicit distinction between provenance claims and legal registration."
+    },
+    {
+      "filename": "GEMINI.md",
+      "file_id": "file_00000000c38081f9a6433b80463a0ff2",
+      "ref_id": "turn17file13",
+      "source_type": "ChatGPT Library upload",
+      "format": "text/markdown",
+      "relevance": "high",
+      "access_status": "opened_full_and_assessed",
+      "assessment": "Repository charter with human-gated promotion, least privilege, no simulated metrics, and untrusted repository-instruction boundaries."
+    }
+  ],
+  "deduplication": {
+    "content_hashes_available": false,
+    "action": "No content-based deduplication performed; all file IDs retained."
+  },
+  "corpus_status": {
+    "referenced_count": 89,
+    "closed_set_identified": false,
+    "fully_assessed_in_this_cycle": 4
+  }
+}

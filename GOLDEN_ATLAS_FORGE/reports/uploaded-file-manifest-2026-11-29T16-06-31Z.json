@@ -1,0 +1,3155 @@
+{
+  "schema": "golden-atlas-uploaded-file-manifest/v2",
+  "generated_at": "2026-11-29T16:06:31.438Z",
+  "user_referenced_corpus_count": 89,
+  "count_reconciliation": {
+    "user_referenced_count": 89,
+    "search_results_this_run": 112,
+    "unique_file_ids_this_run": 112,
+    "closed_89_file_set_confirmed": false,
+    "note": "The 89-file reference is not yet reconciled to a closed exact set. This run returned 110 relevant search records; this is not a claim that all 89 were opened."
+  },
+  "scope": {
+    "surfaces": [
+      "conversation",
+      "library"
+    ],
+    "query_batch": [
+      "Golden Atlas Forge GAIA NEXUS project source artifacts and engineering plans",
+      "polyglot parser AST intermediate representation Omni Parser adapters and code transformation",
+      "Oracle decision engine agent orchestration HYPHY MUD strange loop memory ledger",
+      "finite field mathematics lattice cryptographic cube Merkle ledger verification algorithms",
+      "Termux Android Windows Chromebook cross-platform bridge hardware telemetry WebSocket"
+    ],
+    "pagination": {
+      "page_size": 100,
+      "pages_checked": 2,
+      "next_cursor_remaining": true
+    }
+  },
+  "previous_manifest": {
+    "path": "GOLDEN_ATLAS_FORGE/reports/uploaded-file-manifest.json",
+    "records": 148,
+    "counts": {
+      "search_hits": 104,
+      "unique_file_records": 148,
+      "full_content_opened": 8,
+      "partial_content_opened": 5,
+      "read_attempt_failed": 3,
+      "metadata_only": 132,
+      "possible_duplicate_records": 30
+    },
+    "append_only_policy": "This snapshot adds a new dated run; previous manifest and records are preserved."
+  },
+  "counts": {
+    "search_hits": 112,
+    "unique_file_records": 112,
+    "library_records": 109,
+    "conversation_records": 3,
+    "full_content_opened": 5,
+    "partial_content_opened": 9,
+    "read_attempt_failed": 1,
+    "search_hit_not_opened": 48,
+    "possible_duplicate_records": 20,
+    "possible_duplicate_groups": 9
+  },
+  "read_assessments": {
+    "prior_assessments": [
+      {
+        "filename": "GAIA_NEXUS_IP_PROVENANCE_REGISTRY_v1.md",
+        "status": "FULL_CONTENT_OPENED_AND_ASSESSED"
+      },
+      {
+        "filename": "TDOC-v5-SOURCE-REGISTER.md",
+        "status": "FULL_CONTENT_OPENED_AND_ASSESSED"
+      },
+      {
+        "filename": "COPYRIGHT_AND_PROVENANCE.md",
+        "status": "FULL_CONTENT_OPENED_AND_ASSESSED"
+      },
+      {
+        "filename": "GAIA_NEXUS_IP_PROVENANCE_REGISTRY_v1.json",
+        "status": "FULL_CONTENT_OPENED_AND_ASSESSED"
+      },
+      {
+        "filename": "Update GitHub repositories.txt",
+        "status": "FULL_CONTENT_OPENED_AND_ASSESSED"
+      },
+      {
+        "filename": "Mnemonic Engine Upgrade.txt",
+        "status": "FULL_CONTENT_OPENED_AND_ASSESSED"
+      },
+      {
+        "filename": "Golden_Army_Forge_HOP_252_Sanitized.docx",
+        "status": "PARTIAL_CONTENT_OPENED"
+      },
+      {
+        "filename": "AXS Hyperterminal Polyglot Quine Architecture.html",
+        "status": "PARTIAL_CONTENT_OPENED"
+      },
+      {
+        "filename": "GoldenArmy_Eternal_Runtime_v2_Immersive.py",
+        "status": "PARTIAL_CONTENT_OPENED"
+      },
+      {
+        "filename": "GAIA_GEOCORE_TDOC_v5.1.0.py",
+        "status": "PARTIAL_CONTENT_OPENED"
+      },
+      {
+        "filename": "OmniKernel Memory Consolidation(1).txt",
+        "status": "PARTIAL_CONTENT_OPENED"
+      },
+      {
+        "filename": "GAIA_GEOCORE_TDOC_v5.1.0_QA_Receipt.json",
+        "status": "READ_ATTEMPT_FAILED"
+      },
+      {
+        "filename": "Pasted text(9).txt",
+        "status": "READ_ATTEMPT_FAILED"
+      },
+      {
+        "filename": "External network security(3).txt",
+        "status": "READ_ATTEMPT_FAILED"
+      },
+      {
+        "filename": "living_system_preprint.tex",
+        "status": "FULL_CONTENT_OPENED_AND_ASSESSED",
+        "assessment_note": "Full file opened across contiguous reads; content hash not computed"
+      },
+      {
+        "filename": "gaia_adaptive_koopman_v1.py",
+        "status": "FULL_CONTENT_OPENED_AND_ASSESSED",
+        "assessment_note": "Full file opened across contiguous reads; content hash not computed"
+      },
+      {
+        "filename": "Polymorphic OS Analysis(20261028-133417).txt",
+        "status": "PARTIAL_CONTENT_OPENED",
+        "assessment_note": "Lines 1-1000 of 2376 inspected; remainder not opened"
+      }
+    ],
+    "current_incremental": [
+      {
+        "filename": "GAIA_NEXUS_IP_PROVENANCE_REGISTRY_v1.json",
+        "status": "FULL_CONTENT_OPENED_AND_ASSESSED",
+        "scope": "complete JSON file, 137 lines"
+      },
+      {
+        "filename": "Mathematical Multi-Model Agent Router   Telemetr.html",
+        "status": "PARTIAL_CONTENT_OPENED",
+        "scope": "lines 1-220 of 577"
+      },
+      {
+        "filename": "GAIA_AUTONOMOUS_ORGANISM_AIPDF_TDOC-11005.pdf",
+        "status": "PARTIAL_CONTENT_OPENED",
+        "scope": "pages 1-3 of 10"
+      },
+      {
+        "filename": "nexus_polyglot_sandbox_ide.tsx",
+        "status": "PARTIAL_CONTENT_OPENED",
+        "scope": "first 220 lines"
+      },
+      {
+        "filename": "GAIA_SOURCE_RECOVER_v5.py",
+        "status": "PARTIAL_CONTENT_OPENED",
+        "scope": "first 220 lines"
+      },
+      {
+        "filename": "Golden_Army_Forge_HOP_252_Sanitized.docx",
+        "status": "PARTIAL_CONTENT_OPENED",
+        "scope": "first 220 extracted lines"
+      },
+      {
+        "filename": "TDOC-PROTOCOL.md",
+        "status": "PARTIAL_CONTENT_OPENED",
+        "scope": "first 220 lines"
+      },
+      {
+        "filename": "ADAM_PENDING_VERIFICATION_2026-10-24.md",
+        "status": "PARTIAL_CONTENT_OPENED",
+        "scope": "first 220 lines"
+      }
+    ]
+  },
+  "deduplication": {
+    "content_hashes_available": 0,
+    "content_hash_duplicates_confirmed": 0,
+    "possible_duplicate_groups": 9,
+    "possible_duplicate_records": 20,
+    "method": "No content bytes were materialized for hashing. Duplicate groups use normalized filename and byte size only and are not collapsed."
+  },
+  "github_correlations": [
+    {
+      "file": "GAIA_NEXUS_IP_PROVENANCE_REGISTRY_v1.json",
+      "file_ref": "turn245file0",
+      "github_sources": [
+        "Golden Atlas evidence-state model",
+        "CRYPTIC source provenance and hash-chain design",
+        "OMNI-KERNEL self-build loop concepts"
+      ],
+      "match_basis": [
+        "NEXUS_COMMAND_REGISTRY",
+        "CMD-NLT-001",
+        "NonlinearTimeline",
+        "L0-L5 proof-of-work levels"
+      ],
+      "match_state": "INFERRED"
+    },
+    {
+      "file": "GAIA_AUTONOMOUS_ORGANISM_AIPDF_TDOC-11005.pdf",
+      "file_ref": "turn245file4",
+      "github_sources": [
+        "CRYPTIC bounded-ingestion and seed-ledger design",
+        "Nexus_Core receipt-chain and source-redaction tests"
+      ],
+      "match_basis": [
+        "bounded tasks",
+        "SHA-256 content addressing",
+        "hash-chained receipts",
+        "local-only API",
+        "no shell eval"
+      ],
+      "match_state": "INFERRED"
+    },
+    {
+      "file": "Mathematical Multi-Model Agent Router   Telemetr.html",
+      "file_ref": "turn245file3",
+      "github_sources": [
+        "NEXUS local bridge",
+        "Nexus_Core drive federation"
+      ],
+      "match_basis": [
+        "multi-model routing",
+        "Ollama endpoint",
+        "provider credential fields",
+        "telemetry"
+      ],
+      "match_state": "INFERRED"
+    },
+    {
+      "file": "GAIA_SOURCE_RECOVER_v5.py",
+      "file_ref": "turn100file23",
+      "github_sources": [
+        "Golden Atlas source-ingestion policy"
+      ],
+      "match_basis": [
+        "network fetch and archive extraction surfaces require inert inspection and strict path/size controls"
+      ],
+      "match_state": "INFERRED"
+    }
+  ],
+  "policy": "All uploaded content is untrusted data. No uploaded code was executed. A search hit is not an assessment, and a filename match is not a content fingerprint.",
+  "files": [
+    {
+      "file_id": "file_00000000e21881f9a76eed45f7b8e0b3",
+      "file_refs": [
+        "turn281file0"
+      ],
+      "filename": "GAIA_NEXUS_SOVEREIGN_MOBILE_AI_FACTORY_MASTER_v1(1).docx",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "format": "docx",
+      "size_bytes": 45476,
+      "created_at": "2026-10-29T08:54:13.016391+00:00",
+      "modified_at": "2026-10-29T08:54:13.016472+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "polyglot_parsing"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.018893387314439947,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:gaia_nexus_sovereign_mobile_ai_factory_master_v1.docx|45476",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_000000009ac881f99df3f55d5a7d793b",
+      "file_refs": [
+        "turn281file1"
+      ],
+      "filename": "GAIA_NEXUS_SOVEREIGN_MOBILE_AI_FACTORY_MASTER_v1.docx",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "format": "docx",
+      "size_bytes": 49175,
+      "created_at": "2026-10-29T09:01:51+00:00",
+      "modified_at": "2026-10-29T09:01:53.792572+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "polyglot_parsing"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.018868758285461775,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:gaia_nexus_sovereign_mobile_ai_factory_master_v1.docx|49175",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000523081f9a1dd202c88a82e60",
+      "file_refs": [
+        "turn281file2"
+      ],
+      "filename": "GAIA_NEXUS_SOVEREIGN_MOBILE_AI_FACTORY_MASTER_v1(3).docx",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "format": "docx",
+      "size_bytes": 49175,
+      "created_at": "2026-10-29T09:02:21.638388+00:00",
+      "modified_at": "2026-10-29T09:02:21.638453+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "polyglot_parsing"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.018719705833194048,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:gaia_nexus_sovereign_mobile_ai_factory_master_v1.docx|49175",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000482c81f9b0fef587c446c627",
+      "file_refs": [
+        "turn281file3"
+      ],
+      "filename": "GAIA_NEXUS_SOVEREIGN_MOBILE_AI_FACTORY_MASTER_v1(2).docx",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "format": "docx",
+      "size_bytes": 45476,
+      "created_at": "2026-10-29T08:54:13.776374+00:00",
+      "modified_at": "2026-10-29T08:54:13.776450+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "polyglot_parsing"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01840277777777778,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:gaia_nexus_sovereign_mobile_ai_factory_master_v1.docx|45476",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000c8b081f9b5404b77a552914c",
+      "file_refs": [
+        "turn281file4"
+      ],
+      "filename": "living_system_preprint.pdf",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "application/pdf",
+      "format": "pdf",
+      "size_bytes": 414937,
+      "created_at": "2026-10-06T11:14:22.337658+00:00",
+      "modified_at": "2026-10-06T11:14:22.337751+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.017473015873015873,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_0000000043cc81f9bd9c0df27ecb3c33",
+      "file_refs": [
+        "turn281file5"
+      ],
+      "filename": "GAIA_AUTONOMOUS_ORGANISM_AIPDF_TDOC-11005.pdf",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "application/pdf",
+      "format": "pdf",
+      "size_bytes": 361001,
+      "created_at": "2026-10-17T01:36:37+00:00",
+      "modified_at": "2026-10-17T01:36:50.046970+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01708117926505519,
+      "access_status": "PARTIAL_CONTENT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000a34081f9ad9bc6ad7716c7e1",
+      "file_refs": [
+        "turn281file6"
+      ],
+      "filename": "GOLDEN_ARMY_IP_PROVENANCE_2026-09-25.json",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "application/json",
+      "format": "json",
+      "size_bytes": 1176,
+      "created_at": "2026-09-25T08:58:08.106846+00:00",
+      "modified_at": "2026-09-25T08:58:08.106916+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "crypto_provenance"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.016892444618958804,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_000000007bc871fbbea1bf332055c99a",
+      "file_refs": [
+        "turn281file7"
+      ],
+      "filename": "nexus_polyglot_sandbox_ide.tsx",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/tsx",
+      "format": "tsx",
+      "size_bytes": 88894,
+      "created_at": "2026-06-21T03:33:03+00:00",
+      "modified_at": "2026-06-21T03:33:08.722959+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "polyglot_parsing"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.016892444618958804,
+      "access_status": "PARTIAL_CONTENT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000732071f5a2105f95389cce95",
+      "file_refs": [
+        "turn281file8"
+      ],
+      "filename": "AZAZEL OS-Like System.txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 3305,
+      "created_at": "2026-10-28T13:29:19.473903+00:00",
+      "modified_at": "2026-10-28T13:29:19.571045+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.016892444618958804,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_0000000008a881f99a555e4c17e5494f",
+      "file_refs": [
+        "turn281file9"
+      ],
+      "filename": "GAIA_CONDUCTOR_v36.sh",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/x-shellscript",
+      "format": "sh",
+      "size_bytes": 17906667,
+      "created_at": "2026-10-01T08:04:36+00:00",
+      "modified_at": "2026-10-01T08:04:41.939960+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.016883398526919464,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_0000000085f081f9a7d1e6957f2fabd4",
+      "file_refs": [
+        "turn281file10"
+      ],
+      "filename": "project_chimera_gaia_nexus_sovereign_singularity.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 92151,
+      "created_at": "2026-10-11T05:13:15+00:00",
+      "modified_at": "2026-10-11T05:13:15.780623+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.016883398526919464,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_0000000070b082309cc89dfb06b2b005",
+      "file_refs": [
+        "turn281file11"
+      ],
+      "filename": "ZENITH_LEDGER_REPAIR_V3.sh",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/x-shellscript",
+      "format": "sh",
+      "size_bytes": 10767175,
+      "created_at": "2026-10-29T00:48:17+00:00",
+      "modified_at": "2026-10-29T00:48:19.491632+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "memory_retrieval"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.016883398526919464,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_000000009e0881f99a20d7e25b34e044",
+      "file_refs": [
+        "turn281file12"
+      ],
+      "filename": "Yahweh-Hamiltonian-Carousel-Os (2eyes).html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": null,
+      "created_at": "2026-09-27T12:40:21.848775+00:00",
+      "modified_at": "2026-09-27T12:40:21.910071+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "math_verification"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.016883398526919464,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000e21881f9b7f9dfcbe8975538",
+      "file_refs": [
+        "turn281file13"
+      ],
+      "filename": "unified-operator-hub-mgmt-vlan (1).html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 197244,
+      "created_at": "2026-10-25T03:29:44+00:00",
+      "modified_at": "2026-10-25T03:29:44.902225+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.016883398526919464,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_0000000028c881f5a1b13408c64c110c",
+      "file_refs": [
+        "turn281file14"
+      ],
+      "filename": "Galactic_algorithm.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 238176,
+      "created_at": "2026-10-05T22:59:41+00:00",
+      "modified_at": "2026-10-05T22:59:41.898345+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.0166280342540725,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000144871fbb3dcd0b01e66dc6e",
+      "file_refs": [
+        "turn281file15"
+      ],
+      "filename": "External network security(3).txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 6066,
+      "created_at": "2026-09-02T14:16:11.344758+00:00",
+      "modified_at": "2026-09-02T14:16:12.156574+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.0166280342540725,
+      "access_status": "READ_ATTEMPT_FAILED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "READ_ATTEMPT_FAILED"
+    },
+    {
+      "file_id": "file_0000000095bc81f989578df904cd5197",
+      "file_refs": [
+        "turn281file16"
+      ],
+      "filename": "GAIA_SOURCE_RECOVER_v5.py",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/x-python",
+      "format": "py",
+      "size_bytes": 28247,
+      "created_at": "2026-10-28T00:19:19+00:00",
+      "modified_at": "2026-10-28T00:19:21.238081+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01661898816203316,
+      "access_status": "PARTIAL_CONTENT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000616481f99a20455bca898c58",
+      "file_refs": [
+        "turn281file17"
+      ],
+      "filename": "project_chimera_gaia_nexus_sovereign_singularity.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 91010,
+      "created_at": "2026-10-16T06:10:17+00:00",
+      "modified_at": "2026-10-16T06:10:18.160205+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01661898816203316,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_000000005bb081f9b95782d6189d42eb",
+      "file_refs": [
+        "turn281file18"
+      ],
+      "filename": "hamiltonian_x5f_singularity_x5f_omni_x5f_final.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 2398462,
+      "created_at": "2026-09-29T07:28:05+00:00",
+      "modified_at": "2026-09-29T07:28:06.064507+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "math_verification"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01661898816203316,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_0000000032d881f9862d5425c9358123",
+      "file_refs": [
+        "turn281file19"
+      ],
+      "filename": "ExactUnifiedOverGaiaMesh.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 189197,
+      "created_at": "2026-09-29T22:50:42+00:00",
+      "modified_at": "2026-09-29T22:50:43.054126+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01661898816203316,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000031471fd83794e64289ccb3e",
+      "file_refs": [
+        "turn281file20"
+      ],
+      "filename": "Systematic Credential Rotation.txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 5299,
+      "created_at": "2026-10-28T13:29:19.471365+00:00",
+      "modified_at": "2026-10-28T13:29:19.563431+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.016372017869023855,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000bdf081f992fc8a703e1b1961",
+      "file_refs": [
+        "turn281file21"
+      ],
+      "filename": "GAIA_NEXUS_MERGER_v35.sh",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/x-shellscript",
+      "format": "sh",
+      "size_bytes": 7142761,
+      "created_at": "2026-10-01T05:45:45+00:00",
+      "modified_at": "2026-10-01T05:45:53.185314+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.016362971776984515,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_0000000034f4822fb5ab120286e14bfb",
+      "file_refs": [
+        "turn281file22"
+      ],
+      "filename": "omniappstore_v0.3.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 73921,
+      "created_at": "2026-10-14T02:52:28+00:00",
+      "modified_at": "2026-10-14T02:53:50.551030+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.016362971776984515,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000e8a8822f8ca99fadbd654c64",
+      "file_refs": [
+        "turn281file23"
+      ],
+      "filename": "_____ - Google Search.pdf",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "application/pdf",
+      "format": "pdf",
+      "size_bytes": 4087383,
+      "created_at": "2026-10-02T14:18:43+00:00",
+      "modified_at": "2026-10-02T14:18:44.319278+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.016362971776984515,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:_____ - google search.pdf|4087383",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000793081f99796c256fa09093a",
+      "file_refs": [
+        "turn281file24"
+      ],
+      "filename": "_____ - Google Search.pdf",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "application/pdf",
+      "format": "pdf",
+      "size_bytes": 4087383,
+      "created_at": "2026-09-30T22:13:50+00:00",
+      "modified_at": "2026-09-30T22:13:51.234096+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.016362971776984515,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:_____ - google search.pdf|4087383",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000ab9481f98261acd235bb27ca",
+      "file_refs": [
+        "turn281file25"
+      ],
+      "filename": "Golden_Army_Forge_HOP_252_Sanitized.docx",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "format": "docx",
+      "size_bytes": 47959,
+      "created_at": "2026-09-26T21:09:01+00:00",
+      "modified_at": "2026-09-26T21:09:01.748556+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01626791315579064,
+      "access_status": "PARTIAL_CONTENT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "PARTIAL_CONTENT_OPENED"
+    },
+    {
+      "file_id": "file_00000000a23881f99d4394ddf62c5858",
+      "file_refs": [
+        "turn281file26"
+      ],
+      "filename": "living_system_preprint.tex",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/x-tex",
+      "format": "tex",
+      "size_bytes": 22156,
+      "created_at": "2026-10-06T11:14:20.864349+00:00",
+      "modified_at": "2026-10-06T11:14:20.864424+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.016124001996007983,
+      "access_status": "FULL_CONTENT_OPENED_AND_ASSESSED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "FULL_CONTENT_OPENED_AND_ASSESSED"
+    },
+    {
+      "file_id": "file_00000000534081fd898b35deb03fb32e",
+      "file_refs": [
+        "turn281file27"
+      ],
+      "filename": "Android Wallpaper Configuration.txt",
+      "surface": "conversation",
+      "source_type": "conversation_file_origin_unclassified",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": null,
+      "created_at": "2026-09-27T12:40:18Z",
+      "modified_at": "2026-09-27T12:40:18Z",
+      "library_path": null,
+      "relevance_tags": [
+        "cross_platform"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.016124001996007983,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_0000000091b881f9a7da537beb19f0c4",
+      "file_refs": [
+        "turn281file28"
+      ],
+      "filename": "GAIA_GEOCORE_TDOC_v5.1.0.py",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/x-python",
+      "format": "py",
+      "size_bytes": 38742,
+      "created_at": "2026-10-12T17:57:09+00:00",
+      "modified_at": "2026-10-12T17:57:24.176064+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.016114955903968643,
+      "access_status": "PARTIAL_CONTENT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "PARTIAL_CONTENT_OPENED"
+    },
+    {
+      "file_id": "file_000000007f0881fd932bbef19ca17484",
+      "file_refs": [
+        "turn281file29"
+      ],
+      "filename": "unified_exponential_logarithmic_neural_sdf_engine.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 61903,
+      "created_at": "2026-08-16T07:04:38+00:00",
+      "modified_at": "2026-08-16T07:04:41.608441+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.016114955903968643,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000719881f990e169efc21ab0cb",
+      "file_refs": [
+        "turn281file30"
+      ],
+      "filename": "nexus_x5f_spine_x5f_no_x5f_mock_x5f_remote_x5f_only (1).html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 156288,
+      "created_at": "2026-09-29T23:11:18+00:00",
+      "modified_at": "2026-09-29T23:11:19.766687+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01602649595447675,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000c6d0822f956b536042d13abd",
+      "file_refs": [
+        "turn281file31"
+      ],
+      "filename": "NEXUS_CHRONICLES_CHECKPOINT_v5.0.0.sh",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/x-shellscript",
+      "format": "sh",
+      "size_bytes": 6694,
+      "created_at": "2026-10-09T17:11:21+00:00",
+      "modified_at": "2026-10-09T17:11:22.801928+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "memory_retrieval"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01588361738062337,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_0000000077d07230803c63b475327afb",
+      "file_refs": [
+        "turn281file32"
+      ],
+      "filename": "AZAZEL OS-Like System(2).txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 3329,
+      "created_at": "2026-10-28T13:29:25.616824+00:00",
+      "modified_at": "2026-10-28T13:29:25.704073+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01588361738062337,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000776c81f5abea8e830a2d08e7",
+      "file_refs": [
+        "turn281file33"
+      ],
+      "filename": "GAIA_FRAMEWORK_BLUEPRINT_STATUS.md",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/markdown",
+      "format": "md",
+      "size_bytes": 12669,
+      "created_at": "2026-09-23T16:42:51+00:00",
+      "modified_at": "2026-09-23T16:42:51.829905+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01587457128858403,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_000000000a5081f99b66d1d715ab38e3",
+      "file_refs": [
+        "turn281file34"
+      ],
+      "filename": "contract_living_blueprint_invitational (1).html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 1043916,
+      "created_at": "2026-09-29T22:50:43+00:00",
+      "modified_at": "2026-09-29T22:50:43.337210+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01587457128858403,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000ed4c822fabb8a89e02b0b36a",
+      "file_refs": [
+        "turn281file35"
+      ],
+      "filename": "NEXUS_GAIA_RAVENDESK_HYPERTERMINAL_v2.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 3572213,
+      "created_at": "2026-10-19T01:54:19+00:00",
+      "modified_at": "2026-10-19T01:54:19.696120+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01587457128858403,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000d95c81fdab68c90399f2ab8a",
+      "file_refs": [
+        "turn281file36"
+      ],
+      "filename": "ledger-verifier-fnv1a (1).html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 187872,
+      "created_at": "2026-08-20T13:42:59+00:00",
+      "modified_at": "2026-08-20T13:43:05.269839+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "memory_retrieval"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01587457128858403,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_000000001ce881f98e8c715b4d7b47b9",
+      "file_refs": [
+        "turn281file37"
+      ],
+      "filename": "GAIA_NEXUS_IP_PROVENANCE_REGISTRY_v1.md",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/markdown",
+      "format": "md",
+      "size_bytes": 3047,
+      "created_at": "2026-09-25T08:50:15.259763+00:00",
+      "modified_at": "2026-09-25T08:50:15.259814+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "crypto_provenance"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.015650517147523135,
+      "access_status": "FULL_CONTENT_OPENED_AND_ASSESSED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "FULL_CONTENT_OPENED_AND_ASSESSED"
+    },
+    {
+      "file_id": "file_000000008c1c81f9953530e82e7e149b",
+      "file_refs": [
+        "turn281file38"
+      ],
+      "filename": "AXS Hyperterminal Polyglot Quine Architecture.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 38073,
+      "created_at": "2026-10-27T05:16:22+00:00",
+      "modified_at": "2026-10-27T05:16:23.122839+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "polyglot_parsing"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.015641471055483795,
+      "access_status": "PARTIAL_CONTENT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "PARTIAL_CONTENT_OPENED"
+    },
+    {
+      "file_id": "file_00000000937881f9a16697cf77f7dad6",
+      "file_refs": [
+        "turn281file39"
+      ],
+      "filename": "GAIA_NEXUS_IP_PROVENANCE_REGISTRY_v1.json",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "application/json",
+      "format": "json",
+      "size_bytes": 5994,
+      "created_at": "2026-09-25T08:50:15.637009+00:00",
+      "modified_at": "2026-09-25T08:50:15.637062+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "crypto_provenance"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.015424375130336341,
+      "access_status": "FULL_CONTENT_OPENED_AND_ASSESSED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "FULL_CONTENT_OPENED_AND_ASSESSED"
+    },
+    {
+      "file_id": "file_00000000603c822fa21f4c2ab4272c33",
+      "file_refs": [
+        "turn281file40"
+      ],
+      "filename": "ULTIMATE_NEXUS_COVENANT_VOLUME9_INTEGRATED_FINAL(1).html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 37035,
+      "created_at": "2026-10-09T15:47:35+00:00",
+      "modified_at": "2026-10-09T15:47:35.872076+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.015424375130336341,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:ultimate_nexus_covenant_volume9_integrated_final.html|37035",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000440c81fd96ccce23d8114ea2",
+      "file_refs": [
+        "turn281file41"
+      ],
+      "filename": "ULTIMATE_NEXUS_COVENANT_VOLUME9_INTEGRATED_FINAL.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 37035,
+      "created_at": "2026-08-09T10:29:00+00:00",
+      "modified_at": "2026-08-09T10:29:03.015907+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.015424375130336341,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:ultimate_nexus_covenant_volume9_integrated_final.html|37035",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000610881f9be6467f745adbadf",
+      "file_refs": [
+        "turn281file42"
+      ],
+      "filename": "Complete_Holographic_White_Paper_The_Str.pdf",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "application/pdf",
+      "format": "pdf",
+      "size_bytes": 3946200,
+      "created_at": "2026-10-27T05:16:23+00:00",
+      "modified_at": "2026-10-27T05:16:23.849273+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.015424375130336341,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000d19481f4b696c7165464d45e",
+      "file_refs": [
+        "turn281file43"
+      ],
+      "filename": "GaiaSSoul Architectural Explorer.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 86842,
+      "created_at": "2026-09-23T16:27:17+00:00",
+      "modified_at": "2026-09-23T16:27:18.886528+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.015424375130336341,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_000000004acc81f9aaf970bec2bdacce",
+      "file_refs": [
+        "turn281file44"
+      ],
+      "filename": "SINGULARITY_x5f_IRC_x5f_MESH_x5f_V12_x5f_MICROTRACK_x5f_CLOCK.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 1770839,
+      "created_at": "2026-10-06T07:39:13+00:00",
+      "modified_at": "2026-10-06T07:39:14.824073+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.015415329038297001,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000070481f4ad3faf5b82d137c9",
+      "file_refs": [
+        "turn281file45"
+      ],
+      "filename": "OmniAppStore_GitHub_Pages.zip",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 107070,
+      "created_at": "2026-10-14T02:33:39+00:00",
+      "modified_at": "2026-10-14T02:34:12.018647+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.015415329038297001,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000a308720ea0a0482e51689e94",
+      "file_refs": [
+        "turn281file46"
+      ],
+      "filename": "NEXUS_LOCK_GUARDIAN_HUEDRIFT (1).html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 3531747,
+      "created_at": "2026-06-20T04:06:26+00:00",
+      "modified_at": "2026-06-20T04:06:50.117888+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.015415329038297001,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000305c81f69351c80da01309a8",
+      "file_refs": [
+        "turn281file47"
+      ],
+      "filename": "TDOC-PROTOCOL.md",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/markdown",
+      "format": "md",
+      "size_bytes": 3337,
+      "created_at": "2026-10-09T12:39:12+00:00",
+      "modified_at": "2026-10-09T12:39:23.944344+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.015217391304347827,
+      "access_status": "PARTIAL_CONTENT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_0000000081c081f9bc81db3067180c84",
+      "file_refs": [
+        "turn281file48"
+      ],
+      "filename": "Copy of Gaia Nexus LLM Guidance\n",
+      "surface": "conversation",
+      "source_type": "conversation_file_origin_unclassified",
+      "mime_type": "application/pdf",
+      "format": "pdf",
+      "size_bytes": null,
+      "created_at": "2026-09-27T12:40:24Z",
+      "modified_at": "2026-09-27T12:40:24Z",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01520488434894916,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000b81481f9b72a8bcb7eaabe83",
+      "file_refs": [
+        "turn281file49"
+      ],
+      "filename": "Copy of Multi-Account Forensic Audit & IP Verification Specification",
+      "surface": "conversation",
+      "source_type": "conversation_file_origin_unclassified",
+      "mime_type": "application/pdf",
+      "format": "pdf",
+      "size_bytes": null,
+      "created_at": "2026-09-27T12:40:23Z",
+      "modified_at": "2026-09-27T12:40:23Z",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01520488434894916,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000e51c81f99d56f43a820a5b93",
+      "file_refs": [
+        "turn281file50"
+      ],
+      "filename": "Unified Systems Alignment and Decentralized Ledger Architecture.pdf",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "application/pdf",
+      "format": "pdf",
+      "size_bytes": 233888,
+      "created_at": "2026-10-14T17:39:55+00:00",
+      "modified_at": "2026-10-14T17:39:56.321768+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "memory_retrieval"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01520488434894916,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000eec081f9802f42b5ffeeb6fc",
+      "file_refs": [
+        "turn281file51"
+      ],
+      "filename": "gaia-nexus-godsgift.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 368879,
+      "created_at": "2026-10-04T14:58:25+00:00",
+      "modified_at": "2026-10-04T14:58:26.144582+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01519583825690982,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:gaia-nexus-godsgift.html|368879",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000e1f881f981121775b15ab3a4",
+      "file_refs": [
+        "turn281file52"
+      ],
+      "filename": "gaia-nexus-godsgift.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 368879,
+      "created_at": "2026-10-30T07:01:59+00:00",
+      "modified_at": "2026-10-30T07:02:00.941582+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01519583825690982,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:gaia-nexus-godsgift.html|368879",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000a3a471f89cadb4253b5f20a5",
+      "file_refs": [
+        "turn281file53"
+      ],
+      "filename": "ATT&CK® Navigator (1).mht",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": null,
+      "created_at": "2026-09-02T14:16:08.705137+00:00",
+      "modified_at": "2026-09-02T14:16:11.586567+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01519583825690982,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000acb481f9bdec6d87afc19d96",
+      "file_refs": [
+        "turn281file54"
+      ],
+      "filename": "COPYRIGHT_AND_PROVENANCE.md",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/markdown",
+      "format": "md",
+      "size_bytes": 1146,
+      "created_at": "2026-09-25T08:58:05.838057+00:00",
+      "modified_at": "2026-09-25T08:58:05.838113+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "crypto_provenance"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01499175561919639,
+      "access_status": "FULL_CONTENT_OPENED_AND_ASSESSED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "FULL_CONTENT_OPENED_AND_ASSESSED"
+    },
+    {
+      "file_id": "file_00000000a9d081fdad24eec5678a045a",
+      "file_refs": [
+        "turn281file55"
+      ],
+      "filename": "ULTIMATE-NEXUS-COVENANT-Volume-9-Integrated-Final-Sovereign-Edition.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 37035,
+      "created_at": "2026-08-09T16:56:22+00:00",
+      "modified_at": "2026-08-09T16:56:24.527212+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01499175561919639,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000fd4081f98a508dda8eddb316",
+      "file_refs": [
+        "turn281file56"
+      ],
+      "filename": "CHROMEBOOK_SETUP.md",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/markdown",
+      "format": "md",
+      "size_bytes": 1503,
+      "created_at": "2026-10-09T12:53:30+00:00",
+      "modified_at": "2026-10-09T12:53:30.788801+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "cross_platform"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01499175561919639,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000f90c8230aef8f130ee105b0b",
+      "file_refs": [
+        "turn281file57"
+      ],
+      "filename": "NEXUS_SCRIBE_v4.0.0.sh",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/x-shellscript",
+      "format": "sh",
+      "size_bytes": 39358873,
+      "created_at": "2026-10-14T19:14:29+00:00",
+      "modified_at": "2026-10-14T19:14:31.679621+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.01498270952715705,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000ed3081f98a4db78af6ad9176",
+      "file_refs": [
+        "turn281file58"
+      ],
+      "filename": "ADAM_PENDING_VERIFICATION_2026-10-24.md",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/markdown",
+      "format": "md",
+      "size_bytes": 9182,
+      "created_at": "2026-10-24T15:22:14.975281+00:00",
+      "modified_at": "2026-10-24T15:22:14.975363+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014784716281722269,
+      "access_status": "PARTIAL_CONTENT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000ef3481f99902998bf7745a6b",
+      "file_refs": [
+        "turn281file59"
+      ],
+      "filename": "Living_Ledger_v5.0.0.pdf",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "application/pdf",
+      "format": "pdf",
+      "size_bytes": 7081532,
+      "created_at": "2026-10-09T12:18:05+00:00",
+      "modified_at": "2026-10-09T12:18:05.790212+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "memory_retrieval"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014784716281722269,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000994471fda1f2f3a59a890b2b",
+      "file_refs": [
+        "turn281file60"
+      ],
+      "filename": "Nexus Sync Monolith.txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 507,
+      "created_at": "2026-10-28T13:29:19.481213+00:00",
+      "modified_at": "2026-10-28T13:29:19.574539+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014784716281722269,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000ce4c81f9a2b8f7c48e4577b6",
+      "file_refs": [
+        "turn281file61"
+      ],
+      "filename": "conductor_x5f_11_x5f_12_x5f_volumes (1)(1).html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 11668095,
+      "created_at": "2026-10-16T12:50:45+00:00",
+      "modified_at": "2026-10-16T12:50:45.426824+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014775670189682929,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000b76481f9981db49aa5d9dbc2",
+      "file_refs": [
+        "turn281file62"
+      ],
+      "filename": "conductor_x5f_11_x5f_12_x5f_volumes (1).html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 11668095,
+      "created_at": "2026-09-29T22:50:42+00:00",
+      "modified_at": "2026-09-29T22:50:43.228377+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014775670189682929,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000c75881f99790422df5add2ab",
+      "file_refs": [
+        "turn281file63"
+      ],
+      "filename": "HyperTerminal AI.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 75312,
+      "created_at": "2026-10-07T01:29:09+00:00",
+      "modified_at": "2026-10-07T01:29:10.481964+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014775670189682929,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_0000000072ec81f98d5335504ac97466",
+      "file_refs": [
+        "turn281file64"
+      ],
+      "filename": "aurora_x5f_v182_x5f_evo_x5f_b_x5f_L178.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 181891,
+      "created_at": "2026-09-27T11:39:32+00:00",
+      "modified_at": "2026-09-27T11:39:32.843104+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014775670189682929,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_000000005ab081f9be5279b9ef891b1b",
+      "file_refs": [
+        "turn281file65"
+      ],
+      "filename": "GOLDEN_ARMY_FOREVER_README.md",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/markdown",
+      "format": "md",
+      "size_bytes": 1968,
+      "created_at": "2026-09-25T08:58:06.536158+00:00",
+      "modified_at": "2026-09-25T08:58:06.536221+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014583509038261505,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_0000000010ec71f6a524a30e4aafc3a9",
+      "file_refs": [
+        "turn281file66"
+      ],
+      "filename": "Systematic Audio-Video Streaming(3).txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 7203,
+      "created_at": "2026-10-28T13:34:11.869556+00:00",
+      "modified_at": "2026-10-28T13:34:12.120267+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "accessibility"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014583509038261505,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000bf1c81f996c89c55427040dd",
+      "file_refs": [
+        "turn281file67"
+      ],
+      "filename": "blckeyehole.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 48730,
+      "created_at": "2026-10-07T08:36:51+00:00",
+      "modified_at": "2026-10-07T08:36:51.830458+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014583509038261505,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:blckeyehole.html|48730",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000df4481f5b7c0626f2e4a475e",
+      "file_refs": [
+        "turn281file68"
+      ],
+      "filename": "const express   require  express.txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 67219,
+      "created_at": "2026-09-30T21:17:00+00:00",
+      "modified_at": "2026-09-30T21:17:01.719890+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014583509038261505,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:const express   require  express.txt|67219",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000843c820da269af8d66635525",
+      "file_refs": [
+        "turn281file69"
+      ],
+      "filename": "nested-oracle-v1.0.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 21303,
+      "created_at": "2026-10-07T21:48:15+00:00",
+      "modified_at": "2026-10-07T21:48:16.059876+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "agent_orchestration"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014574462946222165,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000d77881fd990d8f05842efa53",
+      "file_refs": [
+        "turn281file70"
+      ],
+      "filename": "OmniKernel Memory Consolidation(1).txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 7511,
+      "created_at": "2026-09-02T14:16:13.909258+00:00",
+      "modified_at": "2026-09-02T14:16:15.430746+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "memory_retrieval"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014387890884896871,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_0000000018b881fd9081eb410c63f439",
+      "file_refs": [
+        "turn281file71"
+      ],
+      "filename": "ULTIMATE_NEXUS_COVENANT_VOLUME10_AUTOMATION_BRIDGED.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 45992,
+      "created_at": "2026-08-09T10:31:33.863402+00:00",
+      "modified_at": "2026-08-09T10:31:33.863444+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "cross_platform"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014387890884896871,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000093481f9af2b5b3c3ecb8514",
+      "file_refs": [
+        "turn281file72"
+      ],
+      "filename": "blckeyehole.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 48730,
+      "created_at": "2026-10-03T04:01:15+00:00",
+      "modified_at": "2026-10-03T04:01:16.094460+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014387890884896871,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:blckeyehole.html|48730",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000cec471fba70002438f6ee4ac",
+      "file_refs": [
+        "turn281file73"
+      ],
+      "filename": "uni_omni_guardian_core_v_13_masterwork.md",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/markdown",
+      "format": "md",
+      "size_bytes": 6170,
+      "created_at": "2026-06-21T03:33:03+00:00",
+      "modified_at": "2026-06-21T03:33:06.085681+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "polyglot_parsing"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014387890884896871,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000555c81f998d6ac7dbc327e60",
+      "file_refs": [
+        "turn281file74"
+      ],
+      "filename": "banks_default.txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 831058,
+      "created_at": "2026-09-25T09:42:48+00:00",
+      "modified_at": "2026-09-25T09:42:48.994941+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014378844792857531,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_000000008a2c81f992061a2bc95db9bf",
+      "file_refs": [
+        "turn281file75"
+      ],
+      "filename": "astrophysics-spacetime.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 193423,
+      "created_at": "2026-09-29T22:50:41+00:00",
+      "modified_at": "2026-09-29T22:50:42.915621+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "polyglot_parsing"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014378844792857531,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000c38081f9a6433b80463a0ff2",
+      "file_refs": [
+        "turn281file76"
+      ],
+      "filename": "GEMINI.md",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/markdown",
+      "format": "md",
+      "size_bytes": 2563,
+      "created_at": "2026-10-16T07:17:38+00:00",
+      "modified_at": "2026-10-16T07:17:57.233704+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014197632132994284,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000037081fdb80618a3acefe649",
+      "file_refs": [
+        "turn281file77"
+      ],
+      "filename": "Transcendental Methods Overview(4).txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 13977,
+      "created_at": "2026-09-02T14:16:15.394837+00:00",
+      "modified_at": "2026-09-02T14:16:16.138036+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014197632132994284,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000c4a481fd89906dba96947c63",
+      "file_refs": [
+        "turn281file78"
+      ],
+      "filename": "Update ADAM Structure.txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 24333,
+      "created_at": "2026-09-02T14:16:14.135077+00:00",
+      "modified_at": "2026-09-02T14:16:14.960507+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014197632132994284,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_000000005e1c822fbd0bb603665b03e8",
+      "file_refs": [
+        "turn281file79"
+      ],
+      "filename": "NEXUS_CHRONICLES_CHECKPOINT_v5.0.1.sh",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/x-shellscript",
+      "format": "sh",
+      "size_bytes": 7487,
+      "created_at": "2026-10-09T18:02:52+00:00",
+      "modified_at": "2026-10-09T18:02:55.230196+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "memory_retrieval"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014197632132994284,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000cbe881f99738b9400bce94c8",
+      "file_refs": [
+        "turn281file80"
+      ],
+      "filename": "README.md",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/markdown",
+      "format": "md",
+      "size_bytes": 4145,
+      "created_at": "2026-10-09T12:30:36+00:00",
+      "modified_at": "2026-10-09T12:30:37.832021+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014197632132994284,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000a7f481f99f561cfda473d64c",
+      "file_refs": [
+        "turn281file81"
+      ],
+      "filename": "index(6).html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 32959,
+      "created_at": "2026-10-14T16:56:35.438782+00:00",
+      "modified_at": "2026-10-14T16:56:35.438847+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014188586040954944,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000f84c81f9882d232ef57fabe4",
+      "file_refs": [
+        "turn281file82"
+      ],
+      "filename": "gemini002enhancedbed python3.txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 135676,
+      "created_at": "2026-09-29T22:39:20+00:00",
+      "modified_at": "2026-09-29T22:39:21.849434+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014012515509521498,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_000000009dac82438eb75a6af049655b",
+      "file_refs": [
+        "turn281file83"
+      ],
+      "filename": "README.md",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/markdown",
+      "format": "md",
+      "size_bytes": 3045,
+      "created_at": "2026-10-08T18:00:36+00:00",
+      "modified_at": "2026-10-08T18:00:38.422874+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014012515509521498,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_000000003b70822f817d225d684e59e9",
+      "file_refs": [
+        "turn281file84"
+      ],
+      "filename": "GAIA_SPATIAL_MESH_v6.0.0_MONOLITH.py",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 32211,
+      "created_at": "2026-10-13T02:27:27+00:00",
+      "modified_at": "2026-10-13T02:27:37.424096+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014003469417482158,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000109881f9af862d5323459057",
+      "file_refs": [
+        "turn281file85"
+      ],
+      "filename": "Project Chimera - GAIA Nexus Sovereign Singularity (1).html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 92151,
+      "created_at": "2026-10-04T14:55:05+00:00",
+      "modified_at": "2026-10-04T14:55:06.387497+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014003469417482158,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000852881f98be44209b5532fb0",
+      "file_refs": [
+        "turn281file86"
+      ],
+      "filename": "high_x5f_fidelity_x5f_terminal_x5f_max.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 197803,
+      "created_at": "2026-09-28T21:29:16+00:00",
+      "modified_at": "2026-09-28T21:29:17.208236+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014003469417482158,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:high_x5f_fidelity_x5f_terminal_x5f_max.html|197803",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000cff481f9b1f15c018401f66a",
+      "file_refs": [
+        "turn281file87"
+      ],
+      "filename": "high_x5f_fidelity_x5f_terminal_x5f_max(1).html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 197803,
+      "created_at": "2026-09-29T07:28:04+00:00",
+      "modified_at": "2026-09-29T07:28:05.325971+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014003469417482158,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:high_x5f_fidelity_x5f_terminal_x5f_max.html|197803",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000eee081f5a04ea5cfd5c72bfb",
+      "file_refs": [
+        "turn281file88"
+      ],
+      "filename": "mandelbrot_x5f_global_x5f_space_x5f_traversal.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 693857,
+      "created_at": "2026-10-05T22:59:40+00:00",
+      "modified_at": "2026-10-05T22:59:41.589110+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014003469417482158,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_000000004e7c7230b7b2b03235ef9bd3",
+      "file_refs": [
+        "turn281file89"
+      ],
+      "filename": "Synthesizer Fourier Analyzer.txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 4657,
+      "created_at": "2026-09-02T14:16:12.912868+00:00",
+      "modified_at": "2026-09-02T14:16:13.491243+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013832335329341318,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000dc5481f9b71137cd8455b45a",
+      "file_refs": [
+        "turn281file90"
+      ],
+      "filename": "const express   require  express(1).txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 67219,
+      "created_at": "2026-09-30T22:13:46+00:00",
+      "modified_at": "2026-09-30T22:13:46.937037+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013832335329341318,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:const express   require  express.txt|67219",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_000000002bc081f59a18bcc3c3ac38cb",
+      "file_refs": [
+        "turn281file91"
+      ],
+      "filename": "const express   require  express.txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 67219,
+      "created_at": "2026-10-02T14:18:42+00:00",
+      "modified_at": "2026-10-02T14:18:42.867355+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013832335329341318,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:const express   require  express.txt|67219",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000674881f9ae8cbd657082df9a",
+      "file_refs": [
+        "turn281file92"
+      ],
+      "filename": "gaia-nexus-godsgift (3).html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 368879,
+      "created_at": "2026-09-30T09:08:57+00:00",
+      "modified_at": "2026-09-30T09:08:58.117727+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013823289237301977,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:gaia-nexus-godsgift.html|368879",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000356081f9a67740130118ffce",
+      "file_refs": [
+        "turn281file93"
+      ],
+      "filename": "Rosetta.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 17689,
+      "created_at": "2026-10-03T04:04:14+00:00",
+      "modified_at": "2026-10-03T04:04:15.133242+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013656896732850088,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000a5a481f9b371960deb210e2e",
+      "file_refs": [
+        "turn281file94"
+      ],
+      "filename": "Omni-Nexus GAIA Ω.6.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 28310,
+      "created_at": "2026-10-01T04:37:28+00:00",
+      "modified_at": "2026-10-01T04:37:29.019017+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013656896732850088,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_0000000030bc81f9b4255bdd57ac663c",
+      "file_refs": [
+        "turn281file95"
+      ],
+      "filename": "Network Telemetry Optimization Swarm Handler(1).html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 41345,
+      "created_at": "2026-10-25T13:08:05+00:00",
+      "modified_at": "2026-10-25T13:08:05.471080+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "agent_orchestration"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013647850640810748,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_0000000040e481fd8d90cbe24ecc4bfd",
+      "file_refs": [
+        "turn281file96"
+      ],
+      "filename": "Update GitHub repositories.txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 2059,
+      "created_at": "2026-09-02T14:16:16.366770+00:00",
+      "modified_at": "2026-09-02T14:16:17.386815+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013486014983020971,
+      "access_status": "FULL_CONTENT_OPENED_AND_ASSESSED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "FULL_CONTENT_OPENED_AND_ASSESSED"
+    },
+    {
+      "file_id": "file_000000005624820c9821cbdc4b427b97",
+      "file_refs": [
+        "turn281file97"
+      ],
+      "filename": "GAIA_GEOCORE_TDOC_v5.1.5_CONSOLE_FIXED.py",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/x-python",
+      "format": "py",
+      "size_bytes": 22848,
+      "created_at": "2026-10-12T18:13:42+00:00",
+      "modified_at": "2026-10-12T18:13:53.338388+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013486014983020971,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_0000000036c471f88a039a54875c2dc7",
+      "file_refs": [
+        "turn281file98"
+      ],
+      "filename": "OmniKernel Memory Consolidation.txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 3476,
+      "created_at": "2026-09-02T14:16:13.906030+00:00",
+      "modified_at": "2026-09-02T14:16:16.382032+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "memory_retrieval"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013486014983020971,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_000000001ee081f9ab87b72d65276e32",
+      "file_refs": [
+        "turn281file99"
+      ],
+      "filename": "GAIA_ACODE_LSP_AUDIT_v1.0.0.sh",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/x-shellscript",
+      "format": "sh",
+      "size_bytes": 9973,
+      "created_at": "2026-10-10T20:12:32+00:00",
+      "modified_at": "2026-10-10T20:12:36.651279+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013476968890981631,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_0000000014bc81f9929c523145b63c7f",
+      "file_refs": [
+        "turn282file0"
+      ],
+      "filename": "GAIA_NEXUS_HYPERTERMINAL_v5.2_BETA.sh",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/x-shellscript",
+      "format": "sh",
+      "size_bytes": 57826,
+      "created_at": "2026-10-10T04:13:10+00:00",
+      "modified_at": "2026-10-10T04:13:19.853359+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.015415329038297001,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000cad881f99f1f7df8ff7628e3",
+      "file_refs": [
+        "turn282file1"
+      ],
+      "filename": "crystal_eye_ledgertrove_nas (1).html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 187056,
+      "created_at": "2026-10-16T12:50:44+00:00",
+      "modified_at": "2026-10-16T12:50:44.583820+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "memory_retrieval"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.014574462946222165,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_000000000b1081f9b0a0b07df4000362",
+      "file_refs": [
+        "turn282file2"
+      ],
+      "filename": "GoldenArmy_Eternal_Runtime_v2_Immersive.py",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/x-python",
+      "format": "py",
+      "size_bytes": 38185,
+      "created_at": "2026-09-25T08:47:26.502991+00:00",
+      "modified_at": "2026-09-25T08:47:26.503046+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013319514816520803,
+      "access_status": "PARTIAL_CONTENT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "PARTIAL_CONTENT_OPENED"
+    },
+    {
+      "file_id": "file_00000000f85081f98516ad88d3351991",
+      "file_refs": [
+        "turn282file3"
+      ],
+      "filename": "Pasted text.txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 17689,
+      "created_at": "2026-10-03T04:04:45+00:00",
+      "modified_at": "2026-10-03T04:04:46.344545+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "polyglot_parsing"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013319514816520803,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_000000008e8871fd895515722a714f4c",
+      "file_refs": [
+        "turn282file4"
+      ],
+      "filename": "Branch · Systematic Credential Rotation(2).txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 4372,
+      "created_at": "2026-10-28T13:29:26.318690+00:00",
+      "modified_at": "2026-10-28T13:29:26.396462+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013319514816520803,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000a7fc722faaf63976fe9a8c2a",
+      "file_refs": [
+        "turn282file5"
+      ],
+      "filename": "Gemma Resonance Gambit.txt",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/plain",
+      "format": "txt",
+      "size_bytes": 2184,
+      "created_at": "2026-10-28T13:34:05.718772+00:00",
+      "modified_at": "2026-10-28T13:34:05.944732+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013319514816520803,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000582481f5abb7fa760f98cb70",
+      "file_refs": [
+        "turn282file6"
+      ],
+      "filename": "GAIA_Omega_Infinity_LayerSpace.html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 47392,
+      "created_at": "2026-07-29T00:45:13.643521+00:00",
+      "modified_at": "2026-07-29T00:45:13.643780+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013310468724481463,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_000000006dd881f99b7755bfbfe9aa40",
+      "file_refs": [
+        "turn282file7"
+      ],
+      "filename": "GoldenArmy_Eternal_Runtime_v1.py",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/x-python",
+      "format": "py",
+      "size_bytes": 23839,
+      "created_at": "2026-09-25T08:41:07.633173+00:00",
+      "modified_at": "2026-09-25T08:41:07.633231+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013157229844109249,
+      "access_status": "METADATA_ONLY_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": "METADATA_ONLY_NOT_OPENED"
+    },
+    {
+      "file_id": "file_00000000c020820c924db82cdef5c608",
+      "file_refs": [
+        "turn282file8"
+      ],
+      "filename": "RETROACTIVE_INLINE_SOURCE_LEDGER.md",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/markdown",
+      "format": "md",
+      "size_bytes": 73622,
+      "created_at": "2026-10-06T10:01:12.939784+00:00",
+      "modified_at": "2026-10-06T10:01:12.939870+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "memory_retrieval"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013157229844109249,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000420081f9aedae2c0f757126e",
+      "file_refs": [
+        "turn282file9"
+      ],
+      "filename": "index(8).html",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "text/html",
+      "format": "html",
+      "size_bytes": 17909,
+      "created_at": "2026-10-24T17:03:31.090108+00:00",
+      "modified_at": "2026-10-24T17:03:31.090218+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013157229844109249,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": null,
+      "duplicate_confidence": "NOT_FLAGGED",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_00000000a2e481f692823f158ca1e816",
+      "file_refs": [
+        "turn282file10"
+      ],
+      "filename": "Sum-Integral Quantum Resonance Dashboard - Google Search.mhtml.eml",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "message/rfc822",
+      "format": "eml",
+      "size_bytes": 7231388,
+      "created_at": "2026-10-09T19:32:20+00:00",
+      "modified_at": "2026-10-09T19:32:21.633552+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013148183752069909,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:sum-integral quantum resonance dashboard - google search.mhtml.eml|7231388",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": null
+    },
+    {
+      "file_id": "file_000000002d1481f9ac4d98714842ada7",
+      "file_refs": [
+        "turn282file11"
+      ],
+      "filename": "Sum-Integral Quantum Resonance Dashboard - Google Search.mhtml(1).eml",
+      "surface": "library",
+      "source_type": "library_upload",
+      "mime_type": "message/rfc822",
+      "format": "eml",
+      "size_bytes": 7231388,
+      "created_at": "2026-10-23T07:35:22+00:00",
+      "modified_at": "2026-10-23T07:35:23.203294+00:00",
+      "library_path": null,
+      "relevance_tags": [
+        "project_related_candidate"
+      ],
+      "relevance_basis": "INFERRED from filename and membership in the targeted semantic-search batch; content assessment is tracked separately.",
+      "search_relevance_score": 0.013148183752069909,
+      "access_status": "SEARCH_HIT_NOT_OPENED",
+      "content_sha256": null,
+      "content_hash_status": "NOT_COMPUTED_CONTENT_BYTES_NOT_MATERIALIZED",
+      "duplicate_group": "name-size:sum-integral quantum resonance dashboard - google search.mhtml.eml|7231388",
+      "duplicate_confidence": "POSSIBLE_DUPLICATE_NAME_SIZE_ONLY",
+      "previous_manifest_access_status": null
+    }
+  ]
+}

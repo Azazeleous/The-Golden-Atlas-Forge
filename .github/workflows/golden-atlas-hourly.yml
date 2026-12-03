@@ -1,0 +1,65 @@
+name: Golden Atlas discovery and validation
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "GOLDEN_ATLAS_FORGE/**"
+      - ".github/workflows/golden-atlas-hourly.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: golden-atlas-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile and test
+        run: |
+          python -m compileall -q GOLDEN_ATLAS_FORGE
+          python -m unittest discover -s GOLDEN_ATLAS_FORGE/tests -v
+
+  discover:
+    if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Discover candidate metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python GOLDEN_ATLAS_FORGE/tools/scout.py --output GOLDEN_ATLAS_FORGE/reports --categories 2
+      - name: Commit report if changed
+        run: |
+          git config user.name "golden-atlas-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add GOLDEN_ATLAS_FORGE/reports
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(golden-atlas): refresh hourly candidate report"
+            git push
+          else
+            echo "No report changes."
+          fi

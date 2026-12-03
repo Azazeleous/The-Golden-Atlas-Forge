@@ -1,0 +1,1735 @@
+{
+  "schema": "golden-atlas-connected-github-inventory/v1.0",
+  "retrieved_at": "2026-11-29T16:04:11.742Z",
+  "write_target": {
+    "identity": "Azazeleous",
+    "repository": "Azazeleous/The-Golden-Atlas-Forge",
+    "default_branch": "main",
+    "review_branch": "golden-atlas-forge/initial-integration",
+    "draft_pr": 1
+  },
+  "identities": [
+    {
+      "identity": "Azazeleous",
+      "role": "canonical write identity",
+      "counts": {
+        "owner": 8,
+        "collaborator": 1,
+        "organization_member": 11,
+        "unique_visible_repositories": 19,
+        "public": 12,
+        "private": 7
+      }
+    },
+    {
+      "identity": "Machackabook",
+      "role": "read-only discovery and cross-repository correlation",
+      "counts": {
+        "owner": 100,
+        "collaborator": 1,
+        "organization_member": 11,
+        "unique_visible_repositories": 111,
+        "public": 24,
+        "private": 87
+      }
+    },
+    {
+      "identity": "Crypticmetaverse",
+      "role": "read-only discovery and cross-repository correlation",
+      "counts": {
+        "owner": 1,
+        "collaborator": 0,
+        "organization_member": 0,
+        "unique_visible_repositories": 1,
+        "public": 1,
+        "private": 0
+      }
+    }
+  ],
+  "pagination": {
+    "page_size": 100,
+    "offsets": [
+      0,
+      100
+    ],
+    "pages_checked": 9,
+    "unique_repository_count_across_identities": 120,
+    "public_repository_count": 33,
+    "private_repository_count": 87,
+    "overlap_count": 11,
+    "method": "Generic and affiliation-scoped listings; page 100 was checked where page 0 reached 100 results."
+  },
+  "repositories": [
+    {
+      "identity": "Crypticmetaverse",
+      "affiliation": "owner",
+      "repository_full_name": "crypticmetaverse/curriculum",
+      "default_branch": "master",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/Acessibilities-Read-Screens",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "master",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "master",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "anthropic-0.5.32",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "master",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/Azazeleous",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "master",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "master",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "master",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "master",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "hovudstraum",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/Crypt",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/Cryptic",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/Cryptic-Nexus-Axis",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/Cryptics-Hyper-Terminal-OS",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "release",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/discovery-candidates",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "master",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "master",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/G.O.D.",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/GAIA-CORE-",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/Gaia-The-Nexus-Generation",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/gaia-visualizer",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/GAIASiris",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "master",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "master",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/golfgemini",
+      "default_branch": "master",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/Graphing",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/hamiltonian-incursion",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "master",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/HyperPolyGlot-SOS-",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/ideal-enigma",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "foundation",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/living-bibliography-continuity-engine",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "master",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "master",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "master",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "master",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/nexus-repo-sync",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "owner",
+      "repository_full_name": "machackabook/Nexus_Core",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "collaborator",
+      "repository_full_name": "NexusCryptic/Welcome-Sentience",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "organization_member",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "organization_member",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "organization_member",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "organization_member",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "organization_member",
+      "repository_full_name": "NexusCryptic/NEXUS",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "organization_member",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "organization_member",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "organization_member",
+      "repository_full_name": "NexusCryptic/NEXUS_Protocol",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "organization_member",
+      "repository_full_name": "NexusCryptic/The-Ledger",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "organization_member",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Machackabook",
+      "affiliation": "organization_member",
+      "repository_full_name": "NexusCryptic/Welcome-Sentience",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "owner",
+      "repository_full_name": "Azazeleous/-z-m",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "owner",
+      "repository_full_name": "Azazeleous/CRYPTIC",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "owner",
+      "repository_full_name": "Azazeleous/Defi-",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "owner",
+      "repository_full_name": "Azazeleous/Geocore-Shepopalopadousard-Tone-Engine",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "owner",
+      "repository_full_name": "Azazeleous/Graphing",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "owner",
+      "repository_full_name": "Azazeleous/next.js",
+      "default_branch": "canary",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "owner",
+      "repository_full_name": "Azazeleous/OMNI-KERNEL-The-Oracle-Singularity",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "owner",
+      "repository_full_name": "Azazeleous/The-Golden-Atlas-Forge",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "collaborator",
+      "repository_full_name": "NexusCryptic/Welcome-Sentience",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "organization_member",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "organization_member",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "organization_member",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "organization_member",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "organization_member",
+      "repository_full_name": "NexusCryptic/NEXUS",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "organization_member",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "organization_member",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "organization_member",
+      "repository_full_name": "NexusCryptic/NEXUS_Protocol",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "organization_member",
+      "repository_full_name": "NexusCryptic/The-Ledger",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "organization_member",
+      "repository_full_name": null,
+      "default_branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "permissions": null,
+      "page_offset": 0,
+      "redacted": true
+    },
+    {
+      "identity": "Azazeleous",
+      "affiliation": "organization_member",
+      "repository_full_name": "NexusCryptic/Welcome-Sentience",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      },
+      "page_offset": 0
+    }
+  ],
+  "notes": [
+    "Repository ownership and access permissions are provenance metadata, not evidence of source license, authorship, or correctness.",
+    "Counts are per identity and affiliation; repositories may overlap across identities or roles.",
+    "Crypticmetaverse's generic listing and installed-account list were empty in the prior identity check; affiliation-scoped lookup confirms crypticmetaverse/curriculum access.",
+    "No repository write was made through Machackabook or Crypticmetaverse.",
+    "Public report privacy policy: private repository identifiers and private-repository permission details are redacted; counts and visibility remain. The complete private identifiers were used only in this read-only review."
+  ],
+  "privacy_redaction": {
+    "applied_at": "2026-11-29T16:04:11.742Z",
+    "private_repository_names_redacted": 87,
+    "profile_ids_removed": true,
+    "private_permissions_removed": true
+  }
+}

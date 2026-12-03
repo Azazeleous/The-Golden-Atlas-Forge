@@ -1,0 +1,1280 @@
+{
+  "schema": "golden-atlas-github-account-inventory/v1",
+  "retrieved_at": "2026-11-28T14:53:31.630Z",
+  "write_target": {
+    "identity": "Azazeleous",
+    "repository": "Azazeleous/The-Golden-Atlas-Forge",
+    "default_branch": "main",
+    "target_permissions": "admin/maintain/push verified; writes limited to existing draft PR branch"
+  },
+  "identities": [
+    {
+      "login": "Azazeleous",
+      "installed_accounts": [
+        "Azazeleous (user)",
+        "NexusCryptic (organization)"
+      ],
+      "read_listing": {
+        "page_size": 100,
+        "page_offset": 0,
+        "count": 19,
+        "complete": true
+      }
+    },
+    {
+      "login": "machackabook",
+      "installed_accounts": [
+        "machackabook (user)",
+        "NexusCryptic (organization)"
+      ],
+      "read_listing": {
+        "owner": {
+          "page_size": 100,
+          "pages_checked": [
+            0,
+            100
+          ],
+          "count": 100,
+          "page_2_count": 0
+        },
+        "collaborator": {
+          "count": 1
+        },
+        "organization_member": {
+          "count": 11
+        }
+      }
+    },
+    {
+      "login": "crypticmetaverse",
+      "installed_accounts": [],
+      "read_listing": {
+        "owner": {
+          "count": 1
+        },
+        "collaborator": {
+          "count": 0
+        },
+        "organization_member": {
+          "count": 0
+        },
+        "note": "The generic repository list returned 0; affiliation-scoped listing surfaced one owned public repository."
+      }
+    }
+  ],
+  "repositories": {
+    "Azazeleous": [
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "main",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      },
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "main",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      },
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "canary",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      },
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "main",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      },
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "main",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      },
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "main",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      },
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "main",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      },
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "main",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      },
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "main",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      },
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "main",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      },
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "main",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      },
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "main",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      },
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "main",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      },
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "main",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      },
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "main",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      },
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "main",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      },
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "main",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      },
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "main",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      },
+      {
+        "full_name": null,
+        "private": null,
+        "default_branch": "main",
+        "permissions": null,
+        "visibility": "UNKNOWN",
+        "redacted": true,
+        "redaction_reason": "historical_visibility_unknown"
+      }
+    ],
+    "Machackabook": {
+      "owner": [
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "anthropic-0.5.32",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "hovudstraum",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "release",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "foundation",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        }
+      ],
+      "collaborator": [
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        }
+      ],
+      "organization_member": [
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        },
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "main",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        }
+      ]
+    },
+    "Crypticmetaverse": {
+      "owner": [
+        {
+          "full_name": null,
+          "private": null,
+          "default_branch": "master",
+          "permissions": null,
+          "visibility": "UNKNOWN",
+          "redacted": true,
+          "redaction_reason": "historical_visibility_unknown"
+        }
+      ],
+      "collaborator": [],
+      "organization_member": []
+    }
+  },
+  "discovery_policy": "Machackabook and Crypticmetaverse identities used for read-only discovery. Azazeleous identity used for the canonical target and authorized PR writes only.",
+  "privacy_redaction": {
+    "applied_at": "2026-12-02T15:10:26Z",
+    "repository_identifiers_redacted": 132,
+    "repository_permission_objects_redacted": 132,
+    "visibility_classification": "UNKNOWN_FOR_HISTORICAL_2026-11-28_SNAPSHOT",
+    "prior_redaction_metadata_corrected": true,
+    "policy": "The historical snapshot retained null visibility for all repository records, so all repository identifiers and permission objects are withheld. Public repository names are preserved in later inventories where visibility was observed."
+  }
+}
