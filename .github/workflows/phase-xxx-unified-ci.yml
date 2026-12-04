@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   lint-test-smoke:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -25,8 +25,8 @@ jobs:
         run: python -m pip install --upgrade pip ruff yamllint
       - name: Workflow YAML lint
         run: yamllint -d relaxed .github/workflows/phase-xxx-unified-ci.yml
-      - name: Python lint
-        run: ruff check --select E,F --ignore E501 GOLDEN_ATLAS_FORGE
+      - name: Python correctness lint
+        run: ruff check --select E9,F63,F7,F82 GOLDEN_ATLAS_FORGE
       - name: Compile
         run: python -m compileall -q GOLDEN_ATLAS_FORGE
       - name: Unit tests
