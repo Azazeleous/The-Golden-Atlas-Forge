@@ -1,29 +1,20 @@
 # Golden Atlas — Candidate Scout
 
-Generated: 2026-12-04T11:06:24.465596+00:00
-Candidates: 20
+Generated: 2026-12-04T19:46:52.655676+00:00
+Candidates: 11
 
 | Repository | Stars | Language | License | Last push |
 |---|---:|---|---|---|
-| [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) | 16872 | TypeScript | Apache-2.0 | 2026-12-04T09:18:21Z |
-| [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 8392 | Go | MIT | 2026-12-04T10:17:45Z |
-| [A11y-Pulse/audits](https://github.com/A11y-Pulse/audits) | 22 | TypeScript | NOASSERTION | 2026-12-04T08:38:28Z |
-| [RealZimboGuy/gopherflow](https://github.com/RealZimboGuy/gopherflow) | 14 | Go | Apache-2.0 | 2026-12-04T09:23:27Z |
-| [Aias00/agent-task-orchestrator](https://github.com/Aias00/agent-task-orchestrator) | 12 | Go | MIT | 2026-12-04T08:52:44Z |
-| [durable-workflow/server](https://github.com/durable-workflow/server) | 9 | PHP | MIT | 2026-12-04T07:37:08Z |
-| [alirezasafaei-dev/auditsystems](https://github.com/alirezasafaei-dev/auditsystems) | 5 | TypeScript | MIT | 2026-12-04T05:26:47Z |
-| [devbret/browser-automation-experiments](https://github.com/devbret/browser-automation-experiments) | 3 | TypeScript | MIT | 2026-12-01T22:50:52Z |
-| [AndrewLamSingapore/orqevia](https://github.com/AndrewLamSingapore/orqevia) | 0 | Python | MIT | 2026-12-04T11:02:51Z |
-| [srijanss/orq-cli](https://github.com/srijanss/orq-cli) | 0 | Rust | UNKNOWN | 2026-12-04T10:48:06Z |
-| [aBrainBox/Website_Accessibility_Compliance_Auditing_Agency](https://github.com/aBrainBox/Website_Accessibility_Compliance_Auditing_Agency) | 0 | HTML | UNKNOWN | 2026-12-04T10:17:02Z |
-| [Escondido-Union-School-District/doj-webrule-audit](https://github.com/Escondido-Union-School-District/doj-webrule-audit) | 0 | TypeScript | UNKNOWN | 2026-12-04T10:00:08Z |
-| [TeamUnbound/Digital-Accessibility-Auditor](https://github.com/TeamUnbound/Digital-Accessibility-Auditor) | 0 | None | UNKNOWN | 2026-12-04T09:16:26Z |
-| [faresmohamed260/renderlab](https://github.com/faresmohamed260/renderlab) | 0 | Python | UNKNOWN | 2026-12-04T09:01:34Z |
-| [lakhyach/rellia](https://github.com/lakhyach/rellia) | 0 | Go | MIT | 2026-12-04T08:15:21Z |
-| [DForant/DFD-WCAG-ADA-audit-framework](https://github.com/DForant/DFD-WCAG-ADA-audit-framework) | 0 | JavaScript | UNKNOWN | 2026-12-04T06:50:45Z |
-| [AIOverload-io/aioverload-workflows](https://github.com/AIOverload-io/aioverload-workflows) | 0 | Rust | Apache-2.0 | 2026-12-04T06:23:31Z |
-| [AlejandroM12/web-auditor](https://github.com/AlejandroM12/web-auditor) | 0 | TypeScript | UNKNOWN | 2026-12-03T02:07:43Z |
-| [Rosheed124/a11y-compliance-auditor](https://github.com/Rosheed124/a11y-compliance-auditor) | 0 | TypeScript | UNKNOWN | 2026-12-03T00:15:42Z |
-| [RanuK12/ADA-Audits](https://github.com/RanuK12/ADA-Audits) | 0 | Python | MIT | 2026-12-02T10:53:03Z |
+| [Clare-Nie/Memory-for-Continual-and-Experiential-Intelligence](https://github.com/Clare-Nie/Memory-for-Continual-and-Experiential-Intelligence) | 72 | None | UNKNOWN | 2026-12-04T14:23:25Z |
+| [shravan606756/ASTra](https://github.com/shravan606756/ASTra) | 13 | Java | Apache-2.0 | 2026-12-04T19:34:06Z |
+| [bythewayz66-glitch/mem20](https://github.com/bythewayz66-glitch/mem20) | 2 | Python | Apache-2.0 | 2026-12-04T17:29:18Z |
+| [Schlegen/tree-sitter-gams](https://github.com/Schlegen/tree-sitter-gams) | 2 | JavaScript | Apache-2.0 | 2026-08-23T16:24:18Z |
+| [derekdshaw/engraph](https://github.com/derekdshaw/engraph) | 1 | Rust | MIT | 2026-12-04T01:58:13Z |
+| [Ryckycarrizo/pi-memory-retrieval](https://github.com/Ryckycarrizo/pi-memory-retrieval) | 0 | HTML | UNKNOWN | 2026-12-04T18:41:05Z |
+| [Spruked/AIMS](https://github.com/Spruked/AIMS) | 0 | Python | NOASSERTION | 2026-12-04T16:30:25Z |
+| [Sauomore/dsh-hsh64](https://github.com/Sauomore/dsh-hsh64) | 0 | JavaScript | MIT | 2026-12-04T05:54:45Z |
+| [SteveVitali/SonOfSteve](https://github.com/SteveVitali/SonOfSteve) | 0 | TypeScript | MIT | 2026-12-03T11:15:10Z |
+| [wryskware/lore](https://github.com/wryskware/lore) | 0 | Rust | UNKNOWN | 2026-12-02T12:05:07Z |
+| [noobhacker02/Enhanced-RAG-Multi-Index-Chroma-Conversational-Agent](https://github.com/noobhacker02/Enhanced-RAG-Multi-Index-Chroma-Conversational-Agent) | 0 | Jupyter Notebook | UNKNOWN | 2026-12-02T10:30:59Z |
 
 > Metadata is a lead, not a license or security determination. No candidate code was downloaded or executed.
