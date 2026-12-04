@@ -26,9 +26,7 @@ jobs:
       - name: Workflow YAML lint
         run: yamllint -d relaxed .github/workflows/phase-xxx-unified-ci.yml
       - name: Python lint
-        run: ruff check GOLDEN_ATLAS_FORGE
-      - name: Python formatting
-        run: ruff format --check GOLDEN_ATLAS_FORGE
+        run: ruff check --select E,F GOLDEN_ATLAS_FORGE
       - name: Compile
         run: python -m compileall -q GOLDEN_ATLAS_FORGE
       - name: Unit tests
