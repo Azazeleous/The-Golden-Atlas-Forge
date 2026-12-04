@@ -33,6 +33,6 @@ jobs:
         run: python -m unittest discover -s GOLDEN_ATLAS_FORGE/tests -v
       - name: Repository smoke test
         run: |
-          test -d GOLDEN_ATLAS_FORGE
-          test -s GOLDEN_ATLAS_FORGE/README.md
+          test -d GOLDEN_ATLAS_FORGE/src
+          test -d GOLDEN_ATLAS_FORGE/tests
           git diff --check
