@@ -1,20 +1,19 @@
 # Golden Atlas — Candidate Scout
 
-Generated: 2026-12-05T12:11:56.107357+00:00
-Candidates: 11
+Generated: 2026-12-05T20:39:39.469409+00:00
+Candidates: 10
 
 | Repository | Stars | Language | License | Last push |
 |---|---:|---|---|---|
-| [mrveiss/AutoBot-AI](https://github.com/mrveiss/AutoBot-AI) | 46 | Python | Apache-2.0 | 2026-12-05T12:09:30Z |
-| [Roshanrameshhub/AgentForge](https://github.com/Roshanrameshhub/AgentForge) | 9 | TypeScript | MIT | 2026-10-31T09:09:32Z |
-| [mnguegnang/Agentic-ERP-end-to-end-development](https://github.com/mnguegnang/Agentic-ERP-end-to-end-development) | 2 | Python | MIT | 2026-11-12T23:31:04Z |
 | [Schlegen/tree-sitter-gams](https://github.com/Schlegen/tree-sitter-gams) | 2 | JavaScript | Apache-2.0 | 2026-08-23T16:24:18Z |
-| [Md-Emon-Hasan/Complete-LangGraph-From-CampusX](https://github.com/Md-Emon-Hasan/Complete-LangGraph-From-CampusX) | 1 | Jupyter Notebook | MIT | 2026-11-14T18:29:52Z |
-| [HimanshuMeena2416/agent-orchestrator](https://github.com/HimanshuMeena2416/agent-orchestrator) | 0 | Python | MIT | 2026-12-05T03:08:09Z |
-| [datalium/strata-demos-dotnet](https://github.com/datalium/strata-demos-dotnet) | 0 | None | Apache-2.0 | 2026-12-03T22:26:17Z |
-| [d-lab-5/maker-5-cloud](https://github.com/d-lab-5/maker-5-cloud) | 0 | TypeScript | AGPL-3.0 | 2026-12-02T15:33:24Z |
-| [datalium/strata-demos-rust](https://github.com/datalium/strata-demos-rust) | 0 | None | Apache-2.0 | 2026-11-28T20:17:44Z |
-| [chakriswamireddy/LangGraph-Learning](https://github.com/chakriswamireddy/LangGraph-Learning) | 0 | Python | UNKNOWN | 2026-11-07T12:23:20Z |
-| [KzRaihan/Agentic-AI-with-LangGraph](https://github.com/KzRaihan/Agentic-AI-with-LangGraph) | 0 | Jupyter Notebook | NOASSERTION | 2026-11-02T08:58:01Z |
+| [wckd14/ssda](https://github.com/wckd14/ssda) | 2 | JavaScript | CC-BY-4.0 | 2026-07-30T14:56:47Z |
+| [liatrio/autogov](https://github.com/liatrio/autogov) | 1 | Go | Apache-2.0 | 2026-12-03T17:44:57Z |
+| [Kshitij5486/provenance](https://github.com/Kshitij5486/provenance) | 1 | JavaScript | UNKNOWN | 2026-06-01T14:56:08Z |
+| [danieleschmidt/provenance-graph-sbom-linker](https://github.com/danieleschmidt/provenance-graph-sbom-linker) | 1 | Go | MIT | 2026-03-19T04:56:15Z |
+| [animus3d/dkg-sbom-provenance](https://github.com/animus3d/dkg-sbom-provenance) | 0 | JavaScript | MIT | 2026-12-02T22:07:48Z |
+| [KoshaG0hil/Supply-Chain-Security-SBOM-Attestation-Mesh](https://github.com/KoshaG0hil/Supply-Chain-Security-SBOM-Attestation-Mesh) | 0 | Python | MIT | 2026-11-14T19:13:33Z |
+| [JonasLundin/Software-Supply-Chain-knowledge-base](https://github.com/JonasLundin/Software-Supply-Chain-knowledge-base) | 0 | Python | NOASSERTION | 2026-10-22T06:52:36Z |
+| [m3yyyyy/secure-software-supply-chain-dashboard](https://github.com/m3yyyyy/secure-software-supply-chain-dashboard) | 0 | TypeScript | MIT | 2026-09-14T12:46:27Z |
+| [naviNBRuas/_SupplyChainIntegrity](https://github.com/naviNBRuas/_SupplyChainIntegrity) | 0 | Python | MIT | 2026-07-13T18:46:37Z |
 
 > Metadata is a lead, not a license or security determination. No candidate code was downloaded or executed.
