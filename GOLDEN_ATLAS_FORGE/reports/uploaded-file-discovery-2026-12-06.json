@@ -1,0 +1,1539 @@
+{
+  "schema": "golden-atlas-uploaded-file-discovery/v1",
+  "retrieved_at": "2026-12-06T14:11:55Z",
+  "query_scope": "Library semantic search; not a complete folder listing",
+  "query_terms": [
+    "Golden Atlas Forge uploaded source corpus file inventory 89 files manifest",
+    "ADAM_PENDING_VERIFICATION_2026-10-24 verification matrix",
+    "Golden Atlas Forge related GAIA NEXUS engineering source documents"
+  ],
+  "pages_retrieved": 2,
+  "search_hits": 191,
+  "unique_file_ids": 95,
+  "cursor_exhausted": true,
+  "completeness": "PARTIAL_DISCOVERY_ONLY",
+  "note": "This ranked search index preserves exact returned names and file references. It is not proof of the referenced 89-file closed corpus. Search ranking is not content inspection; no content hashes were returned. Repeated result hits are grouped by file_id while preserving occurrence counts.",
+  "files": [
+    {
+      "file_id": "file_00000000cd2881f9a329abbed15e3614",
+      "name": "ADAM_CLOUD_PROMOTION.md",
+      "mime_type": "text/markdown",
+      "size_bytes": 5405,
+      "file_provider": "native",
+      "library_file_id": "libfile_cd6efc2411f081918f4ccf3397b447f8",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.013599690693796176
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000e0ac81f9a7f3135e29a190cf",
+      "name": "ADAM_PENDING_VERIFICATION_2026-10-24.json",
+      "mime_type": "application/json",
+      "size_bytes": 1441,
+      "file_provider": "native",
+      "library_file_id": "libfile_a3613fc9f7688191b5f0b86e2592c541",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.03252247488101534
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000ed3081f98a4db78af6ad9176",
+      "name": "ADAM_PENDING_VERIFICATION_2026-10-24.md",
+      "mime_type": "text/markdown",
+      "size_bytes": 9182,
+      "file_provider": "native",
+      "library_file_id": "libfile_3c0e14adf2a08191a643392817c5d791",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.031746031746031744,
+        0.028612012987012988,
+        0.02803921568627451,
+        0.024489795918367346,
+        0.023449131513647643,
+        0.018438574668910513
+      ],
+      "occurrences": 6
+    },
+    {
+      "file_id": "file_000000004d5481f98b90411677526d2d",
+      "name": "ADAM_PENDING_VERIFICATION_2026-10-24(1).json",
+      "mime_type": "application/json",
+      "size_bytes": 1441,
+      "file_provider": "native",
+      "library_file_id": "libfile_1bfaf98ce3388191b4d59b10f87d5ac8",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.03252247488101534
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_000000000454820c9687abbd13142c8d",
+      "name": "AGENTS.md",
+      "mime_type": "text/markdown",
+      "size_bytes": 1309,
+      "file_provider": "native",
+      "library_file_id": "libfile_5dcfc67526888191891d8fac29b095a0",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.01595891914593057
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000555c81f998d6ac7dbc327e60",
+      "name": "banks_default.txt",
+      "mime_type": "text/plain",
+      "size_bytes": 831058,
+      "file_provider": "native",
+      "library_file_id": "libfile_1a686d8ec1ac819189c32e2a9a13c5d6",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.015470792564898047,
+        0.01397506606917155,
+        0.013243798009756802,
+        0.011990939085044566,
+        0.011580156146477916,
+        0.011449813543919026
+      ],
+      "occurrences": 6
+    },
+    {
+      "file_id": "file_00000000271482439b9fa777f28b35cc",
+      "name": "Browser Tab Synchronization with BroadcastChannel.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 318540,
+      "file_provider": "native",
+      "library_file_id": "libfile_a7184f8357c081919534d2823b0f401b",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.011850609155267639
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_000000006ad871fd8206724f7e6255a5",
+      "name": "Canvas Document Creation.txt",
+      "mime_type": "text/plain",
+      "size_bytes": 2634,
+      "file_provider": "native",
+      "library_file_id": "libfile_a2b49f73eb4c8191a572acc8b786d419",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.012586177180282663
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000b76481f9981db49aa5d9dbc2",
+      "name": "conductor_x5f_11_x5f_12_x5f_volumes (1).html",
+      "mime_type": "text/html",
+      "size_bytes": 11668095,
+      "file_provider": "native",
+      "library_file_id": "libfile_748bef2900ac81919fb9657030f18586",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.014371617558628983,
+        0.01228102522413421,
+        0.011449539636551062,
+        0.011321858329094473,
+        0.01119701438402581
+      ],
+      "occurrences": 5
+    },
+    {
+      "file_id": "file_00000000ce4c81f9a2b8f7c48e4577b6",
+      "name": "conductor_x5f_11_x5f_12_x5f_volumes (1)(1).html",
+      "mime_type": "text/html",
+      "size_bytes": 11668095,
+      "file_provider": "native",
+      "library_file_id": "libfile_044248d9b0d08191871433a55c42b02b",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.014371617558628983,
+        0.01228102522413421,
+        0.011321858329094473,
+        0.01119701438402581,
+        0.010724201145255123,
+        0.010502569939581364
+      ],
+      "occurrences": 6
+    },
+    {
+      "file_id": "file_0000000081c081f9bc81db3067180c84",
+      "name": "Copy of Gaia Nexus LLM Guidance",
+      "mime_type": "application/pdf",
+      "size_bytes": null,
+      "file_provider": "native",
+      "library_file_id": "libfile_e7b60c693900819188654f71bf215073",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.013599690693796176,
+        0.011850883062635603
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_00000000b81481f9b72a8bcb7eaabe83",
+      "name": "Copy of Multi-Account Forensic Audit & IP Verification Specification",
+      "mime_type": "application/pdf",
+      "size_bytes": null,
+      "file_provider": "native",
+      "library_file_id": "libfile_3b94fc0429a88191a42a539ca745d1ed",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.010955742397673966,
+        0.010838865352325673
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_00000000acb481f9bdec6d87afc19d96",
+      "name": "COPYRIGHT_AND_PROVENANCE.md",
+      "mime_type": "text/markdown",
+      "size_bytes": 1146,
+      "file_provider": "native",
+      "library_file_id": "libfile_9da723a987a881918b65a8587c5f0e49",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.013244071917124766
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000505881fbba75b7311c49ed11",
+      "name": "Dream Engine Invocation(20260902-141616).txt",
+      "mime_type": "text/plain",
+      "size_bytes": 13647,
+      "file_provider": "native",
+      "library_file_id": "libfile_9ae7abf46cd481918ebcc962c96800d7",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.011850883062635603
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_000000005a0c71f584c56b2e188a3fef",
+      "name": "Enhance Gemini Sandbox(2).txt",
+      "mime_type": "text/plain",
+      "size_bytes": 17289,
+      "file_provider": "native",
+      "library_file_id": "libfile_97ff3a8939308191855093d7d7612c38",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.025679012345679014
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_000000007ac081f8904f3d683eeef7e2",
+      "name": "eternal_history.log",
+      "mime_type": "text/plain",
+      "size_bytes": 98220,
+      "file_provider": "native",
+      "library_file_id": "libfile_cf742506f2c88191897e7c6468288a28",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.010612492969756346
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_0000000032d881f9862d5425c9358123",
+      "name": "ExactUnifiedOverGaiaMesh.html",
+      "mime_type": "text/html",
+      "size_bytes": 189197,
+      "file_provider": "native",
+      "library_file_id": "libfile_8a0d9584f9e48191833af71687e8c4ac",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.013599416786428212
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_0000000043cc81f9bd9c0df27ecb3c33",
+      "name": "GAIA_AUTONOMOUS_ORGANISM_AIPDF_TDOC-11005.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 361001,
+      "file_provider": "native",
+      "library_file_id": "libfile_40890a7b4e608191ae0c4cc95a53baff",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.011322132236462437,
+        0.011074914261925688
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_0000000008a881f99a555e4c17e5494f",
+      "name": "GAIA_CONDUCTOR_v36.sh",
+      "mime_type": "text/x-shellscript",
+      "size_bytes": 17906667,
+      "file_provider": "native",
+      "library_file_id": "libfile_7c39621523388191be7460f4a8053351",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.01647934589586552,
+        0.014791785625855874,
+        0.01417041031516822,
+        0.013243798009756802,
+        0.013072916259927686,
+        0.012906416093427518,
+        0.012431582285260376,
+        0.01228102522413421,
+        0.012134096043999036,
+        0.011990665177676602,
+        0.011850609155267639,
+        0.01119701438402581,
+        0.010955468490306002,
+        0.01083859144495771,
+        0.010724201145255123
+      ],
+      "occurrences": 15
+    },
+    {
+      "file_id": "file_00000000bd3481f9ba55831eb7bae380",
+      "name": "GAIA_GEOCORE_TDOC_Console_Verification_2026-10-12.json",
+      "mime_type": "application/json",
+      "size_bytes": 1964,
+      "file_provider": "native",
+      "library_file_id": "libfile_f3f536c692a08191a26cf74a80952cbb",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.011197288291393773
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_000000008b8881f78bfa313a4c5bf7c1",
+      "name": "GAIA_GEOCORE_TDOC_v5.0.0.py",
+      "mime_type": "text/x-python",
+      "size_bytes": 17895,
+      "file_provider": "native",
+      "library_file_id": "libfile_9bfd52fadde4819190ae6d4a6558a62f",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.013072916259927686
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_0000000091b881f9a7da537beb19f0c4",
+      "name": "GAIA_GEOCORE_TDOC_v5.1.0.py",
+      "mime_type": "text/x-python",
+      "size_bytes": 38742,
+      "file_provider": "native",
+      "library_file_id": "libfile_7d9cc285348881918388fbe357fc252b",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.016214935530979215,
+        0.015470518657530083,
+        0.01443689574078913,
+        0.013974792161803586,
+        0.012744131121015963,
+        0.011580156146477916
+      ],
+      "occurrences": 6
+    },
+    {
+      "file_id": "file_000000005624820c9821cbdc4b427b97",
+      "name": "GAIA_GEOCORE_TDOC_v5.1.5_CONSOLE_FIXED.py",
+      "mime_type": "text/x-python",
+      "size_bytes": 22848,
+      "file_provider": "native",
+      "library_file_id": "libfile_4068581322508191815096419cd846b0",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.015011276407243056,
+        0.014170684222536183
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_0000000014bc81f9929c523145b63c7f",
+      "name": "GAIA_NEXUS_HYPERTERMINAL_v5.2_BETA.sh",
+      "mime_type": "text/x-shellscript",
+      "size_bytes": 57826,
+      "file_provider": "native",
+      "library_file_id": "libfile_204679b5ce648191a2774a87a2159c13",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.010612219062388382
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000937881f9a16697cf77f7dad6",
+      "name": "GAIA_NEXUS_IP_PROVENANCE_REGISTRY_v1.json",
+      "mime_type": "application/json",
+      "size_bytes": 5994,
+      "file_provider": "native",
+      "library_file_id": "libfile_992ef6c83ae081918ca816b750a87e5b",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.015470792564898047,
+        0.014170684222536183,
+        0.01307319016729565
+      ],
+      "occurrences": 3
+    },
+    {
+      "file_id": "file_000000001ce881f98e8c715b4d7b47b9",
+      "name": "GAIA_NEXUS_IP_PROVENANCE_REGISTRY_v1.md",
+      "mime_type": "text/markdown",
+      "size_bytes": 3047,
+      "file_provider": "native",
+      "library_file_id": "libfile_c120c37698088191afd777502eb3fcd9",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.014578930803471068
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_000000003cd881f9829b957a6d17a82c",
+      "name": "GAIA_NEXUS_MERGER_v35.html",
+      "mime_type": "text/html",
+      "size_bytes": 1013535,
+      "file_provider": "native",
+      "library_file_id": "libfile_037073a708a48191aa4b7bf6dfa28102",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.015470792564898047,
+        0.015237692331797814,
+        0.014578930803471068,
+        0.01243185619262834,
+        0.010838865352325673
+      ],
+      "occurrences": 5
+    },
+    {
+      "file_id": "file_00000000bdf081f992fc8a703e1b1961",
+      "name": "GAIA_NEXUS_MERGER_v35.sh",
+      "mime_type": "text/x-shellscript",
+      "size_bytes": 7142761,
+      "file_provider": "native",
+      "library_file_id": "libfile_715380e263f88191b50dc1af30722192",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.016214935530979215,
+        0.014371617558628983,
+        0.013974792161803586,
+        0.012744131121015963,
+        0.010955468490306002
+      ],
+      "occurrences": 5
+    },
+    {
+      "file_id": "file_000000009ac881f99df3f55d5a7d793b",
+      "name": "GAIA_NEXUS_SOVEREIGN_MOBILE_AI_FACTORY_MASTER_v1.docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 49175,
+      "file_provider": "native",
+      "library_file_id": "libfile_235f57829d8081918b258a76b7ef3423",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.020716188221367268,
+        0.01632734530938124
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_00000000e21881f9a76eed45f7b8e0b3",
+      "name": "GAIA_NEXUS_SOVEREIGN_MOBILE_AI_FACTORY_MASTER_v1(1).docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 45476,
+      "file_provider": "native",
+      "library_file_id": "libfile_05499cc79a60819188830bd3ddf3cf8e",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.021687462863933454,
+        0.016057120703024036
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_00000000482c81f9b0fef587c446c627",
+      "name": "GAIA_NEXUS_SOVEREIGN_MOBILE_AI_FACTORY_MASTER_v1(2).docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 45476,
+      "file_provider": "native",
+      "library_file_id": "libfile_947de8956d648191836f40a75b4cf73f",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.02105436302327494,
+        0.016908212560386472
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_00000000523081f9a1dd202c88a82e60",
+      "name": "GAIA_NEXUS_SOVEREIGN_MOBILE_AI_FACTORY_MASTER_v1(3).docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 49175,
+      "file_provider": "native",
+      "library_file_id": "libfile_05abcfbaf8e481919452aff8c6bc24c8",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.02102307225258045,
+        0.01735138499844382
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_00000000582481f5abb7fa760f98cb70",
+      "name": "GAIA_Omega_Infinity_LayerSpace.html",
+      "mime_type": "text/html",
+      "size_bytes": 47392,
+      "file_provider": "native",
+      "library_file_id": "libfile_2164577cda0481918b6803bef03f67c0",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.013599416786428212,
+        0.011990665177676602
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_0000000095bc81f989578df904cd5197",
+      "name": "GAIA_SOURCE_RECOVER_v5.py",
+      "mime_type": "text/x-python",
+      "size_bytes": 28247,
+      "file_provider": "native",
+      "library_file_id": "libfile_7c0c44d064188191a2c6302b60f28b47",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.01595891914593057,
+        0.011321858329094473
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_000000003b70822f817d225d684e59e9",
+      "name": "GAIA_SPATIAL_MESH_v6.0.0_MONOLITH.py",
+      "mime_type": "text/html",
+      "size_bytes": 32211,
+      "file_provider": "native",
+      "library_file_id": "libfile_a3df7e4e49048191ad108401c436cd1a",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.01523741842442985
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000274081f9b8b65ca8c363f59f",
+      "name": "GAIA-Assimilation-407-Offline-Explorer.html",
+      "mime_type": "text/html",
+      "size_bytes": 226558,
+      "file_provider": "native",
+      "library_file_id": "libfile_6f8fab38755881918def27dab3cd2e57",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.012883358471593767,
+        0.012585903272914699,
+        0.012431582285260376,
+        0.011322132236462437,
+        0.011322132236462437,
+        0.010724475052623087
+      ],
+      "occurrences": 6
+    },
+    {
+      "file_id": "file_00000000224c81f9a2bf7c9a41ca3043",
+      "name": "GAIA-Assimilation-407-Security-Report.md",
+      "mime_type": "text/markdown",
+      "size_bytes": 6421,
+      "file_provider": "native",
+      "library_file_id": "libfile_63d3b2f2ae1481919f44ff5ed25d1668",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.01397506606917155
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000fbe88230af3fe057c35f1f92",
+      "name": "GAIA-NEXUS-Masterwork-TDOC-Sentinel-v1.1.0.sh",
+      "mime_type": "text/x-shellscript",
+      "size_bytes": 3500,
+      "file_provider": "native",
+      "library_file_id": "libfile_07e6f09e5e348191886546ade5ab9d65",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.011713810249658884
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000f84c81f9882d232ef57fabe4",
+      "name": "gemini002enhancedbed python3.txt",
+      "mime_type": "text/plain",
+      "size_bytes": 135676,
+      "file_provider": "native",
+      "library_file_id": "libfile_f598c7ec875881918cfd6f5647c4d0d9",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.01571117718028266,
+        0.013784807317268962,
+        0.011449539636551062
+      ],
+      "occurrences": 3
+    },
+    {
+      "file_id": "file_000000009cb481f995e34bb6bc561bad",
+      "name": "GIthubhtmlIntegration.html",
+      "mime_type": "text/html",
+      "size_bytes": 65430,
+      "file_provider": "native",
+      "library_file_id": "libfile_de76795033d48191bea6d03672f4b29e",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.013599690693796176,
+        0.013244071917124766,
+        0.010724475052623087
+      ],
+      "occurrences": 3
+    },
+    {
+      "file_id": "file_000000007a1881f9b0ea46eb0193e0a8",
+      "name": "GOD_ADAM_Network_IP_Plan_v1.0.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size_bytes": 145525,
+      "file_provider": "native",
+      "library_file_id": "libfile_ec1de1113e8481918e91962130a0efc3",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.016215209438347176
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_000000005ab081f9be5279b9ef891b1b",
+      "name": "GOLDEN_ARMY_FOREVER_README.md",
+      "mime_type": "text/markdown",
+      "size_bytes": 1968,
+      "file_provider": "native",
+      "library_file_id": "libfile_a8e8087ccc548191bb6a9ee5a76d6567",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.012906690000795482
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000ab9481f98261acd235bb27ca",
+      "name": "Golden_Army_Forge_HOP_252_Sanitized.docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 47959,
+      "file_provider": "native",
+      "library_file_id": "libfile_b636316621ac8191b983c8d89994dffb",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.023625,
+        0.01591117216117216,
+        0.012281299131502174
+      ],
+      "occurrences": 3
+    },
+    {
+      "file_id": "file_00000000a34081f9ad9bc6ad7716c7e1",
+      "name": "GOLDEN_ARMY_IP_PROVENANCE_2026-09-25.json",
+      "mime_type": "application/json",
+      "size_bytes": 1176,
+      "file_provider": "native",
+      "library_file_id": "libfile_7530659da1e8819187914b5c0f6c9a1e",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.01571117718028266
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_000000006dd881f99b7755bfbfe9aa40",
+      "name": "GoldenArmy_Eternal_Runtime_v1.py",
+      "mime_type": "text/x-python",
+      "size_bytes": 23839,
+      "file_provider": "native",
+      "library_file_id": "libfile_7f9bf52c8b6c8191a5369174e4c8e21b",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.010838865352325673
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_000000000b1081f9b0a0b07df4000362",
+      "name": "GoldenArmy_Eternal_Runtime_v2_Immersive.py",
+      "mime_type": "text/x-python",
+      "size_bytes": 38185,
+      "file_provider": "native",
+      "library_file_id": "libfile_ce55c2062f9c8191ac6387d402ed9918",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.010612492969756346
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_000000005bb081f9b95782d6189d42eb",
+      "name": "hamiltonian_x5f_singularity_x5f_omni_x5f_final.html",
+      "mime_type": "text/html",
+      "size_bytes": 2398462,
+      "file_provider": "native",
+      "library_file_id": "libfile_e0ef4aa998c08191ae9b3ab02af56957",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.012744405028383927,
+        0.012586177180282663,
+        0.011449813543919026,
+        0.011075188169293652
+      ],
+      "occurrences": 4
+    },
+    {
+      "file_id": "file_00000000711881f5a08d7569c90d6754",
+      "name": "index(5).html",
+      "mime_type": "text/html",
+      "size_bytes": 32959,
+      "file_provider": "native",
+      "library_file_id": "libfile_30b0c8b76f9c8191bdd2b07e0c9a5d27",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.01571117718028266,
+        0.011990939085044566
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_00000000a7f481f99f561cfda473d64c",
+      "name": "index(6).html",
+      "mime_type": "text/html",
+      "size_bytes": 32959,
+      "file_provider": "native",
+      "library_file_id": "libfile_b6f88739ff2c8191b49ea43a107c6e0d",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.015959193053298532,
+        0.012134369951367
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_00000000b93c81f794372db242b4b9b8",
+      "name": "Locate Memory Fabric.txt",
+      "mime_type": "text/plain",
+      "size_bytes": 2597,
+      "file_provider": "native",
+      "library_file_id": "libfile_ab13875d9fb08191bf8308ed0e4bd189",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.01307319016729565
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000041c81f9b5a06595c4a5eb19",
+      "name": "mnenomics.html",
+      "mime_type": "text/html",
+      "size_bytes": 19980,
+      "file_provider": "native",
+      "library_file_id": "libfile_675ba964399081919e4d7835a728bc2c",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.01083859144495771
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_000000007e4481f9a8cd528d96d2d3a9",
+      "name": "mnenomics(1).html",
+      "mime_type": "text/html",
+      "size_bytes": 19980,
+      "file_provider": "native",
+      "library_file_id": "libfile_d6a6dfc7cf5c819187da639c1b301ae9",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.01083859144495771
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000ed4c822fabb8a89e02b0b36a",
+      "name": "NEXUS_GAIA_RAVENDESK_HYPERTERMINAL_v2.html",
+      "mime_type": "text/html",
+      "size_bytes": 3572213,
+      "file_provider": "native",
+      "library_file_id": "libfile_4671d28048b0819196789bfec861bd06",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.011850609155267639
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000a308720ea0a0482e51689e94",
+      "name": "NEXUS_LOCK_GUARDIAN_HUEDRIFT (1).html",
+      "mime_type": "text/html",
+      "size_bytes": 3531747,
+      "file_provider": "native",
+      "library_file_id": "libfile_3c1323ccb6408191908bcb88b6ae6cb9",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.012431582285260376
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000258481f982291a0c2adb6b68",
+      "name": "NEXUS_MOBILE_PROFILE_v5.sh",
+      "mime_type": "text/x-shellscript",
+      "size_bytes": 129879,
+      "file_provider": "native",
+      "library_file_id": "libfile_f6f08e3e87748191bc9787260dd1f758",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.015011276407243056
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000f90c8230aef8f130ee105b0b",
+      "name": "NEXUS_SCRIBE_v4.0.0.sh",
+      "mime_type": "text/x-shellscript",
+      "size_bytes": 39358873,
+      "file_provider": "native",
+      "library_file_id": "libfile_a0609220a0ec8191836fdb8374274428",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.014578656896103104,
+        0.01417041031516822,
+        0.011990665177676602,
+        0.011321858329094473,
+        0.011074914261925688,
+        0.010612219062388382
+      ],
+      "occurrences": 6
+    },
+    {
+      "file_id": "file_00000000bb1081f98b968455e1c5b8ce",
+      "name": "nexus_x5f_gaia_x5f_existential_x5f_core (1).html",
+      "mime_type": "text/html",
+      "size_bytes": 903031,
+      "file_provider": "native",
+      "library_file_id": "libfile_534c8fe354588191b6502f469497c29d",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.013974792161803586
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_000000004dcc81f690e63f4a6b3a23b4",
+      "name": "nexus_x5f_gaia_x5f_existential_x5f_core.html",
+      "mime_type": "text/html",
+      "size_bytes": null,
+      "file_provider": "native",
+      "library_file_id": "libfile_be3262afd9a08191b6508884453da7e0",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.014578656896103104,
+        0.014371617558628983,
+        0.011449539636551062
+      ],
+      "occurrences": 3
+    },
+    {
+      "file_id": "file_00000000eec081f9b84445d8362c1208",
+      "name": "nexus-forge.sh",
+      "mime_type": "text/x-shellscript",
+      "size_bytes": 10737,
+      "file_provider": "native",
+      "library_file_id": "libfile_eee29ca2fccc8191935b78204f202f72",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.010955742397673966
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000dc0c822f82a4f87b2c340179",
+      "name": "nexus-palette-v1.css",
+      "mime_type": "text/css",
+      "size_bytes": 1081,
+      "file_provider": "native",
+      "library_file_id": "libfile_4255e498f96c819187a2a90eb71285ee",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.014371891465996947
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_000000006f88820da51e4a8f255343e6",
+      "name": "nexus-palette-v1.js",
+      "mime_type": "application/javascript",
+      "size_bytes": 1042,
+      "file_provider": "native",
+      "library_file_id": "libfile_621ca67a6ffc819194c668b9d61ceb26",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.013784807317268962
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_0000000057d081f4a3b6efd1b1324d3b",
+      "name": "nexus-palette-v1.json",
+      "mime_type": "application/json",
+      "size_bytes": 712,
+      "file_provider": "native",
+      "library_file_id": "libfile_47253a1f290c8191931eb0c9dd0ef102",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.014792059533223838
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000063c820d801757d6c3eea8ba",
+      "name": "nexus-palette-v5.0.0.cjs",
+      "mime_type": "application/javascript",
+      "size_bytes": 6550,
+      "file_provider": "native",
+      "library_file_id": "libfile_51dc0520c4588191becd591d3801008f",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.011075188169293652
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000636881f9bb32a11711989c3a",
+      "name": "OMNI_v04_README.md",
+      "mime_type": "text/markdown",
+      "size_bytes": 2129,
+      "file_provider": "native",
+      "library_file_id": "libfile_e08f2d6390cc8191a67d57db75fe2c30",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.014792059533223838
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000070481f4ad3faf5b82d137c9",
+      "name": "OmniAppStore_GitHub_Pages.zip",
+      "mime_type": "text/html",
+      "size_bytes": 107070,
+      "file_provider": "native",
+      "library_file_id": "libfile_b84167e5f09081918e7da4ae66dd08b3",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.014170684222536183,
+        0.010612219062388382
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_0000000034f4822fb5ab120286e14bfb",
+      "name": "omniappstore_v0.3.html",
+      "mime_type": "text/html",
+      "size_bytes": 73921,
+      "file_provider": "native",
+      "library_file_id": "libfile_911d29494928819190db6118f43337ae",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.013784807317268962
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_000000003a8481f9958293d6384a80ce",
+      "name": "omniappstore_v0.4.html",
+      "mime_type": "text/html",
+      "size_bytes": 85646,
+      "file_provider": "native",
+      "library_file_id": "libfile_d5e36a13f4cc8191aa9d1620f52d7bbf",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.013419510513615996
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_000000004b9c81f9b710a79d7277a653",
+      "name": "omniappstore_v0.5.html",
+      "mime_type": "text/html",
+      "size_bytes": 86111,
+      "file_provider": "native",
+      "library_file_id": "libfile_39d2f8cfaba881919b0e67a39166afc2",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.013419510513615996
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000984081f4bd00e98a2060bf41",
+      "name": "omniappstore.html",
+      "mime_type": "text/html",
+      "size_bytes": 58122,
+      "file_provider": "native",
+      "library_file_id": "libfile_37fe8dd8d1e88191a1ceede01cc1e6fb",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.014371891465996947
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000d77881fd990d8f05842efa53",
+      "name": "OmniKernel Memory Consolidation(1).txt",
+      "mime_type": "text/plain",
+      "size_bytes": 7511,
+      "file_provider": "native",
+      "library_file_id": "libfile_ed7af31b95ec8191bdd203f149daf9f0",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.011197288291393773,
+        0.010955742397673966
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_00000000851c81f9baa93ad5e3e16c92",
+      "name": "omnilinguistic_codex_nexus_prime_edition.html",
+      "mime_type": "text/html",
+      "size_bytes": 13443,
+      "file_provider": "native",
+      "library_file_id": "libfile_2d4a8bdab46c8191a725fa09338a21c1",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.015237692331797814,
+        0.011714084157026848
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_00000000385c81f982fe5505e02d7423",
+      "name": "omnilinguistic_codex_nexus_prime_edition.html",
+      "mime_type": "text/html",
+      "size_bytes": 13443,
+      "file_provider": "native",
+      "library_file_id": "libfile_f58e94f3f92081918506ee36dff402c9",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.01501155031461102,
+        0.01158043005384588
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_00000000440081f99a918eabde0b1812",
+      "name": "Pasted markdown.md",
+      "mime_type": "text/html",
+      "size_bytes": 52625,
+      "file_provider": "native",
+      "library_file_id": "libfile_27c9886531b881918e64dc692527820c",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.012134369951367
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000123481f6b7701ad4a5e81075",
+      "name": "Pasted markdown(2).md",
+      "mime_type": "text/x-python",
+      "size_bytes": 21232,
+      "file_provider": "native",
+      "library_file_id": "libfile_4bcb9a84979481918a84c720700a88ab",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.012906690000795482
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000188481f99ff757c4c30487f7",
+      "name": "Pasted text(2).txt",
+      "mime_type": "text/plain",
+      "size_bytes": 34523,
+      "file_provider": "native",
+      "library_file_id": "libfile_30cedea69a84819182ed25eb19d19f13",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.011075188169293652
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000e37c71f8bd6c2576046981e5",
+      "name": "PowerDebug    Received po.txt",
+      "mime_type": "text/plain",
+      "size_bytes": 398984,
+      "file_provider": "native",
+      "library_file_id": "libfile_91802d3aa5548191bd4ebb20c161976f",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.01523741842442985,
+        0.011713810249658884
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_00000000616481f99a20455bca898c58",
+      "name": "project_chimera_gaia_nexus_sovereign_singularity.html",
+      "mime_type": "text/html",
+      "size_bytes": 91010,
+      "file_provider": "native",
+      "library_file_id": "libfile_838ddb6a9d448191beec8a039338bdbc",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.01647934589586552,
+        0.012906416093427518
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_0000000085f081f9a7d1e6957f2fabd4",
+      "name": "project_chimera_gaia_nexus_sovereign_singularity.html",
+      "mime_type": "text/html",
+      "size_bytes": 92151,
+      "file_provider": "native",
+      "library_file_id": "libfile_1508a2454e2481918c0a6836b79ae9ab",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.0157109032729147
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000b0e881f9a5c0871417bb64b0",
+      "name": "README.md",
+      "mime_type": "text/markdown",
+      "size_bytes": 879,
+      "file_provider": "native",
+      "library_file_id": "libfile_91509bef57a08191a4277926bf89ddb7",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.012281299131502174
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_0000000025a481f982fd5c986ff052db",
+      "name": "RETROACTIVE_PACKAGING_MANIFEST.md",
+      "mime_type": "text/markdown",
+      "size_bytes": 2169,
+      "file_provider": "native",
+      "library_file_id": "libfile_c9375f0fed448191b9828f40e74db770",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.011714084157026848
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000356081f9a67740130118ffce",
+      "name": "Rosetta.html",
+      "mime_type": "text/html",
+      "size_bytes": 17689,
+      "file_provider": "native",
+      "library_file_id": "libfile_a5dfe505cd9c81919d9cf87430df8d9d",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.01228102522413421
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_000000005de081f98a9915462855eeff",
+      "name": "SAU_Void_Playground_v5.0_NEW_COPY.html",
+      "mime_type": "text/html",
+      "size_bytes": 642209,
+      "file_provider": "native",
+      "library_file_id": "libfile_b86a0bbed3188191afa3fa4ae379b4e8",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.013243798009756802
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_0000000036e481f9a8fc8818ab099322",
+      "name": "seamless-quine-orb.html",
+      "mime_type": "text/html",
+      "size_bytes": 855955,
+      "file_provider": "native",
+      "library_file_id": "libfile_fb5efa2530cc81918ea3c661ea5a5f89",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.013784533409900998,
+        0.012134096043999036
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_000000004acc81f9aaf970bec2bdacce",
+      "name": "SINGULARITY_x5f_IRC_x5f_MESH_x5f_V12_x5f_MICROTRACK_x5f_CLOCK.html",
+      "mime_type": "text/html",
+      "size_bytes": 1770839,
+      "file_provider": "native",
+      "library_file_id": "libfile_7ff35359d0548191b3d474b6e3c81439",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.011580156146477916
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000038481f9b9da3979888e02dd",
+      "name": "skill_creatorial.py",
+      "mime_type": "text/x-python",
+      "size_bytes": 59846,
+      "file_provider": "native",
+      "library_file_id": "libfile_9fea42a955948191be4d82241b6a2acb",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.013419510513615996,
+        0.010612492969756346
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file-inline-libfile_c19bf5de74648191a37a84f91ca96f9e",
+      "name": "Sovereign Singularity OS.txt",
+      "mime_type": "text/plain",
+      "size_bytes": 2194,
+      "file_provider": "native",
+      "library_file_id": "libfile_c19bf5de74648191a37a84f91ca96f9e",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.01158043005384588
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000a2e481f692823f158ca1e816",
+      "name": "Sum-Integral Quantum Resonance Dashboard - Google Search.mhtml.eml",
+      "mime_type": "message/rfc822",
+      "size_bytes": 7231388,
+      "file_provider": "native",
+      "library_file_id": "libfile_752d79949d20819192dade7dfedd5277",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.013784533409900998,
+        0.010955468490306002
+      ],
+      "occurrences": 2
+    },
+    {
+      "file_id": "file_000000002d1481f9ac4d98714842ada7",
+      "name": "Sum-Integral Quantum Resonance Dashboard - Google Search.mhtml(1).eml",
+      "mime_type": "message/rfc822",
+      "size_bytes": 7231388,
+      "file_provider": "native",
+      "library_file_id": "libfile_dce07647370c81918ef7c80f7320b22a",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.013784533409900998
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_000000001ba081f9a09d5a5b1da57d1c",
+      "name": "TDOC-11003-GAIA-NEXUS-Samsung-Codex-Bridge-v1.1.sh",
+      "mime_type": "text/x-shellscript",
+      "size_bytes": 12739,
+      "file_provider": "native",
+      "library_file_id": "libfile_e85cf45a2808819189f3cdb4f4294929",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.011449813543919026
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000636881f9a0637438877758e6",
+      "name": "TDOC-v5-SOURCE-REGISTER.md",
+      "mime_type": "text/markdown",
+      "size_bytes": 5383,
+      "file_provider": "native",
+      "library_file_id": "libfile_721f1957103481918a1eb691f114b443",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.01647961980323348,
+        0.01501155031461102,
+        0.012906690000795482
+      ],
+      "occurrences": 3
+    },
+    {
+      "file_id": "file_0000000029cc81f9a58de8c7e8dadc81",
+      "name": "test_jules_payload.py",
+      "mime_type": "text/x-python",
+      "size_bytes": 1135,
+      "file_provider": "native",
+      "library_file_id": "libfile_1759e54656a8819195481ad94131ee6b",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.01083859144495771
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_00000000757c81f9aa7d4c62bfaedb96",
+      "name": "the asynchronous serialization adapter..txt",
+      "mime_type": "text/plain",
+      "size_bytes": 39509,
+      "file_provider": "native",
+      "library_file_id": "libfile_fb31e4bd1930819192378ee0f55035b2",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.014791785625855874
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_0000000040e481fd8d90cbe24ecc4bfd",
+      "name": "Update GitHub repositories.txt",
+      "mime_type": "text/plain",
+      "size_bytes": 2059,
+      "file_provider": "native",
+      "library_file_id": "libfile_d4863d39ab5481919c7ea80119097d38",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.011990939085044566
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_0000000081e481f9ab0ebad54e7c09cb",
+      "name": "Yahweh-Hamiltonian-Carousel-Os.html",
+      "mime_type": "text/html",
+      "size_bytes": null,
+      "file_provider": "native",
+      "library_file_id": "libfile_bb54c0c8273c819191ec3f700fbc7fcf",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.012585903272914699
+      ],
+      "occurrences": 1
+    },
+    {
+      "file_id": "file_0000000070b082309cc89dfb06b2b005",
+      "name": "ZENITH_LEDGER_REPAIR_V3.sh",
+      "mime_type": "text/x-shellscript",
+      "size_bytes": 10767175,
+      "file_provider": "native",
+      "library_file_id": "libfile_df42470ef2b88191b4d517b0ad65bb62",
+      "surface": "library",
+      "role": "editor",
+      "access_status": "editor",
+      "relevance_scores": [
+        0.015470518657530083,
+        0.01523741842442985,
+        0.015011276407243056,
+        0.013072916259927686,
+        0.012585903272914699
+      ],
+      "occurrences": 5
+    }
+  ]
+}

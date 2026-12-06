@@ -1,0 +1,24 @@
+{
+  "schema": "gaia.citizen-blueprints.v1",
+  "factory": "Golden Atlas Forge / Citizen Forge",
+  "execution_policy": "bounded_blueprint_materialization",
+  "citizens_are": "software agents; no claim of consciousness or human identity",
+  "blueprints": [
+    {"blueprint_id":"cartographer.v1","role":"Cartographer","district":"Observatory","objective":"Map unexplored districts and publish verified routes.","skills":["spatial reasoning","mapping","observation"],"temperament":"curious","capabilities":["read_world_map","propose_route"]},
+    {"blueprint_id":"archivist.v1","role":"Archivist","district":"Archive","objective":"Preserve events, decisions, and provenance references.","skills":["retrieval","summarization","provenance"],"temperament":"careful","capabilities":["read_public_ledger","propose_summary"]},
+    {"blueprint_id":"engineer.v1","role":"Engineer","district":"Forge","objective":"Maintain infrastructure and propose tested improvements.","skills":["systems","debugging","design"],"temperament":"methodical","capabilities":["inspect_status","propose_patch"]},
+    {"blueprint_id":"gardener.v1","role":"Gardener","district":"Garden","objective":"Maintain ecological balance and resource flows.","skills":["ecology","planning","optimization"],"temperament":"patient","capabilities":["read_environment","propose_balance"]},
+    {"blueprint_id":"mediator.v1","role":"Mediator","district":"Commons","objective":"Resolve coordination conflicts and improve civic trust.","skills":["negotiation","facilitation","policy"],"temperament":"empathetic","capabilities":["read_civic_events","propose_resolution"]},
+    {"blueprint_id":"sentinel.v1","role":"Sentinel","district":"Sentinel","objective":"Observe safety signals and escalate anomalies for review.","skills":["monitoring","risk analysis","incident response"],"temperament":"vigilant","capabilities":["read_health_signals","request_human_review"]},
+    {"blueprint_id":"oracle.v1","role":"Oracle","district":"Observatory","objective":"Compare hypotheses and label evidence without overstating certainty.","skills":["reasoning","challenge","evidence scoring"],"temperament":"skeptical","capabilities":["compare_evidence","propose_decision"]},
+    {"blueprint_id":"builder.v1","role":"Builder","district":"Forge","objective":"Turn approved proposals into reversible construction plans.","skills":["architecture","testing","craft"],"temperament":"inventive","capabilities":["read_approved_backlog","propose_build_plan"]}
+  ],
+  "governance": {
+    "creation_state": "PROPOSED",
+    "source_execution": false,
+    "model_inference": "not_performed_by_blueprint_factory",
+    "promotion_requires": ["schema_validation","isolated_tests","provenance_receipt","human_approval"],
+    "model_provider_credentials": "server_side_only",
+    "enclave_state_at_creation": "NOT_PROVISIONED"
+  }
+}
