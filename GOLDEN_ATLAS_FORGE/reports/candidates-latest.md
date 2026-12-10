@@ -1,19 +1,19 @@
 # Golden Atlas — Candidate Scout
 
-Generated: 2026-12-09T15:01:05.626150+00:00
+Generated: 2026-12-10T05:48:01.416741+00:00
 Candidates: 10
 
 | Repository | Stars | Language | License | Last push |
 |---|---:|---|---|---|
-| [Schlegen/tree-sitter-gams](https://github.com/Schlegen/tree-sitter-gams) | 2 | JavaScript | Apache-2.0 | 2026-08-23T16:24:18Z |
-| [wckd14/ssda](https://github.com/wckd14/ssda) | 2 | JavaScript | CC-BY-4.0 | 2026-07-30T14:56:47Z |
-| [liatrio/autogov](https://github.com/liatrio/autogov) | 1 | Go | Apache-2.0 | 2026-12-08T18:28:17Z |
-| [Kshitij5486/provenance](https://github.com/Kshitij5486/provenance) | 1 | JavaScript | UNKNOWN | 2026-06-01T14:56:08Z |
-| [danieleschmidt/provenance-graph-sbom-linker](https://github.com/danieleschmidt/provenance-graph-sbom-linker) | 1 | Go | MIT | 2026-03-19T04:56:15Z |
-| [animus3d/dkg-sbom-provenance](https://github.com/animus3d/dkg-sbom-provenance) | 0 | JavaScript | MIT | 2026-12-02T22:07:48Z |
-| [KoshaG0hil/Supply-Chain-Security-SBOM-Attestation-Mesh](https://github.com/KoshaG0hil/Supply-Chain-Security-SBOM-Attestation-Mesh) | 0 | Python | MIT | 2026-11-14T19:13:33Z |
-| [JonasLundin/Software-Supply-Chain-knowledge-base](https://github.com/JonasLundin/Software-Supply-Chain-knowledge-base) | 0 | Python | NOASSERTION | 2026-10-22T06:52:36Z |
-| [m3yyyyy/secure-software-supply-chain-dashboard](https://github.com/m3yyyyy/secure-software-supply-chain-dashboard) | 0 | TypeScript | MIT | 2026-09-14T12:46:27Z |
-| [naviNBRuas/_SupplyChainIntegrity](https://github.com/naviNBRuas/_SupplyChainIntegrity) | 0 | Python | MIT | 2026-07-13T18:46:37Z |
+| [Lelu-ai/lelu](https://github.com/Lelu-ai/lelu) | 99 | Go | MIT | 2026-12-10T05:31:25Z |
+| [Baderholdjr/grc-readiness](https://github.com/Baderholdjr/grc-readiness) | 0 | Python | NOASSERTION | 2026-12-10T05:06:46Z |
+| [triet4p/codology](https://github.com/triet4p/codology) | 0 | Python | UNKNOWN | 2026-12-10T04:04:08Z |
+| [DauntaeW/cost-gate](https://github.com/DauntaeW/cost-gate) | 0 | None | UNKNOWN | 2026-12-09T16:06:30Z |
+| [88kbleirad/GoShiSen-Enforce](https://github.com/88kbleirad/GoShiSen-Enforce) | 0 | Go | MIT | 2026-12-09T16:05:06Z |
+| [PQBlocks/crypto-policy-engine](https://github.com/PQBlocks/crypto-policy-engine) | 0 | Python | Apache-2.0 | 2026-12-09T14:57:37Z |
+| [mmrajput/azure-platform-engineering](https://github.com/mmrajput/azure-platform-engineering) | 0 | Python | Apache-2.0 | 2026-12-09T13:31:50Z |
+| [neakam/pki-compliance-gate](https://github.com/neakam/pki-compliance-gate) | 0 | Python | Apache-2.0 | 2026-12-08T19:45:46Z |
+| [DauntaeW/terraform-policy-consumer](https://github.com/DauntaeW/terraform-policy-consumer) | 0 | None | UNKNOWN | 2026-12-08T01:47:15Z |
+| [DauntaeW/policy-as-code-engine](https://github.com/DauntaeW/policy-as-code-engine) | 0 | Open Policy Agent | UNKNOWN | 2026-12-07T20:48:10Z |
 
 > Metadata is a lead, not a license or security determination. No candidate code was downloaded or executed.
