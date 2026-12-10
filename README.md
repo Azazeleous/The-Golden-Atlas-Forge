@@ -64,3 +64,7 @@ SERIES: The Nexus of Gaia / ID: 137451921129154222|040592|433855274
 ## CRYPTIC Universal Discovery Atlas
 
 This repository now carries the additive six-domain Atlas contract for source-backed knowledge, repository, data, digital-asset, computational, and infrastructure discoveries. Duplicate observations and divergent sources remain independently addressable. See `docs/CRYPTIC_UNIVERSAL_MINING_ATLAS.md` and `atlas/cryptic-universal-mining-v1.json`.
+
+## NEXUS NCBRE Integration
+
+NEXUS NCBRE adds a Bitcoin-specific work-verification and provenance boundary. This is an additive, contract-first integration; it does not imply that a remote NCBRE service or worker is deployed. See the [NCBRE discovery and commitment contract](integrations/NCBRE_CONTRACT_V1.md).
