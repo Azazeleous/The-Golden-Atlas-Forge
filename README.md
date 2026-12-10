@@ -67,4 +67,4 @@ This repository now carries the additive six-domain Atlas contract for source-ba
 
 ## NEXUS NCBRE Integration
 
-NEXUS NCBRE adds a Bitcoin-specific work-verification and provenance boundary. This is an additive, contract-first integration; it does not imply that a remote NCBRE service or worker is deployed. See the [NCBRE discovery and commitment contract](integrations/NCBRE_CONTRACT_V1.md).
+NEXUS NCBRE adds a Bitcoin-specific work-verification and provenance boundary. This is an additive, contract-first integration; it does not imply that a remote NCBRE service or worker is deployed. See the [NCBRE discovery and commitment contract](docs/integrations/NCBRE_CONTRACT_V1.md).
