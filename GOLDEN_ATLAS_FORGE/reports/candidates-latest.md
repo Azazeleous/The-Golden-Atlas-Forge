@@ -1,29 +1,29 @@
 # Golden Atlas — Candidate Scout
 
-Generated: 2026-12-14T01:59:51.563878+00:00
+Generated: 2026-12-14T17:38:39.678675+00:00
 Candidates: 20
 
 | Repository | Stars | Language | License | Last push |
 |---|---:|---|---|---|
-| [Lelu-ai/lelu](https://github.com/Lelu-ai/lelu) | 101 | Go | MIT | 2026-12-13T19:15:24Z |
-| [mrveiss/AutoBot-AI](https://github.com/mrveiss/AutoBot-AI) | 50 | Python | Apache-2.0 | 2026-12-14T01:42:00Z |
-| [agentscm/apparitor](https://github.com/agentscm/apparitor) | 2 | Python | Apache-2.0 | 2026-12-11T23:52:55Z |
-| [Nash0984/tax-benefits-policy-system](https://github.com/Nash0984/tax-benefits-policy-system) | 1 | Python | UNKNOWN | 2026-12-13T18:33:42Z |
-| [simoouahbiGHALINOA/eco-policy-as-code-engine](https://github.com/simoouahbiGHALINOA/eco-policy-as-code-engine) | 0 | TypeScript | MIT | 2026-12-14T01:55:55Z |
-| [triet4p/codology](https://github.com/triet4p/codology) | 0 | Python | UNKNOWN | 2026-12-14T01:41:27Z |
-| [DauntaeW/cost-gate](https://github.com/DauntaeW/cost-gate) | 0 | Python | UNKNOWN | 2026-12-13T22:57:04Z |
-| [JavierPrior845/autonomous-audit-agent](https://github.com/JavierPrior845/autonomous-audit-agent) | 0 | None | Apache-2.0 | 2026-12-13T21:36:22Z |
-| [neakam/pki-compliance-gate](https://github.com/neakam/pki-compliance-gate) | 0 | Python | Apache-2.0 | 2026-12-13T20:15:06Z |
-| [mohamedhazem889/LangGraph-Multi-Model-Research-Agent](https://github.com/mohamedhazem889/LangGraph-Multi-Model-Research-Agent) | 0 | Python | UNKNOWN | 2026-12-13T19:27:06Z |
-| [jitu028/awesome-agentic-ai-governance](https://github.com/jitu028/awesome-agentic-ai-governance) | 0 | JavaScript | NOASSERTION | 2026-12-13T18:42:10Z |
-| [Vaahidra/agentic-workflow-engine](https://github.com/Vaahidra/agentic-workflow-engine) | 0 | Python | MIT | 2026-12-13T17:54:09Z |
-| [88kbleirad/GoShiSen-Enforce](https://github.com/88kbleirad/GoShiSen-Enforce) | 0 | Go | MIT | 2026-12-13T17:27:12Z |
-| [datalium/strata-demos-dotnet](https://github.com/datalium/strata-demos-dotnet) | 0 | None | Apache-2.0 | 2026-12-10T19:46:05Z |
-| [datalium/strata-demos-rust](https://github.com/datalium/strata-demos-rust) | 0 | None | Apache-2.0 | 2026-12-10T19:05:11Z |
-| [cyber-Willz/Olmec](https://github.com/cyber-Willz/Olmec) | 0 | Rust | AGPL-3.0 | 2026-12-09T20:59:18Z |
-| [d-lab-5/maker-5-cloud](https://github.com/d-lab-5/maker-5-cloud) | 0 | TypeScript | AGPL-3.0 | 2026-12-08T18:32:38Z |
-| [aalsiuser/langraph_ruby](https://github.com/aalsiuser/langraph_ruby) | 0 | Ruby | MIT | 2026-12-06T20:05:02Z |
-| [sahil-me/agentic-pitch-generator](https://github.com/sahil-me/agentic-pitch-generator) | 0 | Python | Apache-2.0 | 2026-12-06T19:46:53Z |
-| [HimanshuMeena2416/agent-orchestrator](https://github.com/HimanshuMeena2416/agent-orchestrator) | 0 | Python | MIT | 2026-12-05T03:08:09Z |
+| [Clare-Nie/Memory-for-Continual-and-Experiential-Intelligence](https://github.com/Clare-Nie/Memory-for-Continual-and-Experiential-Intelligence) | 73 | None | UNKNOWN | 2026-12-13T02:14:15Z |
+| [PerryLink/dsh-library](https://github.com/PerryLink/dsh-library) | 35 | TypeScript | Apache-2.0 | 2026-12-14T13:53:55Z |
+| [alirezasafaei-dev/auditsystems](https://github.com/alirezasafaei-dev/auditsystems) | 5 | TypeScript | MIT | 2026-12-13T19:21:20Z |
+| [avinashchby/phone-farm](https://github.com/avinashchby/phone-farm) | 3 | Python | MIT | 2026-12-13T16:15:20Z |
+| [Lumi-node/infinite-context](https://github.com/Lumi-node/infinite-context) | 3 | Rust | MIT | 2026-12-11T23:26:06Z |
+| [Lumi-node/HAT](https://github.com/Lumi-node/HAT) | 3 | Makefile | MIT | 2026-12-11T23:26:04Z |
+| [bythewayz66-glitch/mem20](https://github.com/bythewayz66-glitch/mem20) | 2 | Python | Apache-2.0 | 2026-12-14T16:51:59Z |
+| [VertaaUX/agent-skills](https://github.com/VertaaUX/agent-skills) | 2 | Python | MIT | 2026-12-14T11:38:10Z |
+| [Sauomore/dsh-hsh64](https://github.com/Sauomore/dsh-hsh64) | 2 | JavaScript | MIT | 2026-12-14T06:59:02Z |
+| [gmzybzc/dsh-kb-lite](https://github.com/gmzybzc/dsh-kb-lite) | 1 | Python | MIT | 2026-12-12T19:28:15Z |
+| [gmzybzc/dsh-memory-archiver](https://github.com/gmzybzc/dsh-memory-archiver) | 1 | JavaScript | MIT | 2026-12-12T19:07:17Z |
+| [DForant/DFD-WCAG-ADA-audit-framework](https://github.com/DForant/DFD-WCAG-ADA-audit-framework) | 0 | JavaScript | UNKNOWN | 2026-12-14T16:06:08Z |
+| [andrijaweb/squint-app](https://github.com/andrijaweb/squint-app) | 0 | TypeScript | UNKNOWN | 2026-12-14T14:09:27Z |
+| [mambalabsdev/mcp-wcag-accessibility-audit](https://github.com/mambalabsdev/mcp-wcag-accessibility-audit) | 0 | TypeScript | MIT | 2026-12-14T10:37:50Z |
+| [Ryckycarrizo/pi-memory-retrieval](https://github.com/Ryckycarrizo/pi-memory-retrieval) | 0 | HTML | UNKNOWN | 2026-12-14T09:19:07Z |
+| [Hardonian/FlexibleAccessible](https://github.com/Hardonian/FlexibleAccessible) | 0 | TypeScript | Apache-2.0 | 2026-12-13T01:46:23Z |
+| [Escondido-Union-School-District/doj-webrule-audit](https://github.com/Escondido-Union-School-District/doj-webrule-audit) | 0 | TypeScript | UNKNOWN | 2026-12-12T11:01:10Z |
+| [ixu2486/mobius_phase_retrieval](https://github.com/ixu2486/mobius_phase_retrieval) | 0 | Python | NOASSERTION | 2026-12-11T23:58:45Z |
+| [PoorvaAdhikary09/A11yProbe](https://github.com/PoorvaAdhikary09/A11yProbe) | 0 | None | UNKNOWN | 2026-12-11T18:42:00Z |
+| [ingelectronicadj/voiceover-a11y-auditor](https://github.com/ingelectronicadj/voiceover-a11y-auditor) | 0 | Python | UNKNOWN | 2026-12-11T17:01:00Z |
 
 > Metadata is a lead, not a license or security determination. No candidate code was downloaded or executed.
