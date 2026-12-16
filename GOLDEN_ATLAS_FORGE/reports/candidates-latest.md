@@ -1,28 +1,29 @@
 # Golden Atlas — Candidate Scout
 
-Generated: 2026-12-16T07:01:36.226645+00:00
-Candidates: 19
+Generated: 2026-12-16T18:04:41.202037+00:00
+Candidates: 20
 
 | Repository | Stars | Language | License | Last push |
 |---|---:|---|---|---|
-| [conductor-oss/conductor](https://github.com/conductor-oss/conductor) | 32588 | Java | Apache-2.0 | 2026-12-16T05:34:41Z |
-| [mojtaba-arvin/video-service](https://github.com/mojtaba-arvin/video-service) | 41 | Python | MIT | 2026-12-16T06:31:21Z |
-| [Aias00/agent-task-orchestrator](https://github.com/Aias00/agent-task-orchestrator) | 30 | Go | MIT | 2026-12-16T02:46:55Z |
-| [durable-workflow/server](https://github.com/durable-workflow/server) | 12 | Rust | MIT | 2026-12-16T07:01:33Z |
-| [flux-systems-dev/flux](https://github.com/flux-systems-dev/flux) | 8 | Rust | NOASSERTION | 2026-12-16T05:48:16Z |
-| [tamtree-ai/tamtree](https://github.com/tamtree-ai/tamtree) | 2 | Python | NOASSERTION | 2026-12-16T06:44:35Z |
-| [Masterplanner25/aindy-runtime](https://github.com/Masterplanner25/aindy-runtime) | 2 | Python | MIT | 2026-12-16T05:35:01Z |
-| [wckd14/ssda](https://github.com/wckd14/ssda) | 2 | JavaScript | CC-BY-4.0 | 2026-07-30T14:56:47Z |
-| [liatrio/autogov](https://github.com/liatrio/autogov) | 1 | Go | Apache-2.0 | 2026-12-16T05:39:38Z |
-| [Kshitij5486/provenance](https://github.com/Kshitij5486/provenance) | 1 | JavaScript | UNKNOWN | 2026-06-01T14:56:08Z |
-| [danieleschmidt/provenance-graph-sbom-linker](https://github.com/danieleschmidt/provenance-graph-sbom-linker) | 1 | Go | MIT | 2026-03-19T04:56:15Z |
-| [nodesmesta/BbWorkflow](https://github.com/nodesmesta/BbWorkflow) | 0 | Rust | MIT | 2026-12-16T06:42:05Z |
-| [faustbrian/go-workflow](https://github.com/faustbrian/go-workflow) | 0 | Go | MIT | 2026-12-16T05:48:11Z |
-| [Twheeler1442/atlas](https://github.com/Twheeler1442/atlas) | 0 | Python | UNKNOWN | 2026-12-16T04:40:45Z |
-| [animus3d/dkg-sbom-provenance](https://github.com/animus3d/dkg-sbom-provenance) | 0 | JavaScript | MIT | 2026-12-02T22:07:48Z |
-| [KoshaG0hil/Supply-Chain-Security-SBOM-Attestation-Mesh](https://github.com/KoshaG0hil/Supply-Chain-Security-SBOM-Attestation-Mesh) | 0 | Python | MIT | 2026-11-14T19:13:33Z |
-| [JonasLundin/Software-Supply-Chain-knowledge-base](https://github.com/JonasLundin/Software-Supply-Chain-knowledge-base) | 0 | Python | NOASSERTION | 2026-10-22T06:52:36Z |
-| [m3yyyyy/secure-software-supply-chain-dashboard](https://github.com/m3yyyyy/secure-software-supply-chain-dashboard) | 0 | TypeScript | MIT | 2026-09-14T12:46:27Z |
-| [naviNBRuas/_SupplyChainIntegrity](https://github.com/naviNBRuas/_SupplyChainIntegrity) | 0 | Python | MIT | 2026-07-13T18:46:37Z |
+| [Lelu-ai/lelu](https://github.com/Lelu-ai/lelu) | 102 | Go | MIT | 2026-12-16T08:35:25Z |
+| [PerryLink/dsh-library](https://github.com/PerryLink/dsh-library) | 35 | TypeScript | Apache-2.0 | 2026-12-15T00:10:46Z |
+| [Lumi-node/infinite-context](https://github.com/Lumi-node/infinite-context) | 3 | Rust | MIT | 2026-12-14T19:40:52Z |
+| [Lumi-node/HAT](https://github.com/Lumi-node/HAT) | 3 | Rust | MIT | 2026-12-14T19:32:46Z |
+| [bythewayz66-glitch/mem20](https://github.com/bythewayz66-glitch/mem20) | 2 | Python | Apache-2.0 | 2026-12-16T17:25:15Z |
+| [gqy20/cc_plugins](https://github.com/gqy20/cc_plugins) | 2 | Python | MIT | 2026-12-15T05:59:30Z |
+| [Sauomore/dsh-hsh64](https://github.com/Sauomore/dsh-hsh64) | 2 | JavaScript | MIT | 2026-12-14T06:59:02Z |
+| [sandip-pathe/anaya](https://github.com/sandip-pathe/anaya) | 1 | Python | AGPL-3.0 | 2026-12-15T11:34:32Z |
+| [jpeckenpaugh/grail-livive-net](https://github.com/jpeckenpaugh/grail-livive-net) | 1 | Python | MIT | 2026-12-15T10:59:03Z |
+| [triet4p/codology](https://github.com/triet4p/codology) | 1 | Python | MIT | 2026-12-15T05:52:39Z |
+| [repoid/code-memory](https://github.com/repoid/code-memory) | 0 | Python | UNKNOWN | 2026-12-16T17:59:28Z |
+| [Ryckycarrizo/pi-memory-retrieval](https://github.com/Ryckycarrizo/pi-memory-retrieval) | 0 | HTML | UNKNOWN | 2026-12-16T15:02:40Z |
+| [jitu028/awesome-agentic-ai-governance](https://github.com/jitu028/awesome-agentic-ai-governance) | 0 | JavaScript | NOASSERTION | 2026-12-16T14:59:11Z |
+| [mmrajput/azure-platform-engineering](https://github.com/mmrajput/azure-platform-engineering) | 0 | Python | Apache-2.0 | 2026-12-16T14:49:42Z |
+| [simoouahbiGHALINOA/eco-policy-as-code-engine](https://github.com/simoouahbiGHALINOA/eco-policy-as-code-engine) | 0 | TypeScript | MIT | 2026-12-16T00:03:54Z |
+| [DauntaeW/cost-gate](https://github.com/DauntaeW/cost-gate) | 0 | Python | UNKNOWN | 2026-12-15T15:17:44Z |
+| [88kbleirad/GoShiSen-Enforce](https://github.com/88kbleirad/GoShiSen-Enforce) | 0 | Go | MIT | 2026-12-15T05:33:16Z |
+| [daanialmirza5/niyam](https://github.com/daanialmirza5/niyam) | 0 | JavaScript | MIT | 2026-12-15T00:58:40Z |
+| [rana8aaskar/VoiceMemory](https://github.com/rana8aaskar/VoiceMemory) | 0 | Python | UNKNOWN | 2026-12-14T21:22:37Z |
+| [SteveVitali/SonOfSteve](https://github.com/SteveVitali/SonOfSteve) | 0 | TypeScript | MIT | 2026-12-14T19:23:37Z |
 
 > Metadata is a lead, not a license or security determination. No candidate code was downloaded or executed.
