@@ -1,20 +1,20 @@
 # Golden Atlas — Candidate Scout
 
-Generated: 2026-12-17T00:17:16.843262+00:00
+Generated: 2026-12-17T06:12:36.590119+00:00
 Candidates: 11
 
 | Repository | Stars | Language | License | Last push |
 |---|---:|---|---|---|
-| [alirezasafaei-dev/auditsystems](https://github.com/alirezasafaei-dev/auditsystems) | 5 | TypeScript | MIT | 2026-12-16T15:32:44Z |
-| [avinashchby/phone-farm](https://github.com/avinashchby/phone-farm) | 3 | Python | MIT | 2026-12-13T16:15:20Z |
-| [VertaaUX/agent-skills](https://github.com/VertaaUX/agent-skills) | 2 | Python | MIT | 2026-12-14T22:14:15Z |
+| [mrveiss/AutoBot-AI](https://github.com/mrveiss/AutoBot-AI) | 50 | Python | Apache-2.0 | 2026-12-17T03:54:49Z |
 | [Schlegen/tree-sitter-gams](https://github.com/Schlegen/tree-sitter-gams) | 2 | JavaScript | Apache-2.0 | 2026-08-23T16:24:18Z |
-| [DForant/DFD-WCAG-ADA-audit-framework](https://github.com/DForant/DFD-WCAG-ADA-audit-framework) | 0 | JavaScript | UNKNOWN | 2026-12-16T23:52:49Z |
-| [Escondido-Union-School-District/doj-webrule-audit](https://github.com/Escondido-Union-School-District/doj-webrule-audit) | 0 | TypeScript | UNKNOWN | 2026-12-16T11:14:32Z |
-| [RoshanKhatiwada/WebAudit](https://github.com/RoshanKhatiwada/WebAudit) | 0 | Python | UNKNOWN | 2026-12-15T23:09:17Z |
-| [Ali-Zakaria-gh/Hassawi-Bulbul-Food-Delivery](https://github.com/Ali-Zakaria-gh/Hassawi-Bulbul-Food-Delivery) | 0 | Python | UNKNOWN | 2026-12-14T18:47:05Z |
-| [natthasath/nida-seo-lighthouse](https://github.com/natthasath/nida-seo-lighthouse) | 0 | HTML | MIT | 2026-12-14T16:48:51Z |
-| [andrijaweb/squint-app](https://github.com/andrijaweb/squint-app) | 0 | TypeScript | UNKNOWN | 2026-12-14T14:09:27Z |
-| [mambalabsdev/mcp-wcag-accessibility-audit](https://github.com/mambalabsdev/mcp-wcag-accessibility-audit) | 0 | TypeScript | MIT | 2026-12-14T10:37:50Z |
+| [mohamedhazem889/LangGraph-Multi-Model-Research-Agent](https://github.com/mohamedhazem889/LangGraph-Multi-Model-Research-Agent) | 0 | Python | UNKNOWN | 2026-12-13T19:27:06Z |
+| [Vaahidra/agentic-workflow-engine](https://github.com/Vaahidra/agentic-workflow-engine) | 0 | Python | MIT | 2026-12-13T17:54:09Z |
+| [datalium/strata-demos-dotnet](https://github.com/datalium/strata-demos-dotnet) | 0 | None | Apache-2.0 | 2026-12-10T19:46:05Z |
+| [datalium/strata-demos-rust](https://github.com/datalium/strata-demos-rust) | 0 | None | Apache-2.0 | 2026-12-10T19:05:11Z |
+| [cyber-Willz/Olmec](https://github.com/cyber-Willz/Olmec) | 0 | Rust | AGPL-3.0 | 2026-12-09T20:59:18Z |
+| [d-lab-5/maker-5-cloud](https://github.com/d-lab-5/maker-5-cloud) | 0 | TypeScript | AGPL-3.0 | 2026-12-08T18:32:38Z |
+| [aalsiuser/langraph_ruby](https://github.com/aalsiuser/langraph_ruby) | 0 | Ruby | MIT | 2026-12-06T20:05:02Z |
+| [sahil-me/agentic-pitch-generator](https://github.com/sahil-me/agentic-pitch-generator) | 0 | Python | Apache-2.0 | 2026-12-06T19:46:53Z |
+| [HimanshuMeena2416/agent-orchestrator](https://github.com/HimanshuMeena2416/agent-orchestrator) | 0 | Python | MIT | 2026-12-05T03:08:09Z |
 
 > Metadata is a lead, not a license or security determination. No candidate code was downloaded or executed.
