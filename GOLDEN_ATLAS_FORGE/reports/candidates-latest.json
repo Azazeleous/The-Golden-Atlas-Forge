@@ -1,9 +1,9 @@
 {
   "schema": "golden-atlas-candidates/v1",
-  "generated_at": "2026-12-19T06:25:57.812450+00:00",
+  "generated_at": "2026-12-19T13:21:39.582779+00:00",
   "categories": [
-    "tree-sitter parser incremental language grammar",
-    "accessibility automated audit"
+    "accessibility automated audit",
+    "tree-sitter parser incremental language grammar"
   ],
   "candidate_count": 11,
   "errors": [],
@@ -17,7 +17,7 @@
       "license_spdx": "NOASSERTION",
       "license_url": null,
       "archived": false,
-      "pushed_at": "2026-12-19T01:49:35Z",
+      "pushed_at": "2026-12-19T10:21:09Z",
       "default_branch": "main",
       "topics": [
         "accessibility",
@@ -29,7 +29,7 @@
         "wcag",
         "wcag22"
       ],
-      "retrieved_at": "2026-12-19T06:25:57.812450+00:00",
+      "retrieved_at": "2026-12-19T13:21:39.582779+00:00",
       "query_category": "accessibility automated audit",
       "source_commit": null,
       "note": "Metadata only; pin a commit and verify full license before adoption."
@@ -43,7 +43,7 @@
       "license_spdx": "MIT",
       "license_url": "https://api.github.com/licenses/mit",
       "archived": false,
-      "pushed_at": "2026-12-18T10:42:45Z",
+      "pushed_at": "2026-12-19T10:14:11Z",
       "default_branch": "main",
       "topics": [
         "accessibility",
@@ -59,7 +59,7 @@
         "typescript",
         "web-vitals"
       ],
-      "retrieved_at": "2026-12-19T06:25:57.812450+00:00",
+      "retrieved_at": "2026-12-19T13:21:39.582779+00:00",
       "query_category": "accessibility automated audit",
       "source_commit": null,
       "note": "Metadata only; pin a commit and verify full license before adoption."
@@ -87,7 +87,7 @@
         "mcp",
         "ux"
       ],
-      "retrieved_at": "2026-12-19T06:25:57.812450+00:00",
+      "retrieved_at": "2026-12-19T13:21:39.582779+00:00",
       "query_category": "accessibility automated audit",
       "source_commit": null,
       "note": "Metadata only; pin a commit and verify full license before adoption."
@@ -104,7 +104,7 @@
       "pushed_at": "2026-08-23T16:24:18Z",
       "default_branch": "main",
       "topics": [],
-      "retrieved_at": "2026-12-19T06:25:57.812450+00:00",
+      "retrieved_at": "2026-12-19T13:21:39.582779+00:00",
       "query_category": "tree-sitter parser incremental language grammar",
       "source_commit": null,
       "note": "Metadata only; pin a commit and verify full license before adoption."
@@ -132,7 +132,7 @@
         "wcag",
         "wcag22"
       ],
-      "retrieved_at": "2026-12-19T06:25:57.812450+00:00",
+      "retrieved_at": "2026-12-19T13:21:39.582779+00:00",
       "query_category": "accessibility automated audit",
       "source_commit": null,
       "note": "Metadata only; pin a commit and verify full license before adoption."
@@ -146,10 +146,10 @@
       "license_spdx": null,
       "license_url": null,
       "archived": false,
-      "pushed_at": "2026-12-18T11:11:05Z",
+      "pushed_at": "2026-12-19T10:00:06Z",
       "default_branch": "main",
       "topics": [],
-      "retrieved_at": "2026-12-19T06:25:57.812450+00:00",
+      "retrieved_at": "2026-12-19T13:21:39.582779+00:00",
       "query_category": "accessibility automated audit",
       "source_commit": null,
       "note": "Metadata only; pin a commit and verify full license before adoption."
@@ -182,7 +182,7 @@
         "gdpr-cookie",
         "guthub-actions"
       ],
-      "retrieved_at": "2026-12-19T06:25:57.812450+00:00",
+      "retrieved_at": "2026-12-19T13:21:39.582779+00:00",
       "query_category": "accessibility automated audit",
       "source_commit": null,
       "note": "Metadata only; pin a commit and verify full license before adoption."
@@ -206,7 +206,7 @@
         "universal-skills",
         "vbc-testing-debugging"
       ],
-      "retrieved_at": "2026-12-19T06:25:57.812450+00:00",
+      "retrieved_at": "2026-12-19T13:21:39.582779+00:00",
       "query_category": "accessibility automated audit",
       "source_commit": null,
       "note": "Metadata only; pin a commit and verify full license before adoption."
@@ -223,7 +223,7 @@
       "pushed_at": "2026-12-17T17:33:27Z",
       "default_branch": "master",
       "topics": [],
-      "retrieved_at": "2026-12-19T06:25:57.812450+00:00",
+      "retrieved_at": "2026-12-19T13:21:39.582779+00:00",
       "query_category": "accessibility automated audit",
       "source_commit": null,
       "note": "Metadata only; pin a commit and verify full license before adoption."
@@ -242,7 +242,7 @@
       "topics": [
         "wordpress-plugin"
       ],
-      "retrieved_at": "2026-12-19T06:25:57.812450+00:00",
+      "retrieved_at": "2026-12-19T13:21:39.582779+00:00",
       "query_category": "accessibility automated audit",
       "source_commit": null,
       "note": "Metadata only; pin a commit and verify full license before adoption."
@@ -259,7 +259,7 @@
       "pushed_at": "2026-12-15T23:09:17Z",
       "default_branch": "main",
       "topics": [],
-      "retrieved_at": "2026-12-19T06:25:57.812450+00:00",
+      "retrieved_at": "2026-12-19T13:21:39.582779+00:00",
       "query_category": "accessibility automated audit",
       "source_commit": null,
       "note": "Metadata only; pin a commit and verify full license before adoption."
