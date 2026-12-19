@@ -1,19 +1,20 @@
 # Golden Atlas — Candidate Scout
 
-Generated: 2026-12-19T00:41:04.930015+00:00
-Candidates: 10
+Generated: 2026-12-19T06:25:57.812450+00:00
+Candidates: 11
 
 | Repository | Stars | Language | License | Last push |
 |---|---:|---|---|---|
-| [mrveiss/AutoBot-AI](https://github.com/mrveiss/AutoBot-AI) | 50 | Python | Apache-2.0 | 2026-12-19T00:36:56Z |
-| [datalium/strata-demos-rust](https://github.com/datalium/strata-demos-rust) | 0 | None | Apache-2.0 | 2026-12-18T18:51:30Z |
-| [mohamedhazem889/LangGraph-Multi-Model-Research-Agent](https://github.com/mohamedhazem889/LangGraph-Multi-Model-Research-Agent) | 0 | Python | UNKNOWN | 2026-12-13T19:27:06Z |
-| [Vaahidra/agentic-workflow-engine](https://github.com/Vaahidra/agentic-workflow-engine) | 0 | Python | MIT | 2026-12-13T17:54:09Z |
-| [datalium/strata-demos-dotnet](https://github.com/datalium/strata-demos-dotnet) | 0 | None | Apache-2.0 | 2026-12-10T19:46:05Z |
-| [cyber-Willz/Olmec](https://github.com/cyber-Willz/Olmec) | 0 | Rust | AGPL-3.0 | 2026-12-09T20:59:18Z |
-| [d-lab-5/maker-5-cloud](https://github.com/d-lab-5/maker-5-cloud) | 0 | TypeScript | AGPL-3.0 | 2026-12-08T18:32:38Z |
-| [aalsiuser/langraph_ruby](https://github.com/aalsiuser/langraph_ruby) | 0 | Ruby | MIT | 2026-12-06T20:05:02Z |
-| [sahil-me/agentic-pitch-generator](https://github.com/sahil-me/agentic-pitch-generator) | 0 | Python | Apache-2.0 | 2026-12-06T19:46:53Z |
-| [HimanshuMeena2416/agent-orchestrator](https://github.com/HimanshuMeena2416/agent-orchestrator) | 0 | Python | MIT | 2026-12-05T03:08:09Z |
+| [A11y-Pulse/audits](https://github.com/A11y-Pulse/audits) | 22 | TypeScript | NOASSERTION | 2026-12-19T01:49:35Z |
+| [alirezasafaei-dev/auditsystems](https://github.com/alirezasafaei-dev/auditsystems) | 5 | TypeScript | MIT | 2026-12-18T10:42:45Z |
+| [VertaaUX/agent-skills](https://github.com/VertaaUX/agent-skills) | 2 | Python | MIT | 2026-12-14T22:14:15Z |
+| [Schlegen/tree-sitter-gams](https://github.com/Schlegen/tree-sitter-gams) | 2 | JavaScript | Apache-2.0 | 2026-08-23T16:24:18Z |
+| [VincentJerico/accessibility-testing](https://github.com/VincentJerico/accessibility-testing) | 1 | TypeScript | MIT | 2026-12-17T03:23:18Z |
+| [Escondido-Union-School-District/doj-webrule-audit](https://github.com/Escondido-Union-School-District/doj-webrule-audit) | 0 | TypeScript | UNKNOWN | 2026-12-18T11:11:05Z |
+| [bhanu403/darklens-actions](https://github.com/bhanu403/darklens-actions) | 0 | JavaScript | MIT | 2026-12-18T04:57:26Z |
+| [vbc-official/tst-accessibility-automated-axe](https://github.com/vbc-official/tst-accessibility-automated-axe) | 0 | Python | MIT | 2026-12-18T02:06:52Z |
+| [DForant/DFD-WCAG-audit-framework](https://github.com/DForant/DFD-WCAG-audit-framework) | 0 | JavaScript | UNKNOWN | 2026-12-17T17:33:27Z |
+| [WPPlugins/euronorms-accessibility-checker](https://github.com/WPPlugins/euronorms-accessibility-checker) | 0 | PHP | GPL-2.0 | 2026-12-17T05:57:08Z |
+| [RoshanKhatiwada/WebAudit](https://github.com/RoshanKhatiwada/WebAudit) | 0 | Python | UNKNOWN | 2026-12-15T23:09:17Z |
 
 > Metadata is a lead, not a license or security determination. No candidate code was downloaded or executed.
