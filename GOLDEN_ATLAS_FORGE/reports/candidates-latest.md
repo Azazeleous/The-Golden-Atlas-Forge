@@ -1,19 +1,19 @@
 # Golden Atlas — Candidate Scout
 
-Generated: 2026-12-20T22:31:47.756186+00:00
+Generated: 2026-12-21T02:17:44.016076+00:00
 Candidates: 10
 
 | Repository | Stars | Language | License | Last push |
 |---|---:|---|---|---|
-| [A11y-Pulse/audits](https://github.com/A11y-Pulse/audits) | 22 | TypeScript | NOASSERTION | 2026-12-19T10:21:09Z |
-| [alirezasafaei-dev/auditsystems](https://github.com/alirezasafaei-dev/auditsystems) | 5 | TypeScript | MIT | 2026-12-20T10:18:24Z |
-| [VertaaUX/agent-skills](https://github.com/VertaaUX/agent-skills) | 2 | Python | MIT | 2026-12-14T22:14:15Z |
-| [VincentJerico/accessibility-testing](https://github.com/VincentJerico/accessibility-testing) | 1 | TypeScript | MIT | 2026-12-17T03:23:18Z |
-| [anapeixotooficial/a11y-audit-cli](https://github.com/anapeixotooficial/a11y-audit-cli) | 0 | TypeScript | NOASSERTION | 2026-12-19T21:40:54Z |
-| [Escondido-Union-School-District/doj-webrule-audit](https://github.com/Escondido-Union-School-District/doj-webrule-audit) | 0 | TypeScript | UNKNOWN | 2026-12-19T10:00:06Z |
-| [bhanu403/darklens-actions](https://github.com/bhanu403/darklens-actions) | 0 | JavaScript | MIT | 2026-12-18T04:57:26Z |
-| [vbc-official/tst-accessibility-automated-axe](https://github.com/vbc-official/tst-accessibility-automated-axe) | 0 | Python | MIT | 2026-12-18T02:06:52Z |
-| [WPPlugins/euronorms-accessibility-checker](https://github.com/WPPlugins/euronorms-accessibility-checker) | 0 | PHP | GPL-2.0 | 2026-12-17T05:57:08Z |
-| [RoshanKhatiwada/WebAudit](https://github.com/RoshanKhatiwada/WebAudit) | 0 | Python | UNKNOWN | 2026-12-15T23:09:17Z |
+| [PerryLink/dsh-library](https://github.com/PerryLink/dsh-library) | 35 | TypeScript | Apache-2.0 | 2026-12-21T01:52:32Z |
+| [farhankhwaja/codesherpa](https://github.com/farhankhwaja/codesherpa) | 5 | Python | Apache-2.0 | 2026-12-20T11:55:44Z |
+| [Lumi-node/infinite-context](https://github.com/Lumi-node/infinite-context) | 3 | Rust | MIT | 2026-12-16T21:42:10Z |
+| [bythewayz66-glitch/mem20](https://github.com/bythewayz66-glitch/mem20) | 2 | Python | Apache-2.0 | 2026-12-21T02:14:50Z |
+| [Rishi3154/AI-Knowledge-Orchestrator](https://github.com/Rishi3154/AI-Knowledge-Orchestrator) | 1 | Python | UNKNOWN | 2026-12-20T17:26:28Z |
+| [crzyc0d3r/retrieval-tax-benchmark](https://github.com/crzyc0d3r/retrieval-tax-benchmark) | 1 | Python | MIT | 2026-12-18T09:35:04Z |
+| [Ryckycarrizo/pi-memory-retrieval](https://github.com/Ryckycarrizo/pi-memory-retrieval) | 0 | HTML | UNKNOWN | 2026-12-21T00:09:39Z |
+| [hamzavaid/Lattice](https://github.com/hamzavaid/Lattice) | 0 | Rust | Apache-2.0 | 2026-12-20T22:08:05Z |
+| [repoid/code-memory](https://github.com/repoid/code-memory) | 0 | Python | UNKNOWN | 2026-12-20T17:35:07Z |
+| [rana8aaskar/VoiceMemory](https://github.com/rana8aaskar/VoiceMemory) | 0 | Python | UNKNOWN | 2026-12-17T23:18:24Z |
 
 > Metadata is a lead, not a license or security determination. No candidate code was downloaded or executed.
