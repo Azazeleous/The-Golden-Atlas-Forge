@@ -1,21 +1,12 @@
 # Golden Atlas — Candidate Scout
 
-Generated: 2026-12-22T02:43:53.838352+00:00
-Candidates: 20
+Generated: 2026-12-22T10:26:20.574481+00:00
+Candidates: 11
 
 | Repository | Stars | Language | License | Last push |
 |---|---:|---|---|---|
-| [mrveiss/AutoBot-AI](https://github.com/mrveiss/AutoBot-AI) | 50 | Python | Apache-2.0 | 2026-12-22T02:24:25Z |
-| [PerryLink/dsh-library](https://github.com/PerryLink/dsh-library) | 35 | JavaScript | Apache-2.0 | 2026-12-21T11:53:57Z |
-| [shravan606756/ASTra](https://github.com/shravan606756/ASTra) | 14 | Java | Apache-2.0 | 2026-12-21T08:50:20Z |
-| [BochengYin/ai-wiki-toolkit](https://github.com/BochengYin/ai-wiki-toolkit) | 6 | Python | MIT | 2026-12-22T00:37:27Z |
-| [farhankhwaja/codesherpa](https://github.com/farhankhwaja/codesherpa) | 5 | Python | Apache-2.0 | 2026-12-20T11:55:44Z |
-| [bythewayz66-glitch/mem20](https://github.com/bythewayz66-glitch/mem20) | 2 | Python | Apache-2.0 | 2026-12-22T02:22:44Z |
-| [Rishi3154/AI-Knowledge-Orchestrator](https://github.com/Rishi3154/AI-Knowledge-Orchestrator) | 1 | Python | UNKNOWN | 2026-12-20T17:26:28Z |
-| [hamzavaid/Lattice](https://github.com/hamzavaid/Lattice) | 0 | Rust | Apache-2.0 | 2026-12-22T00:55:08Z |
-| [Ryckycarrizo/pi-memory-retrieval](https://github.com/Ryckycarrizo/pi-memory-retrieval) | 0 | HTML | UNKNOWN | 2026-12-21T23:26:26Z |
-| [SteveVitali/SonOfSteve](https://github.com/SteveVitali/SonOfSteve) | 0 | TypeScript | MIT | 2026-12-21T19:24:58Z |
-| [repoid/code-memory](https://github.com/repoid/code-memory) | 0 | Python | UNKNOWN | 2026-12-21T18:35:46Z |
+| [mrveiss/AutoBot-AI](https://github.com/mrveiss/AutoBot-AI) | 50 | Python | Apache-2.0 | 2026-12-22T09:50:31Z |
+| [Schlegen/tree-sitter-gams](https://github.com/Schlegen/tree-sitter-gams) | 2 | JavaScript | Apache-2.0 | 2026-08-23T16:24:18Z |
 | [piotr9912/enterprise-ai-operating-system](https://github.com/piotr9912/enterprise-ai-operating-system) | 0 | Python | UNKNOWN | 2026-12-20T14:45:45Z |
 | [datalium/strata-demos-rust](https://github.com/datalium/strata-demos-rust) | 0 | None | Apache-2.0 | 2026-12-18T18:51:30Z |
 | [mohamedhazem889/LangGraph-Multi-Model-Research-Agent](https://github.com/mohamedhazem889/LangGraph-Multi-Model-Research-Agent) | 0 | Python | UNKNOWN | 2026-12-13T19:27:06Z |
