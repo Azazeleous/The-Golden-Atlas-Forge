@@ -1,20 +1,20 @@
 # Golden Atlas — Candidate Scout
 
-Generated: 2026-12-22T10:26:20.574481+00:00
+Generated: 2026-12-22T18:00:23.756139+00:00
 Candidates: 11
 
 | Repository | Stars | Language | License | Last push |
 |---|---:|---|---|---|
-| [mrveiss/AutoBot-AI](https://github.com/mrveiss/AutoBot-AI) | 50 | Python | Apache-2.0 | 2026-12-22T09:50:31Z |
+| [conductor-oss/conductor](https://github.com/conductor-oss/conductor) | 32605 | Java | Apache-2.0 | 2026-12-22T16:42:35Z |
+| [sayiir/sayiir](https://github.com/sayiir/sayiir) | 84 | Rust | MIT | 2026-12-22T15:46:07Z |
+| [AixleHQ/flow](https://github.com/AixleHQ/flow) | 51 | Ruby | Apache-2.0 | 2026-12-22T17:50:12Z |
+| [mojtaba-arvin/video-service](https://github.com/mojtaba-arvin/video-service) | 41 | Python | MIT | 2026-12-22T15:29:11Z |
+| [durable-workflow/server](https://github.com/durable-workflow/server) | 12 | Rust | MIT | 2026-12-22T17:33:23Z |
+| [hadielmougy/wiggle](https://github.com/hadielmougy/wiggle) | 10 | Java | NOASSERTION | 2026-12-22T16:35:05Z |
+| [orcher-io/orcher](https://github.com/orcher-io/orcher) | 9 | Rust | Apache-2.0 | 2026-12-22T17:05:29Z |
+| [saratihq/sarati](https://github.com/saratihq/sarati) | 4 | TypeScript | NOASSERTION | 2026-12-22T17:39:05Z |
 | [Schlegen/tree-sitter-gams](https://github.com/Schlegen/tree-sitter-gams) | 2 | JavaScript | Apache-2.0 | 2026-08-23T16:24:18Z |
-| [piotr9912/enterprise-ai-operating-system](https://github.com/piotr9912/enterprise-ai-operating-system) | 0 | Python | UNKNOWN | 2026-12-20T14:45:45Z |
-| [datalium/strata-demos-rust](https://github.com/datalium/strata-demos-rust) | 0 | None | Apache-2.0 | 2026-12-18T18:51:30Z |
-| [mohamedhazem889/LangGraph-Multi-Model-Research-Agent](https://github.com/mohamedhazem889/LangGraph-Multi-Model-Research-Agent) | 0 | Python | UNKNOWN | 2026-12-13T19:27:06Z |
-| [Vaahidra/agentic-workflow-engine](https://github.com/Vaahidra/agentic-workflow-engine) | 0 | Python | MIT | 2026-12-13T17:54:09Z |
-| [datalium/strata-demos-dotnet](https://github.com/datalium/strata-demos-dotnet) | 0 | None | Apache-2.0 | 2026-12-10T19:46:05Z |
-| [cyber-Willz/Olmec](https://github.com/cyber-Willz/Olmec) | 0 | Rust | AGPL-3.0 | 2026-12-09T20:59:18Z |
-| [aalsiuser/langraph_ruby](https://github.com/aalsiuser/langraph_ruby) | 0 | Ruby | MIT | 2026-12-06T20:05:02Z |
-| [sahil-me/agentic-pitch-generator](https://github.com/sahil-me/agentic-pitch-generator) | 0 | Python | Apache-2.0 | 2026-12-06T19:46:53Z |
-| [HimanshuMeena2416/agent-orchestrator](https://github.com/HimanshuMeena2416/agent-orchestrator) | 0 | Python | MIT | 2026-12-05T03:08:09Z |
+| [tomazb/multi-agent-software-engineer](https://github.com/tomazb/multi-agent-software-engineer) | 1 | TypeScript | MIT | 2026-12-22T15:56:42Z |
+| [tamirdresher/maf-workflow-vs-durable-task](https://github.com/tamirdresher/maf-workflow-vs-durable-task) | 0 | C# | UNKNOWN | 2026-12-22T15:44:34Z |
 
 > Metadata is a lead, not a license or security determination. No candidate code was downloaded or executed.
