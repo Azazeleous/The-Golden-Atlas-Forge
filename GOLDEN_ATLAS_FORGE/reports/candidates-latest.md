@@ -1,19 +1,19 @@
 # Golden Atlas — Candidate Scout
 
-Generated: 2026-12-23T23:45:11.749127+00:00
+Generated: 2026-12-24T06:19:46.606259+00:00
 Candidates: 10
 
 | Repository | Stars | Language | License | Last push |
 |---|---:|---|---|---|
-| [PerryLink/dsh-library](https://github.com/PerryLink/dsh-library) | 35 | JavaScript | Apache-2.0 | 2026-12-22T17:04:07Z |
-| [shravan606756/ASTra](https://github.com/shravan606756/ASTra) | 14 | Java | Apache-2.0 | 2026-12-23T16:06:43Z |
-| [BochengYin/ai-wiki-toolkit](https://github.com/BochengYin/ai-wiki-toolkit) | 6 | Python | MIT | 2026-12-23T02:23:36Z |
-| [farhankhwaja/codesherpa](https://github.com/farhankhwaja/codesherpa) | 5 | Python | Apache-2.0 | 2026-12-20T11:55:44Z |
-| [bythewayz66-glitch/mem20](https://github.com/bythewayz66-glitch/mem20) | 2 | HTML | Apache-2.0 | 2026-12-23T23:29:57Z |
-| [Rishi3154/AI-Knowledge-Orchestrator](https://github.com/Rishi3154/AI-Knowledge-Orchestrator) | 1 | Python | UNKNOWN | 2026-12-20T17:26:28Z |
-| [hamzavaid/Lattice](https://github.com/hamzavaid/Lattice) | 0 | Rust | Apache-2.0 | 2026-12-23T22:46:20Z |
-| [Ryckycarrizo/pi-memory-retrieval](https://github.com/Ryckycarrizo/pi-memory-retrieval) | 0 | HTML | UNKNOWN | 2026-12-23T21:02:37Z |
-| [SteveVitali/SonOfSteve](https://github.com/SteveVitali/SonOfSteve) | 0 | TypeScript | MIT | 2026-12-21T19:24:58Z |
-| [repoid/code-memory](https://github.com/repoid/code-memory) | 0 | Python | UNKNOWN | 2026-12-21T18:35:46Z |
+| [Mervew2003/langgraph](https://github.com/Mervew2003/langgraph) | 103 | Rust | NOASSERTION | 2026-12-23T00:08:30Z |
+| [mrveiss/AutoBot-AI](https://github.com/mrveiss/AutoBot-AI) | 50 | Python | Apache-2.0 | 2026-12-24T06:05:12Z |
+| [datalium/strata-mojo-demos](https://github.com/datalium/strata-mojo-demos) | 0 | Shell | Apache-2.0 | 2026-12-23T02:50:47Z |
+| [piotr9912/enterprise-ai-operating-system](https://github.com/piotr9912/enterprise-ai-operating-system) | 0 | Python | UNKNOWN | 2026-12-20T14:45:45Z |
+| [datalium/strata-demos-rust](https://github.com/datalium/strata-demos-rust) | 0 | None | Apache-2.0 | 2026-12-18T18:51:30Z |
+| [mohamedhazem889/LangGraph-Multi-Model-Research-Agent](https://github.com/mohamedhazem889/LangGraph-Multi-Model-Research-Agent) | 0 | Python | UNKNOWN | 2026-12-13T19:27:06Z |
+| [Vaahidra/agentic-workflow-engine](https://github.com/Vaahidra/agentic-workflow-engine) | 0 | Python | MIT | 2026-12-13T17:54:09Z |
+| [datalium/strata-demos-dotnet](https://github.com/datalium/strata-demos-dotnet) | 0 | None | Apache-2.0 | 2026-12-10T19:46:05Z |
+| [cyber-Willz/Olmec](https://github.com/cyber-Willz/Olmec) | 0 | Rust | AGPL-3.0 | 2026-12-09T20:59:18Z |
+| [aalsiuser/langraph_ruby](https://github.com/aalsiuser/langraph_ruby) | 0 | Ruby | MIT | 2026-12-06T20:05:02Z |
 
 > Metadata is a lead, not a license or security determination. No candidate code was downloaded or executed.
