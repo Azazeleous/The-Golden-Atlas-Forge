@@ -1,29 +1,28 @@
 # Golden Atlas — Candidate Scout
 
-Generated: 2026-12-24T20:41:59.170133+00:00
-Candidates: 20
+Generated: 2026-12-25T01:25:52.478990+00:00
+Candidates: 19
 
 | Repository | Stars | Language | License | Last push |
 |---|---:|---|---|---|
-| [Mervew2003/langgraph](https://github.com/Mervew2003/langgraph) | 185 | Rust | NOASSERTION | 2026-12-24T14:16:40Z |
-| [kkakkkka/awesome-code-as-x](https://github.com/kkakkkka/awesome-code-as-x) | 148 | JavaScript | UNKNOWN | 2026-12-24T08:13:28Z |
-| [mrveiss/AutoBot-AI](https://github.com/mrveiss/AutoBot-AI) | 50 | Python | Apache-2.0 | 2026-12-24T20:41:45Z |
-| [Keeper-Security/keeper-manifest](https://github.com/Keeper-Security/keeper-manifest) | 3 | Python | MIT | 2026-12-24T18:02:46Z |
-| [sandip-pathe/anaya](https://github.com/sandip-pathe/anaya) | 1 | Python | AGPL-3.0 | 2026-12-24T00:47:48Z |
-| [mmrajput/azure-platform-engineering](https://github.com/mmrajput/azure-platform-engineering) | 0 | Python | Apache-2.0 | 2026-12-24T20:30:29Z |
-| [DauntaeW/cost-gate](https://github.com/DauntaeW/cost-gate) | 0 | Python | UNKNOWN | 2026-12-24T20:29:01Z |
-| [simoouahbiGHALINOA/eco-policy-as-code-engine](https://github.com/simoouahbiGHALINOA/eco-policy-as-code-engine) | 0 | TypeScript | MIT | 2026-12-24T19:59:59Z |
-| [datalium/strata-demos-rust](https://github.com/datalium/strata-demos-rust) | 0 | None | Apache-2.0 | 2026-12-24T19:05:45Z |
-| [jitu028/awesome-agentic-ai-governance](https://github.com/jitu028/awesome-agentic-ai-governance) | 0 | JavaScript | NOASSERTION | 2026-12-24T11:05:13Z |
-| [danielneustadter/rampart](https://github.com/danielneustadter/rampart) | 0 | Python | MIT | 2026-12-24T06:50:07Z |
-| [charlottel1988/onchain-kyt-risk-engine](https://github.com/charlottel1988/onchain-kyt-risk-engine) | 0 | Python | UNKNOWN | 2026-12-23T15:16:26Z |
-| [datalium/strata-mojo-demos](https://github.com/datalium/strata-mojo-demos) | 0 | Shell | Apache-2.0 | 2026-12-23T02:50:47Z |
-| [mht6426/engineering-agent-workflow](https://github.com/mht6426/engineering-agent-workflow) | 0 | JavaScript | MIT | 2026-12-22T09:21:17Z |
-| [piotr9912/enterprise-ai-operating-system](https://github.com/piotr9912/enterprise-ai-operating-system) | 0 | Python | UNKNOWN | 2026-12-20T14:45:45Z |
-| [mohamedhazem889/LangGraph-Multi-Model-Research-Agent](https://github.com/mohamedhazem889/LangGraph-Multi-Model-Research-Agent) | 0 | Python | UNKNOWN | 2026-12-13T19:27:06Z |
-| [Vaahidra/agentic-workflow-engine](https://github.com/Vaahidra/agentic-workflow-engine) | 0 | Python | MIT | 2026-12-13T17:54:09Z |
-| [datalium/strata-demos-dotnet](https://github.com/datalium/strata-demos-dotnet) | 0 | None | Apache-2.0 | 2026-12-10T19:46:05Z |
-| [cyber-Willz/Olmec](https://github.com/cyber-Willz/Olmec) | 0 | Rust | AGPL-3.0 | 2026-12-09T20:59:18Z |
-| [aalsiuser/langraph_ruby](https://github.com/aalsiuser/langraph_ruby) | 0 | Ruby | MIT | 2026-12-06T20:05:02Z |
+| [Clare-Nie/Memory-for-Continual-and-Experiential-Intelligence](https://github.com/Clare-Nie/Memory-for-Continual-and-Experiential-Intelligence) | 74 | None | UNKNOWN | 2026-12-24T00:09:24Z |
+| [PerryLink/dsh-library](https://github.com/PerryLink/dsh-library) | 35 | JavaScript | Apache-2.0 | 2026-12-22T17:04:07Z |
+| [BochengYin/ai-wiki-toolkit](https://github.com/BochengYin/ai-wiki-toolkit) | 6 | Python | MIT | 2026-12-23T02:23:36Z |
+| [bythewayz66-glitch/mem20](https://github.com/bythewayz66-glitch/mem20) | 2 | HTML | Apache-2.0 | 2026-12-25T01:15:07Z |
+| [wckd14/ssda](https://github.com/wckd14/ssda) | 2 | JavaScript | CC-BY-4.0 | 2026-07-30T14:56:47Z |
+| [liatrio/autogov](https://github.com/liatrio/autogov) | 1 | Go | Apache-2.0 | 2026-12-25T00:38:58Z |
+| [Kshitij5486/provenance](https://github.com/Kshitij5486/provenance) | 1 | JavaScript | UNKNOWN | 2026-06-01T14:56:08Z |
+| [danieleschmidt/provenance-graph-sbom-linker](https://github.com/danieleschmidt/provenance-graph-sbom-linker) | 1 | Go | MIT | 2026-03-19T04:56:15Z |
+| [Ryckycarrizo/pi-memory-retrieval](https://github.com/Ryckycarrizo/pi-memory-retrieval) | 0 | HTML | UNKNOWN | 2026-12-24T21:55:19Z |
+| [shivani-r-m/Graph-Hash-Memory](https://github.com/shivani-r-m/Graph-Hash-Memory) | 0 | Python | UNKNOWN | 2026-12-24T15:37:48Z |
+| [wryskware/lore](https://github.com/wryskware/lore) | 0 | Rust | UNKNOWN | 2026-12-24T07:26:41Z |
+| [hamzavaid/Lattice](https://github.com/hamzavaid/Lattice) | 0 | Rust | Apache-2.0 | 2026-12-23T22:46:20Z |
+| [SteveVitali/SonOfSteve](https://github.com/SteveVitali/SonOfSteve) | 0 | TypeScript | MIT | 2026-12-21T19:24:58Z |
+| [repoid/code-memory](https://github.com/repoid/code-memory) | 0 | Python | UNKNOWN | 2026-12-21T18:35:46Z |
+| [animus3d/dkg-sbom-provenance](https://github.com/animus3d/dkg-sbom-provenance) | 0 | JavaScript | MIT | 2026-12-02T22:07:48Z |
+| [KoshaG0hil/Supply-Chain-Security-SBOM-Attestation-Mesh](https://github.com/KoshaG0hil/Supply-Chain-Security-SBOM-Attestation-Mesh) | 0 | Python | MIT | 2026-11-14T19:13:33Z |
+| [JonasLundin/Software-Supply-Chain-knowledge-base](https://github.com/JonasLundin/Software-Supply-Chain-knowledge-base) | 0 | Python | NOASSERTION | 2026-10-22T06:52:36Z |
+| [m3yyyyy/secure-software-supply-chain-dashboard](https://github.com/m3yyyyy/secure-software-supply-chain-dashboard) | 0 | TypeScript | MIT | 2026-09-14T12:46:27Z |
+| [naviNBRuas/_SupplyChainIntegrity](https://github.com/naviNBRuas/_SupplyChainIntegrity) | 0 | Python | MIT | 2026-07-13T18:46:37Z |
 
 > Metadata is a lead, not a license or security determination. No candidate code was downloaded or executed.
