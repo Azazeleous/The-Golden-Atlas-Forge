@@ -1,29 +1,28 @@
 # Golden Atlas — Candidate Scout
 
-Generated: 2026-12-26T16:29:44.005370+00:00
-Candidates: 20
+Generated: 2026-12-26T20:57:27.155443+00:00
+Candidates: 19
 
 | Repository | Stars | Language | License | Last push |
 |---|---:|---|---|---|
-| [kkakkkka/awesome-code-as-x](https://github.com/kkakkkka/awesome-code-as-x) | 148 | JavaScript | UNKNOWN | 2026-12-26T11:27:06Z |
-| [A11y-Pulse/audits](https://github.com/A11y-Pulse/audits) | 22 | TypeScript | NOASSERTION | 2026-12-24T23:09:41Z |
-| [alirezasafaei-dev/auditsystems](https://github.com/alirezasafaei-dev/auditsystems) | 5 | TypeScript | MIT | 2026-12-26T11:12:13Z |
-| [Keeper-Security/keeper-manifest](https://github.com/Keeper-Security/keeper-manifest) | 3 | Python | MIT | 2026-12-25T01:42:09Z |
-| [triet4p/codology](https://github.com/triet4p/codology) | 1 | Python | MIT | 2026-12-26T16:15:00Z |
-| [Markusdexter/Masterdexter](https://github.com/Markusdexter/Masterdexter) | 1 | TypeScript | Apache-2.0 | 2026-12-26T00:20:02Z |
-| [sandip-pathe/anaya](https://github.com/sandip-pathe/anaya) | 1 | Python | AGPL-3.0 | 2026-12-25T01:34:56Z |
-| [jitu028/awesome-agentic-ai-governance](https://github.com/jitu028/awesome-agentic-ai-governance) | 0 | JavaScript | NOASSERTION | 2026-12-26T14:36:01Z |
-| [syncforgecloud/accessfix-github-action](https://github.com/syncforgecloud/accessfix-github-action) | 0 | JavaScript | MIT | 2026-12-26T10:46:49Z |
-| [Escondido-Union-School-District/doj-webrule-audit](https://github.com/Escondido-Union-School-District/doj-webrule-audit) | 0 | TypeScript | UNKNOWN | 2026-12-26T10:00:10Z |
-| [mmrajput/azure-platform-engineering](https://github.com/mmrajput/azure-platform-engineering) | 0 | Python | Apache-2.0 | 2026-12-26T09:31:56Z |
-| [DauntaeW/cost-gate](https://github.com/DauntaeW/cost-gate) | 0 | Python | UNKNOWN | 2026-12-26T08:21:07Z |
-| [simoouahbiGHALINOA/eco-policy-as-code-engine](https://github.com/simoouahbiGHALINOA/eco-policy-as-code-engine) | 0 | TypeScript | MIT | 2026-12-25T22:04:50Z |
-| [neakam/pki-compliance-gate](https://github.com/neakam/pki-compliance-gate) | 0 | Python | Apache-2.0 | 2026-12-25T18:54:18Z |
-| [mrsky1001/edu-a11y-audit](https://github.com/mrsky1001/edu-a11y-audit) | 0 | TypeScript | MIT | 2026-12-25T17:39:23Z |
-| [limbslayer5/n8n-nodes-compliance-audit](https://github.com/limbslayer5/n8n-nodes-compliance-audit) | 0 | JavaScript | MIT | 2026-12-25T09:18:54Z |
-| [Hardonian/FlexibleAccessible](https://github.com/Hardonian/FlexibleAccessible) | 0 | TypeScript | Apache-2.0 | 2026-12-24T23:59:02Z |
-| [jaffamonkey/web-accessibility-analyzer-reporter](https://github.com/jaffamonkey/web-accessibility-analyzer-reporter) | 0 | Python | UNKNOWN | 2026-12-24T15:12:45Z |
-| [unknownyahia/mingrove](https://github.com/unknownyahia/mingrove) | 0 | TypeScript | MIT | 2026-12-24T07:57:56Z |
-| [karimdjermoun-svg/eaapulse-mcp](https://github.com/karimdjermoun-svg/eaapulse-mcp) | 0 | JavaScript | MIT | 2026-12-24T01:02:46Z |
+| [Mervew2003/langgraph](https://github.com/Mervew2003/langgraph) | 389 | Rust | NOASSERTION | 2026-12-24T14:16:40Z |
+| [mrveiss/AutoBot-AI](https://github.com/mrveiss/AutoBot-AI) | 50 | Python | Apache-2.0 | 2026-12-26T20:42:38Z |
+| [mnguegnang/Agentic-ERP-end-to-end-development](https://github.com/mnguegnang/Agentic-ERP-end-to-end-development) | 2 | Python | MIT | 2026-12-26T13:21:03Z |
+| [wckd14/ssda](https://github.com/wckd14/ssda) | 2 | JavaScript | CC-BY-4.0 | 2026-07-30T14:56:47Z |
+| [liatrio/autogov](https://github.com/liatrio/autogov) | 1 | Go | Apache-2.0 | 2026-12-25T16:51:35Z |
+| [Kshitij5486/provenance](https://github.com/Kshitij5486/provenance) | 1 | JavaScript | UNKNOWN | 2026-06-01T14:56:08Z |
+| [danieleschmidt/provenance-graph-sbom-linker](https://github.com/danieleschmidt/provenance-graph-sbom-linker) | 1 | Go | MIT | 2026-03-19T04:56:15Z |
+| [datalium/strata-demos-rust](https://github.com/datalium/strata-demos-rust) | 0 | None | Apache-2.0 | 2026-12-24T19:05:45Z |
+| [datalium/strata-mojo-demos](https://github.com/datalium/strata-mojo-demos) | 0 | Shell | Apache-2.0 | 2026-12-23T02:50:47Z |
+| [piotr9912/enterprise-ai-operating-system](https://github.com/piotr9912/enterprise-ai-operating-system) | 0 | Python | UNKNOWN | 2026-12-20T14:45:45Z |
+| [mohamedhazem889/LangGraph-Multi-Model-Research-Agent](https://github.com/mohamedhazem889/LangGraph-Multi-Model-Research-Agent) | 0 | Python | UNKNOWN | 2026-12-13T19:27:06Z |
+| [Vaahidra/agentic-workflow-engine](https://github.com/Vaahidra/agentic-workflow-engine) | 0 | Python | MIT | 2026-12-13T17:54:09Z |
+| [datalium/strata-demos-dotnet](https://github.com/datalium/strata-demos-dotnet) | 0 | None | Apache-2.0 | 2026-12-10T19:46:05Z |
+| [cyber-Willz/Olmec](https://github.com/cyber-Willz/Olmec) | 0 | Rust | AGPL-3.0 | 2026-12-09T20:59:18Z |
+| [animus3d/dkg-sbom-provenance](https://github.com/animus3d/dkg-sbom-provenance) | 0 | JavaScript | MIT | 2026-12-02T22:07:48Z |
+| [KoshaG0hil/Supply-Chain-Security-SBOM-Attestation-Mesh](https://github.com/KoshaG0hil/Supply-Chain-Security-SBOM-Attestation-Mesh) | 0 | Python | MIT | 2026-11-14T19:13:33Z |
+| [JonasLundin/Software-Supply-Chain-knowledge-base](https://github.com/JonasLundin/Software-Supply-Chain-knowledge-base) | 0 | Python | NOASSERTION | 2026-10-22T06:52:36Z |
+| [m3yyyyy/secure-software-supply-chain-dashboard](https://github.com/m3yyyyy/secure-software-supply-chain-dashboard) | 0 | TypeScript | MIT | 2026-09-14T12:46:27Z |
+| [naviNBRuas/_SupplyChainIntegrity](https://github.com/naviNBRuas/_SupplyChainIntegrity) | 0 | Python | MIT | 2026-07-13T18:46:37Z |
 
 > Metadata is a lead, not a license or security determination. No candidate code was downloaded or executed.
