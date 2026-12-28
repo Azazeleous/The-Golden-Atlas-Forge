@@ -1,29 +1,29 @@
 # Golden Atlas — Candidate Scout
 
-Generated: 2026-12-27T20:44:43.028928+00:00
+Generated: 2026-12-28T01:18:09.920068+00:00
 Candidates: 20
 
 | Repository | Stars | Language | License | Last push |
 |---|---:|---|---|---|
-| [Clare-Nie/Memory-for-Continual-and-Experiential-Intelligence](https://github.com/Clare-Nie/Memory-for-Continual-and-Experiential-Intelligence) | 74 | None | UNKNOWN | 2026-12-27T07:58:28Z |
-| [PerryLink/dsh-library](https://github.com/PerryLink/dsh-library) | 36 | JavaScript | Apache-2.0 | 2026-12-27T16:59:21Z |
-| [shravan606756/ASTra](https://github.com/shravan606756/ASTra) | 14 | Java | Apache-2.0 | 2026-12-27T07:36:56Z |
-| [alvarolorentedev/opencode-flowgraph](https://github.com/alvarolorentedev/opencode-flowgraph) | 11 | TypeScript | Apache-2.0 | 2026-12-27T18:43:18Z |
-| [orcher-io/orcher](https://github.com/orcher-io/orcher) | 9 | Rust | Apache-2.0 | 2026-12-27T20:40:33Z |
-| [debrajrout/sutra](https://github.com/debrajrout/sutra) | 5 | Go | Apache-2.0 | 2026-12-27T18:18:30Z |
-| [saratihq/sarati](https://github.com/saratihq/sarati) | 4 | TypeScript | NOASSERTION | 2026-12-27T20:20:26Z |
-| [orcher-io/quickstart](https://github.com/orcher-io/quickstart) | 4 | Shell | Apache-2.0 | 2026-12-27T18:15:19Z |
-| [bythewayz66-glitch/mem20](https://github.com/bythewayz66-glitch/mem20) | 2 | HTML | Apache-2.0 | 2026-12-27T20:27:15Z |
-| [study8677/memobox](https://github.com/study8677/memobox) | 2 | Python | MIT | 2026-12-27T04:51:35Z |
-| [Masterplanner25/aindy-runtime](https://github.com/Masterplanner25/aindy-runtime) | 1 | Python | MIT | 2026-12-27T20:30:13Z |
-| [derekdshaw/engraph](https://github.com/derekdshaw/engraph) | 1 | Rust | MIT | 2026-12-27T19:48:32Z |
-| [vinayak700/digital-memory-engine](https://github.com/vinayak700/digital-memory-engine) | 1 | Java | MIT | 2026-12-27T11:40:35Z |
-| [Interchouette-ITC/itc-memory](https://github.com/Interchouette-ITC/itc-memory) | 1 | Rust | Apache-2.0 | 2026-12-27T02:39:02Z |
-| [Ryckycarrizo/pi-memory-retrieval](https://github.com/Ryckycarrizo/pi-memory-retrieval) | 0 | HTML | UNKNOWN | 2026-12-27T19:24:56Z |
-| [vsinghania/el-capitan](https://github.com/vsinghania/el-capitan) | 0 | Go | Apache-2.0 | 2026-12-27T19:22:38Z |
-| [kotrikekushal/multi-node-dag-orchestrator](https://github.com/kotrikekushal/multi-node-dag-orchestrator) | 0 | Python | UNKNOWN | 2026-12-27T18:33:43Z |
-| [repoid/code-memory](https://github.com/repoid/code-memory) | 0 | Python | UNKNOWN | 2026-12-27T18:15:55Z |
-| [PRATKIG/stepvault](https://github.com/PRATKIG/stepvault) | 0 | Python | MIT | 2026-12-27T18:03:19Z |
-| [IshanGaurav/FlowForge-AI](https://github.com/IshanGaurav/FlowForge-AI) | 0 | TypeScript | UNKNOWN | 2026-12-27T17:16:31Z |
+| [kkakkkka/awesome-code-as-x](https://github.com/kkakkkka/awesome-code-as-x) | 149 | JavaScript | UNKNOWN | 2026-12-27T03:36:23Z |
+| [A11y-Pulse/audits](https://github.com/A11y-Pulse/audits) | 22 | TypeScript | NOASSERTION | 2026-12-24T23:09:41Z |
+| [alirezasafaei-dev/auditsystems](https://github.com/alirezasafaei-dev/auditsystems) | 5 | TypeScript | MIT | 2026-12-27T11:20:17Z |
+| [Nash0984/tax-benefits-policy-system](https://github.com/Nash0984/tax-benefits-policy-system) | 1 | Python | MIT | 2026-12-27T21:55:26Z |
+| [triet4p/codology](https://github.com/triet4p/codology) | 1 | Python | MIT | 2026-12-27T16:41:28Z |
+| [Markusdexter/Masterdexter](https://github.com/Markusdexter/Masterdexter) | 1 | TypeScript | Apache-2.0 | 2026-12-27T15:25:29Z |
+| [mmrajput/azure-platform-engineering](https://github.com/mmrajput/azure-platform-engineering) | 0 | Python | Apache-2.0 | 2026-12-27T22:17:01Z |
+| [Sathwik777-appdev/AccessIQ](https://github.com/Sathwik777-appdev/AccessIQ) | 0 | TypeScript | UNKNOWN | 2026-12-27T19:57:10Z |
+| [PQBlocks/crypto-policy-engine](https://github.com/PQBlocks/crypto-policy-engine) | 0 | Python | Apache-2.0 | 2026-12-27T15:41:54Z |
+| [jitu028/awesome-agentic-ai-governance](https://github.com/jitu028/awesome-agentic-ai-governance) | 0 | JavaScript | NOASSERTION | 2026-12-27T10:51:35Z |
+| [Hardonian/FlexibleAccessible](https://github.com/Hardonian/FlexibleAccessible) | 0 | TypeScript | Apache-2.0 | 2026-12-27T04:44:55Z |
+| [simoouahbiGHALINOA/eco-policy-as-code-engine](https://github.com/simoouahbiGHALINOA/eco-policy-as-code-engine) | 0 | TypeScript | MIT | 2026-12-26T23:56:43Z |
+| [ebeiler/security-engineering-portfolio](https://github.com/ebeiler/security-engineering-portfolio) | 0 | Python | UNKNOWN | 2026-12-26T23:12:16Z |
+| [DauntaeW/cost-gate](https://github.com/DauntaeW/cost-gate) | 0 | Python | UNKNOWN | 2026-12-26T21:07:01Z |
+| [jaffamonkey/web-accessibility-analyzer-reporter](https://github.com/jaffamonkey/web-accessibility-analyzer-reporter) | 0 | Python | UNKNOWN | 2026-12-26T20:53:43Z |
+| [syncforgecloud/accessfix-github-action](https://github.com/syncforgecloud/accessfix-github-action) | 0 | JavaScript | MIT | 2026-12-26T10:46:49Z |
+| [Escondido-Union-School-District/doj-webrule-audit](https://github.com/Escondido-Union-School-District/doj-webrule-audit) | 0 | TypeScript | UNKNOWN | 2026-12-26T10:00:10Z |
+| [mrsky1001/edu-a11y-audit](https://github.com/mrsky1001/edu-a11y-audit) | 0 | TypeScript | MIT | 2026-12-25T17:39:23Z |
+| [limbslayer5/n8n-nodes-compliance-audit](https://github.com/limbslayer5/n8n-nodes-compliance-audit) | 0 | JavaScript | MIT | 2026-12-25T09:18:54Z |
+| [unknownyahia/mingrove](https://github.com/unknownyahia/mingrove) | 0 | TypeScript | MIT | 2026-12-24T07:57:56Z |
 
 > Metadata is a lead, not a license or security determination. No candidate code was downloaded or executed.
