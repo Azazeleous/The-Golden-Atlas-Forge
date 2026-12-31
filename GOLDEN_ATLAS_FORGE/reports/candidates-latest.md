@@ -1,29 +1,29 @@
 # Golden Atlas — Candidate Scout
 
-Generated: 2026-12-30T23:44:07.854394+00:00
+Generated: 2026-12-31T06:43:05.596831+00:00
 Candidates: 20
 
 | Repository | Stars | Language | License | Last push |
 |---|---:|---|---|---|
-| [vercel/workflow](https://github.com/vercel/workflow) | 2597 | TypeScript | Apache-2.0 | 2026-12-30T23:20:35Z |
+| [ReinaMacCredy/maestro](https://github.com/ReinaMacCredy/maestro) | 241 | HTML | MIT | 2026-12-31T00:33:49Z |
 | [cogitator-ai/Cogitator-AI](https://github.com/cogitator-ai/Cogitator-AI) | 45 | TypeScript | MIT | 2026-12-30T21:23:46Z |
-| [orcher-io/orcher](https://github.com/orcher-io/orcher) | 9 | Rust | Apache-2.0 | 2026-12-30T23:43:06Z |
-| [alirezasafaei-dev/auditsystems](https://github.com/alirezasafaei-dev/auditsystems) | 5 | TypeScript | MIT | 2026-12-30T12:06:35Z |
+| [mojtaba-arvin/video-service](https://github.com/mojtaba-arvin/video-service) | 41 | Python | MIT | 2026-12-31T06:19:59Z |
+| [PerryLink/dsh-library](https://github.com/PerryLink/dsh-library) | 37 | JavaScript | Apache-2.0 | 2026-12-31T06:13:15Z |
+| [shravan606756/ASTra](https://github.com/shravan606756/ASTra) | 14 | Java | Apache-2.0 | 2026-12-29T15:39:11Z |
+| [orcher-io/orcher](https://github.com/orcher-io/orcher) | 9 | Rust | Apache-2.0 | 2026-12-31T06:38:39Z |
 | [MrChadMWood/rustflow](https://github.com/MrChadMWood/rustflow) | 4 | Rust | AGPL-3.0 | 2026-12-30T23:20:24Z |
-| [VertaaUX/agent-skills](https://github.com/VertaaUX/agent-skills) | 2 | Python | MIT | 2026-12-29T14:45:29Z |
-| [IUnknown404I/threadcells](https://github.com/IUnknown404I/threadcells) | 1 | Python | Apache-2.0 | 2026-12-30T18:17:07Z |
-| [arijanala/Enterprise-Knowledge-Agent](https://github.com/arijanala/Enterprise-Knowledge-Agent) | 0 | C# | MIT | 2026-12-30T23:40:23Z |
-| [ovpt-production/unleash](https://github.com/ovpt-production/unleash) | 0 | Rust | Apache-2.0 | 2026-12-30T23:26:00Z |
-| [Abhayrkhot/distributed-workflow-engine](https://github.com/Abhayrkhot/distributed-workflow-engine) | 0 | Kotlin | UNKNOWN | 2026-12-30T23:25:28Z |
-| [srijanss/orq-cli](https://github.com/srijanss/orq-cli) | 0 | Rust | UNKNOWN | 2026-12-30T22:11:55Z |
-| [RTAcps/a11y-arch-mcp](https://github.com/RTAcps/a11y-arch-mcp) | 0 | TypeScript | MIT | 2026-12-30T18:21:24Z |
-| [vsinghania/el-capitan](https://github.com/vsinghania/el-capitan) | 0 | Go | Apache-2.0 | 2026-12-30T18:16:06Z |
-| [SolomonJesurathinam/TestAxeCore](https://github.com/SolomonJesurathinam/TestAxeCore) | 0 | HTML | UNKNOWN | 2026-12-30T13:31:26Z |
-| [Escondido-Union-School-District/doj-webrule-audit](https://github.com/Escondido-Union-School-District/doj-webrule-audit) | 0 | TypeScript | UNKNOWN | 2026-12-30T10:00:09Z |
-| [helloclauselens-cloud/clauselens-audit](https://github.com/helloclauselens-cloud/clauselens-audit) | 0 | Python | MIT | 2026-12-29T21:39:37Z |
-| [patwolpraca2310-wol/site-audit-desktop](https://github.com/patwolpraca2310-wol/site-audit-desktop) | 0 | Python | UNKNOWN | 2026-12-29T10:28:32Z |
-| [axvrma/figma-compliance-checker](https://github.com/axvrma/figma-compliance-checker) | 0 | TypeScript | Apache-2.0 | 2026-12-29T02:19:17Z |
-| [physmat-lab/ada-title-ii-2027-pdf-benchmark](https://github.com/physmat-lab/ada-title-ii-2027-pdf-benchmark) | 0 | None | MIT | 2026-12-28T19:21:22Z |
-| [MyLightIsOn/tt-auditor-public](https://github.com/MyLightIsOn/tt-auditor-public) | 0 | Python | UNKNOWN | 2026-12-28T18:21:09Z |
+| [study8677/memobox](https://github.com/study8677/memobox) | 3 | Python | MIT | 2026-12-31T06:19:39Z |
+| [Ryckycarrizo/pi-memory-retrieval](https://github.com/Ryckycarrizo/pi-memory-retrieval) | 1 | HTML | UNKNOWN | 2026-12-31T00:18:18Z |
+| [ZeinabTaghavi/SAADI](https://github.com/ZeinabTaghavi/SAADI) | 1 | Python | MIT | 2026-12-30T16:17:19Z |
+| [vinayak700/digital-memory-engine](https://github.com/vinayak700/digital-memory-engine) | 1 | Java | MIT | 2026-12-29T12:08:22Z |
+| [Interchouette-ITC/itc-memory](https://github.com/Interchouette-ITC/itc-memory) | 1 | Rust | Apache-2.0 | 2026-12-28T21:33:35Z |
+| [ovpt-production/unleash](https://github.com/ovpt-production/unleash) | 0 | Rust | Apache-2.0 | 2026-12-31T05:57:17Z |
+| [srijanss/orq-cli](https://github.com/srijanss/orq-cli) | 0 | Rust | UNKNOWN | 2026-12-31T02:21:13Z |
+| [Abhayrkhot/distributed-workflow-engine](https://github.com/Abhayrkhot/distributed-workflow-engine) | 0 | Kotlin | UNKNOWN | 2026-12-31T02:09:15Z |
+| [arijanala/Enterprise-Knowledge-Agent](https://github.com/arijanala/Enterprise-Knowledge-Agent) | 0 | C# | MIT | 2026-12-31T01:04:46Z |
+| [hamzavaid/Lattice](https://github.com/hamzavaid/Lattice) | 0 | Rust | Apache-2.0 | 2026-12-30T23:32:56Z |
+| [williamokano/kairos](https://github.com/williamokano/kairos) | 0 | Go | MIT | 2026-12-30T22:46:04Z |
+| [repoid/code-memory](https://github.com/repoid/code-memory) | 0 | Python | UNKNOWN | 2026-12-28T16:29:28Z |
+| [jeetbaldha/LocalMind-AI](https://github.com/jeetbaldha/LocalMind-AI) | 0 | Python | MIT | 2026-12-28T08:18:24Z |
 
 > Metadata is a lead, not a license or security determination. No candidate code was downloaded or executed.
