@@ -1,29 +1,29 @@
 # Golden Atlas — Candidate Scout
 
-Generated: 2027-01-01T11:21:05.039566+00:00
+Generated: 2027-01-01T19:58:37.005839+00:00
 Candidates: 20
 
 | Repository | Stars | Language | License | Last push |
 |---|---:|---|---|---|
-| [conductor-oss/conductor](https://github.com/conductor-oss/conductor) | 32623 | Java | Apache-2.0 | 2027-01-01T04:58:09Z |
-| [Mervew2003/langgraph](https://github.com/Mervew2003/langgraph) | 630 | Rust | NOASSERTION | 2026-12-31T19:24:51Z |
-| [mrveiss/AutoBot-AI](https://github.com/mrveiss/AutoBot-AI) | 52 | Python | Apache-2.0 | 2027-01-01T11:20:37Z |
-| [orcher-io/orcher](https://github.com/orcher-io/orcher) | 9 | Rust | Apache-2.0 | 2027-01-01T09:47:18Z |
-| [shahzad-io/agenticgraph](https://github.com/shahzad-io/agenticgraph) | 6 | PHP | MIT | 2027-01-01T08:24:38Z |
-| [Masterplanner25/Nodus](https://github.com/Masterplanner25/Nodus) | 4 | Python | MIT | 2027-01-01T09:14:27Z |
-| [MrChadMWood/rustflow](https://github.com/MrChadMWood/rustflow) | 4 | Rust | AGPL-3.0 | 2027-01-01T06:08:49Z |
-| [orcher-io/quickstart](https://github.com/orcher-io/quickstart) | 4 | Shell | Apache-2.0 | 2027-01-01T01:01:12Z |
-| [mnguegnang/Agentic-ERP-end-to-end-development](https://github.com/mnguegnang/Agentic-ERP-end-to-end-development) | 2 | Python | MIT | 2026-12-30T02:59:30Z |
-| [Sebby1770/Runefleet](https://github.com/Sebby1770/Runefleet) | 1 | Python | MIT | 2027-01-01T02:14:29Z |
-| [Davionnic/chronograph](https://github.com/Davionnic/chronograph) | 0 | Python | MIT | 2027-01-01T11:18:57Z |
-| [2-Solution/AgentFlowCode](https://github.com/2-Solution/AgentFlowCode) | 0 | C# | UNKNOWN | 2027-01-01T11:01:45Z |
-| [Auglebaby/agent-service-toolkit-graph](https://github.com/Auglebaby/agent-service-toolkit-graph) | 0 | Python | MIT | 2027-01-01T10:25:17Z |
-| [sujayv26/Orchestrix](https://github.com/sujayv26/Orchestrix) | 0 | Python | UNKNOWN | 2027-01-01T09:10:58Z |
-| [venkat-2006/Orqestra](https://github.com/venkat-2006/Orqestra) | 0 | JavaScript | Apache-2.0 | 2027-01-01T06:47:37Z |
-| [ovpt-production/unleash](https://github.com/ovpt-production/unleash) | 0 | Rust | Apache-2.0 | 2027-01-01T06:30:36Z |
-| [datalium/strata-mojo-demos](https://github.com/datalium/strata-mojo-demos) | 0 | Shell | Apache-2.0 | 2026-12-31T03:18:52Z |
-| [akkhader/spring-ai-a2a-triage-agents](https://github.com/akkhader/spring-ai-a2a-triage-agents) | 0 | Java | MIT | 2026-12-30T18:36:45Z |
-| [datalium/strata-demos-rust](https://github.com/datalium/strata-demos-rust) | 0 | None | Apache-2.0 | 2026-12-24T19:05:45Z |
-| [piotr9912/enterprise-ai-operating-system](https://github.com/piotr9912/enterprise-ai-operating-system) | 0 | Python | UNKNOWN | 2026-12-20T14:45:45Z |
+| [kkakkkka/awesome-code-as-x](https://github.com/kkakkkka/awesome-code-as-x) | 152 | JavaScript | UNKNOWN | 2026-12-31T17:36:47Z |
+| [PerryLink/dsh-library](https://github.com/PerryLink/dsh-library) | 37 | JavaScript | Apache-2.0 | 2026-12-31T06:13:15Z |
+| [Kyvvu/manifests](https://github.com/Kyvvu/manifests) | 7 | Python | Apache-2.0 | 2026-12-31T19:57:53Z |
+| [study8677/memobox](https://github.com/study8677/memobox) | 3 | Python | MIT | 2027-01-01T19:49:01Z |
+| [Markusdexter/Masterdexter](https://github.com/Markusdexter/Masterdexter) | 2 | TypeScript | Apache-2.0 | 2027-01-01T19:17:58Z |
+| [Ryckycarrizo/pi-memory-retrieval](https://github.com/Ryckycarrizo/pi-memory-retrieval) | 1 | HTML | UNKNOWN | 2027-01-01T18:42:38Z |
+| [triet4p/codology](https://github.com/triet4p/codology) | 1 | Python | MIT | 2027-01-01T17:45:51Z |
+| [vinayak700/digital-memory-engine](https://github.com/vinayak700/digital-memory-engine) | 1 | Java | MIT | 2027-01-01T17:43:54Z |
+| [Nash0984/tax-benefits-policy-system](https://github.com/Nash0984/tax-benefits-policy-system) | 1 | Python | MIT | 2027-01-01T17:27:26Z |
+| [derekdshaw/engraph](https://github.com/derekdshaw/engraph) | 1 | Rust | MIT | 2027-01-01T01:02:15Z |
+| [ZeinabTaghavi/SAADI](https://github.com/ZeinabTaghavi/SAADI) | 1 | Python | MIT | 2026-12-31T15:02:01Z |
+| [GiviKDev/engineering-harness](https://github.com/GiviKDev/engineering-harness) | 1 | JavaScript | NOASSERTION | 2026-12-30T23:19:06Z |
+| [Interchouette-ITC/itc-memory](https://github.com/Interchouette-ITC/itc-memory) | 1 | Rust | Apache-2.0 | 2026-12-28T21:33:35Z |
+| [mmrajput/azure-platform-engineering](https://github.com/mmrajput/azure-platform-engineering) | 0 | Python | Apache-2.0 | 2027-01-01T00:54:40Z |
+| [mehdifanai/blood-policy](https://github.com/mehdifanai/blood-policy) | 0 | JavaScript | MIT | 2026-12-31T23:50:03Z |
+| [shrutibawase/iac-drift-policy-guardian](https://github.com/shrutibawase/iac-drift-policy-guardian) | 0 | Python | UNKNOWN | 2026-12-31T18:53:16Z |
+| [hamzavaid/Lattice](https://github.com/hamzavaid/Lattice) | 0 | Rust | Apache-2.0 | 2026-12-30T23:32:56Z |
+| [naufalandya/modelseal](https://github.com/naufalandya/modelseal) | 0 | Python | NOASSERTION | 2026-12-30T07:11:50Z |
+| [repoid/code-memory](https://github.com/repoid/code-memory) | 0 | Python | UNKNOWN | 2026-12-28T16:29:28Z |
+| [jeetbaldha/LocalMind-AI](https://github.com/jeetbaldha/LocalMind-AI) | 0 | Python | MIT | 2026-12-28T08:18:24Z |
 
 > Metadata is a lead, not a license or security determination. No candidate code was downloaded or executed.
