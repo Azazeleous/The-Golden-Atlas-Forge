@@ -1,29 +1,28 @@
 # Golden Atlas — Candidate Scout
 
-Generated: 2026-12-31T21:55:41.031044+00:00
-Candidates: 20
+Generated: 2027-01-01T02:50:02.843218+00:00
+Candidates: 19
 
 | Repository | Stars | Language | License | Last push |
 |---|---:|---|---|---|
-| [Mervew2003/langgraph](https://github.com/Mervew2003/langgraph) | 575 | Rust | NOASSERTION | 2026-12-31T19:24:51Z |
-| [mrveiss/AutoBot-AI](https://github.com/mrveiss/AutoBot-AI) | 52 | Python | Apache-2.0 | 2026-12-30T01:11:41Z |
-| [PerryLink/dsh-library](https://github.com/PerryLink/dsh-library) | 37 | JavaScript | Apache-2.0 | 2026-12-31T06:13:15Z |
-| [shravan606756/ASTra](https://github.com/shravan606756/ASTra) | 14 | Java | Apache-2.0 | 2026-12-31T18:17:57Z |
-| [study8677/memobox](https://github.com/study8677/memobox) | 3 | Python | MIT | 2026-12-31T18:33:13Z |
-| [mnguegnang/Agentic-ERP-end-to-end-development](https://github.com/mnguegnang/Agentic-ERP-end-to-end-development) | 2 | Python | MIT | 2026-12-30T02:59:30Z |
-| [Ryckycarrizo/pi-memory-retrieval](https://github.com/Ryckycarrizo/pi-memory-retrieval) | 1 | HTML | UNKNOWN | 2026-12-31T21:45:07Z |
-| [vinayak700/digital-memory-engine](https://github.com/vinayak700/digital-memory-engine) | 1 | Java | MIT | 2026-12-31T18:15:18Z |
-| [ZeinabTaghavi/SAADI](https://github.com/ZeinabTaghavi/SAADI) | 1 | Python | MIT | 2026-12-31T15:02:01Z |
-| [Interchouette-ITC/itc-memory](https://github.com/Interchouette-ITC/itc-memory) | 1 | Rust | Apache-2.0 | 2026-12-28T21:33:35Z |
-| [datalium/strata-mojo-demos](https://github.com/datalium/strata-mojo-demos) | 0 | Shell | Apache-2.0 | 2026-12-31T03:18:52Z |
-| [hamzavaid/Lattice](https://github.com/hamzavaid/Lattice) | 0 | Rust | Apache-2.0 | 2026-12-30T23:32:56Z |
-| [akkhader/spring-ai-a2a-triage-agents](https://github.com/akkhader/spring-ai-a2a-triage-agents) | 0 | Java | MIT | 2026-12-30T18:36:45Z |
-| [repoid/code-memory](https://github.com/repoid/code-memory) | 0 | Python | UNKNOWN | 2026-12-28T16:29:28Z |
-| [jeetbaldha/LocalMind-AI](https://github.com/jeetbaldha/LocalMind-AI) | 0 | Python | MIT | 2026-12-28T08:18:24Z |
-| [datalium/strata-demos-rust](https://github.com/datalium/strata-demos-rust) | 0 | None | Apache-2.0 | 2026-12-24T19:05:45Z |
-| [piotr9912/enterprise-ai-operating-system](https://github.com/piotr9912/enterprise-ai-operating-system) | 0 | Python | UNKNOWN | 2026-12-20T14:45:45Z |
-| [mohamedhazem889/LangGraph-Multi-Model-Research-Agent](https://github.com/mohamedhazem889/LangGraph-Multi-Model-Research-Agent) | 0 | Python | UNKNOWN | 2026-12-13T19:27:06Z |
-| [Vaahidra/agentic-workflow-engine](https://github.com/Vaahidra/agentic-workflow-engine) | 0 | Python | MIT | 2026-12-13T17:54:09Z |
-| [datalium/strata-demos-dotnet](https://github.com/datalium/strata-demos-dotnet) | 0 | None | Apache-2.0 | 2026-12-10T19:46:05Z |
+| [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 8794 | Go | MIT | 2026-12-31T23:09:59Z |
+| [vercel/workflow](https://github.com/vercel/workflow) | 2597 | TypeScript | Apache-2.0 | 2027-01-01T00:44:40Z |
+| [orcher-io/orcher](https://github.com/orcher-io/orcher) | 9 | Rust | Apache-2.0 | 2027-01-01T02:32:37Z |
+| [shahzad-io/agenticgraph](https://github.com/shahzad-io/agenticgraph) | 6 | PHP | MIT | 2026-12-31T22:07:58Z |
+| [orcher-io/quickstart](https://github.com/orcher-io/quickstart) | 4 | Shell | Apache-2.0 | 2027-01-01T01:01:12Z |
+| [MrChadMWood/rustflow](https://github.com/MrChadMWood/rustflow) | 4 | Rust | AGPL-3.0 | 2026-12-31T19:49:44Z |
+| [wckd14/ssda](https://github.com/wckd14/ssda) | 2 | JavaScript | CC-BY-4.0 | 2026-07-30T14:56:47Z |
+| [Sebby1770/Runefleet](https://github.com/Sebby1770/Runefleet) | 1 | Python | MIT | 2027-01-01T02:14:29Z |
+| [liatrio/autogov](https://github.com/liatrio/autogov) | 1 | Go | Apache-2.0 | 2026-12-31T17:24:30Z |
+| [Kshitij5486/provenance](https://github.com/Kshitij5486/provenance) | 1 | JavaScript | UNKNOWN | 2026-06-01T14:56:08Z |
+| [danieleschmidt/provenance-graph-sbom-linker](https://github.com/danieleschmidt/provenance-graph-sbom-linker) | 1 | Go | MIT | 2026-03-19T04:56:15Z |
+| [ovpt-production/unleash](https://github.com/ovpt-production/unleash) | 0 | Rust | Apache-2.0 | 2027-01-01T02:49:13Z |
+| [srijanss/orq-cli](https://github.com/srijanss/orq-cli) | 0 | Rust | UNKNOWN | 2026-12-31T23:35:28Z |
+| [Janani0734/taskforge-workflow-engine](https://github.com/Janani0734/taskforge-workflow-engine) | 0 | Java | UNKNOWN | 2026-12-31T17:20:49Z |
+| [animus3d/dkg-sbom-provenance](https://github.com/animus3d/dkg-sbom-provenance) | 0 | JavaScript | MIT | 2026-12-02T22:07:48Z |
+| [KoshaG0hil/Supply-Chain-Security-SBOM-Attestation-Mesh](https://github.com/KoshaG0hil/Supply-Chain-Security-SBOM-Attestation-Mesh) | 0 | Python | MIT | 2026-11-14T19:13:33Z |
+| [JonasLundin/Software-Supply-Chain-knowledge-base](https://github.com/JonasLundin/Software-Supply-Chain-knowledge-base) | 0 | Python | NOASSERTION | 2026-10-22T06:52:36Z |
+| [m3yyyyy/secure-software-supply-chain-dashboard](https://github.com/m3yyyyy/secure-software-supply-chain-dashboard) | 0 | TypeScript | MIT | 2026-09-14T12:46:27Z |
+| [naviNBRuas/_SupplyChainIntegrity](https://github.com/naviNBRuas/_SupplyChainIntegrity) | 0 | Python | MIT | 2026-07-13T18:46:37Z |
 
 > Metadata is a lead, not a license or security determination. No candidate code was downloaded or executed.
